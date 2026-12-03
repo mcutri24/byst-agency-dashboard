@@ -3,7 +3,7 @@
   "game_week": "2026-11-26 to 2026-12-02",
   "weekly_report": "Weekly_DI_Stats_2026-12-02.xlsx",
   "prospects_count": 805,
-  "daily_players_tracked": 4,
+  "daily_players_tracked": 70,
   "flags": [
     {
       "type": "RISING",
@@ -22,404 +22,540 @@
       "recommendation": "Breakout candidate -- prioritize for outreach"
     },
     {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Tim Ibukunoluwa",
-      "team": "Siena",
-      "detail": "Ranked #1 (TVS: 86.4, PPG: 25.0), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Mohamed Diakite",
-      "team": "East Texas A&M",
-      "detail": "Ranked #2 (TVS: 85.9, PPG: 15.8), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Mohammad Habhab",
-      "team": "Eastern Michigan",
-      "detail": "Ranked #3 (TVS: 85.3, PPG: 15.9), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Sasha Savkov",
-      "team": "Tennessee Martin",
-      "detail": "Ranked #4 (TVS: 84.7, PPG: 11.6), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Clayton Parker",
-      "team": "Morehead St.",
-      "detail": "Ranked #5 (TVS: 84.5, PPG: 19.8), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Keshawn Fisher",
-      "team": "Winthrop",
-      "detail": "Ranked #6 (TVS: 83.8, PPG: 20.2), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Kellen Pickett",
-      "team": "Wright St.",
-      "detail": "Ranked #7 (TVS: 83.4, PPG: 13.8), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Lucas Toukam",
-      "team": "Northern Arizona",
-      "detail": "Ranked #8 (TVS: 82.3, PPG: 16.9), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Jess Esso Essis",
-      "team": "Cal Poly",
-      "detail": "Ranked #9 (TVS: 82.0, PPG: 13.0), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Eli Sancomb",
-      "team": "Liberty",
-      "detail": "Ranked #10 (TVS: 80.6, PPG: 17.6), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Dusan Makitan",
-      "team": "Ohio",
-      "detail": "Ranked #11 (TVS: 80.1, PPG: 12.3), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Chris Komin",
-      "team": "Northern Arizona",
-      "detail": "Ranked #12 (TVS: 80.1, PPG: 18.9), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Caleb Sanders",
-      "team": "Tennessee Tech",
-      "detail": "Ranked #13 (TVS: 79.2, PPG: 17.8), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Shareef Jackson",
-      "team": "Lafayette",
-      "detail": "Ranked #14 (TVS: 79.0, PPG: 12.4), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Malachi Johnson",
-      "team": "Idaho St.",
-      "detail": "Ranked #15 (TVS: 78.3, PPG: 16.9), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Davi Remagen",
-      "team": "Tennessee Martin",
-      "detail": "Ranked #16 (TVS: 78.3, PPG: 19.1), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Trent Egbiremolen",
-      "team": "Siena",
-      "detail": "Ranked #17 (TVS: 77.8, PPG: 16.1), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Panagiotis Pagonis",
-      "team": "Drexel",
-      "detail": "Ranked #18 (TVS: 77.6, PPG: 10.0), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Boden Williams",
-      "team": "Oral Roberts",
-      "detail": "Ranked #19 (TVS: 77.4, PPG: 14.2), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Andrew Alekseyenko",
-      "team": "Colgate",
-      "detail": "Ranked #20 (TVS: 77.4, PPG: 17.6), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Caleb Jones",
-      "team": "Queens",
-      "detail": "Ranked #21 (TVS: 77.2, PPG: 14.0), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Drew Harris",
-      "team": "Howard",
-      "detail": "Ranked #22 (TVS: 77.2, PPG: 11.1), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Bryce Slay",
-      "team": "Marshall",
-      "detail": "Ranked #23 (TVS: 76.9, PPG: 17.2), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Owen Mackay",
-      "team": "Utah Tech",
-      "detail": "Ranked #24 (TVS: 76.8, PPG: 11.6), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Zander Carter",
-      "team": "Liberty",
-      "detail": "Ranked #25 (TVS: 76.2, PPG: 13.9), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Dorian Grosber",
-      "team": "Northeastern",
-      "detail": "Ranked #26 (TVS: 75.9, PPG: 9.6), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Noah Lewis",
-      "team": "Wright St.",
-      "detail": "Ranked #27 (TVS: 75.8, PPG: 10.2), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Josh Dalton",
-      "team": "Elon",
-      "detail": "Ranked #28 (TVS: 75.7, PPG: 12.4), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Devyn Martin",
-      "team": "Lipscomb",
-      "detail": "Ranked #29 (TVS: 75.7, PPG: 16.0), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Kobe McDowell-White",
-      "team": "Chattanooga",
-      "detail": "Ranked #30 (TVS: 75.5, PPG: 14.8), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Riley Jacobs",
-      "team": "UMBC",
-      "detail": "Ranked #31 (TVS: 75.4, PPG: 9.3), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Madden Collins",
-      "team": "American",
-      "detail": "Ranked #32 (TVS: 75.4, PPG: 19.6), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Bryce Cofield",
-      "team": "Cal St. Bakersfield",
-      "detail": "Ranked #33 (TVS: 75.2, PPG: 12.6), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Cutter Sisk",
-      "team": "Wofford",
-      "detail": "Ranked #34 (TVS: 75.2, PPG: 13.4), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Sam Donald",
-      "team": "Bellarmine",
-      "detail": "Ranked #35 (TVS: 75.2, PPG: 11.2), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Jaylon Dean-Vines",
-      "team": "McNeese",
-      "detail": "Ranked #36 (TVS: 75.0, PPG: 11.7), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Myles Mayfield",
-      "team": "UNC Asheville",
-      "detail": "Ranked #37 (TVS: 74.8, PPG: 12.3), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Aaron Ekwere",
-      "team": "The Citadel",
-      "detail": "Ranked #38 (TVS: 74.7, PPG: 13.2), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Timeo Pons",
-      "team": "Abilene Christian",
-      "detail": "Ranked #39 (TVS: 74.6, PPG: 12.7), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Hayden Wood",
-      "team": "Jacksonville",
-      "detail": "Ranked #40 (TVS: 74.6, PPG: 19.0), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Kyle Waltz",
-      "team": "Miami OH",
-      "detail": "Ranked #41 (TVS: 74.5, PPG: 9.5), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
+      "type": "USAGE",
       "priority": "MEDIUM",
       "player": "Yaroslav Nikonov",
       "team": "Portland St.",
-      "detail": "Ranked #42 (TVS: 74.5, PPG: 16.9), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
+      "detail": "Ranked #42, Usage% 28.8, eFG% 43.0, PPG 16.9",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
     },
     {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Declan Wucherpfennig",
-      "team": "Fairfield",
-      "detail": "Ranked #43 (TVS: 74.4, PPG: 17.5), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
-      "priority": "MEDIUM",
-      "player": "Ty Robinson",
-      "team": "Central Arkansas",
-      "detail": "Ranked #44 (TVS: 74.4, PPG: 15.0), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
-    },
-    {
-      "type": "OVERRATED",
+      "type": "USAGE",
       "priority": "MEDIUM",
       "player": "Zyree Collins",
       "team": "Austin Peay",
-      "detail": "Ranked #45 (TVS: 74.3, PPG: 22.9), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
+      "detail": "Ranked #45, Usage% 28.8, eFG% 48.0, PPG 22.9",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
     },
     {
-      "type": "OVERRATED",
+      "type": "USAGE",
       "priority": "MEDIUM",
-      "player": "Davis Kern",
-      "team": "South Dakota St.",
-      "detail": "Ranked #46 (TVS: 74.2, PPG: 13.1), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
+      "player": "Jordan Skyers",
+      "team": "Norfolk St.",
+      "detail": "Ranked #63, Usage% 31.2, eFG% 39.3, PPG 14.2",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
     },
     {
-      "type": "OVERRATED",
+      "type": "USAGE",
       "priority": "MEDIUM",
-      "player": "Zacch Wiggins",
-      "team": "Old Dominion",
-      "detail": "Ranked #47 (TVS: 74.1, PPG: 13.2), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
+      "player": "Andrej Acimovic",
+      "team": "Missouri St.",
+      "detail": "Ranked #64, Usage% 28.9, eFG% 39.3, PPG 16.0",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
     },
     {
-      "type": "OVERRATED",
+      "type": "USAGE",
       "priority": "MEDIUM",
-      "player": "Lenny Anigbata",
-      "team": "Chattanooga",
-      "detail": "Ranked #48 (TVS: 73.6, PPG: 11.4), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
+      "player": "Frederik Erichsen",
+      "team": "Radford",
+      "detail": "Ranked #70, Usage% 27.2, eFG% 43.6, PPG 13.6",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
     },
     {
-      "type": "OVERRATED",
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Ayuba Bryant",
+      "team": "North Florida",
+      "detail": "Ranked #93, Usage% 27.9, eFG% 44.8, PPG 11.9",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Larry Johnson",
+      "team": "McNeese",
+      "detail": "Ranked #95, Usage% 37.5, eFG% 48.0, PPG 21.8",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Jacobe Coleman",
+      "team": "Sam Houston St.",
+      "detail": "Ranked #97, Usage% 25.5, eFG% 47.9, PPG 14.8",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Karris Bilal",
+      "team": "Texas Southern",
+      "detail": "Ranked #102, Usage% 32.0, eFG% 39.7, PPG 20.2",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Keith McKnight",
+      "team": "Quinnipiac",
+      "detail": "Ranked #105, Usage% 25.5, eFG% 42.8, PPG 13.5",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Kaan Onat",
+      "team": "Tennessee Martin",
+      "detail": "Ranked #110, Usage% 33.9, eFG% 43.9, PPG 11.1",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Willie Foster",
+      "team": "Northern Kentucky",
+      "detail": "Ranked #122, Usage% 28.0, eFG% 45.2, PPG 14.9",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Ashton Walker",
+      "team": "Monmouth",
+      "detail": "Ranked #143, Usage% 27.0, eFG% 48.6, PPG 11.3",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Eli Greenberg",
+      "team": "Stonehill",
+      "detail": "Ranked #149, Usage% 27.1, eFG% 49.0, PPG 9.7",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Dionte Neal",
+      "team": "UNC Greensboro",
+      "detail": "Ranked #161, Usage% 26.1, eFG% 45.3, PPG 15.6",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Shane Cherry",
+      "team": "Mercer",
+      "detail": "Ranked #174, Usage% 32.5, eFG% 38.2, PPG 12.9",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Josiah Johnson",
+      "team": "UC Irvine",
+      "detail": "Ranked #181, Usage% 25.8, eFG% 38.0, PPG 10.0",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Darius Washington",
+      "team": "Coastal Carolina",
+      "detail": "Ranked #188, Usage% 28.3, eFG% 40.6, PPG 10.5",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Ozgur Cengiz",
+      "team": "Stony Brook",
+      "detail": "Ranked #190, Usage% 26.1, eFG% 45.5, PPG 9.1",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Courtney Wallace",
+      "team": "Yale",
+      "detail": "Ranked #191, Usage% 25.6, eFG% 46.6, PPG 10.2",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Rene D'Amelio",
+      "team": "Cal Baptist",
+      "detail": "Ranked #196, Usage% 25.1, eFG% 48.6, PPG 9.0",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Jason Singleton",
+      "team": "Harvard",
+      "detail": "Ranked #197, Usage% 26.1, eFG% 47.8, PPG 9.8",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Abijah Franklin",
+      "team": "Furman",
+      "detail": "Ranked #207, Usage% 28.9, eFG% 41.8, PPG 11.7",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Hunter Carter",
+      "team": "Nicholls",
+      "detail": "Ranked #218, Usage% 30.6, eFG% 36.8, PPG 8.7",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Trey Perry",
+      "team": "Coastal Carolina",
+      "detail": "Ranked #222, Usage% 31.4, eFG% 41.2, PPG 15.0",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Sebastien Emenalo",
+      "team": "Loyola MD",
+      "detail": "Ranked #230, Usage% 25.9, eFG% 33.7, PPG 9.5",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Tyler Wagner",
+      "team": "North Dakota",
+      "detail": "Ranked #242, Usage% 29.3, eFG% 35.0, PPG 10.6",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Marcus Wilson",
+      "team": "Sacramento St.",
+      "detail": "Ranked #263, Usage% 26.9, eFG% 34.2, PPG 10.4",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Ben Roseborough",
+      "team": "Towson",
+      "detail": "Ranked #271, Usage% 25.2, eFG% 49.1, PPG 13.4",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Nelson Lamizana",
+      "team": "Coppin St.",
+      "detail": "Ranked #272, Usage% 30.1, eFG% 48.1, PPG 7.2",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Chas Lewless",
+      "team": "West Georgia",
+      "detail": "Ranked #302, Usage% 25.7, eFG% 36.9, PPG 13.0",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Isaiah Langham",
+      "team": "Brown",
+      "detail": "Ranked #315, Usage% 25.5, eFG% 44.7, PPG 9.8",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Jordan Lowery",
+      "team": "Cleveland St.",
+      "detail": "Ranked #326, Usage% 25.4, eFG% 40.0, PPG 9.9",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Justas Stonkus",
+      "team": "Cal Baptist",
+      "detail": "Ranked #356, Usage% 25.2, eFG% 35.8, PPG 9.6",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Cameron Patterson",
+      "team": "Texas Southern",
+      "detail": "Ranked #358, Usage% 29.6, eFG% 37.5, PPG 12.0",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Anthony Breland",
+      "team": "Southern Utah",
+      "detail": "Ranked #362, Usage% 25.4, eFG% 44.3, PPG 9.6",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Semaj Carter",
+      "team": "Montana",
+      "detail": "Ranked #366, Usage% 28.0, eFG% 43.5, PPG 9.0",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "TJ Robinson",
+      "team": "Longwood",
+      "detail": "Ranked #367, Usage% 31.2, eFG% 42.0, PPG 10.8",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Mike Collins",
+      "team": "Lamar",
+      "detail": "Ranked #402, Usage% 25.4, eFG% 38.0, PPG 8.2",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Kamai Samuels",
+      "team": "Tennessee Tech",
+      "detail": "Ranked #403, Usage% 26.2, eFG% 39.1, PPG 7.7",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Royal Blue Smith",
+      "team": "Arkansas St.",
+      "detail": "Ranked #432, Usage% 25.8, eFG% 39.6, PPG 7.0",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Amari Owens",
+      "team": "Eastern Kentucky",
+      "detail": "Ranked #433, Usage% 38.8, eFG% 35.3, PPG 8.0",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Brandon Stores",
+      "team": "NJIT",
+      "detail": "Ranked #460, Usage% 26.5, eFG% 33.0, PPG 8.3",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Dean Hogans",
+      "team": "American",
+      "detail": "Ranked #487, Usage% 26.5, eFG% 46.9, PPG 7.4",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Jayden Moore",
+      "team": "North Dakota",
+      "detail": "Ranked #534, Usage% 32.4, eFG% 35.6, PPG 8.2",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Brett Freeman",
+      "team": "Tarleton St.",
+      "detail": "Ranked #535, Usage% 27.3, eFG% 31.2, PPG 9.0",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Kenyon Aguino",
+      "team": "Montana",
+      "detail": "Ranked #577, Usage% 28.4, eFG% 20.0, PPG 5.0",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Phoenix Glassnor",
+      "team": "Saint Peter's",
+      "detail": "Ranked #620, Usage% 30.1, eFG% 37.1, PPG 9.3",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Aviv Aronov",
+      "team": "Eastern Michigan",
+      "detail": "Ranked #630, Usage% 25.4, eFG% 45.5, PPG 2.7",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Joseph Scott",
+      "team": "Alabama St.",
+      "detail": "Ranked #636, Usage% 29.2, eFG% 20.0, PPG 4.0",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Chase Geremia",
+      "team": "Penn",
+      "detail": "Ranked #708, Usage% 27.0, eFG% 38.9, PPG 6.7",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "MEDIUM",
+      "player": "Adrian Petkovic",
+      "team": "Drexel",
+      "detail": "Ranked #717, Usage% 25.2, eFG% 30.9, PPG 3.4",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "BREAKOUT",
+      "priority": "MEDIUM",
+      "player": "Caleb Cameron",
+      "team": "Mississippi Valley St.",
+      "detail": "Game Impact 36.0 vs Season Impact 21.1 (1.7x) -- 16pts/5reb/4ast vs Arkansas",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
+    },
+    {
+      "type": "BREAKOUT",
+      "priority": "MEDIUM",
+      "player": "Moussa Konare",
+      "team": "Western Kentucky",
+      "detail": "Game Impact 22.5 vs Season Impact 14.9 (1.5x) -- 12pts/5reb/3ast vs Illinois",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
+    },
+    {
+      "type": "BREAKOUT",
+      "priority": "MEDIUM",
+      "player": "Victor Okojie",
+      "team": "UMass Lowell",
+      "detail": "Game Impact 39.6 vs Season Impact 25.6 (1.5x) -- 21pts/8reb/2ast vs Georgetown",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
+    },
+    {
+      "type": "BREAKOUT",
       "priority": "MEDIUM",
       "player": "Felipe Minzer",
       "team": "Austin Peay",
-      "detail": "Ranked #49 (TVS: 73.6, PPG: 9.6), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
+      "detail": "Game Impact 41.6 vs Season Impact 27.3 (1.5x) -- 18pts/8reb/4ast vs Wyoming",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
     },
     {
-      "type": "OVERRATED",
+      "type": "BREAKOUT",
       "priority": "MEDIUM",
-      "player": "Amir Taylor",
-      "team": "Kennesaw St.",
-      "detail": "Ranked #50 (TVS: 73.5, PPG: 10.7), but 0 daily top-25 appearances",
-      "recommendation": "May have inflated stats from weak opponents or low game count"
+      "player": "Isaiah Walter",
+      "team": "UMass Lowell",
+      "detail": "Game Impact 32.7 vs Season Impact 15.3 (2.1x) -- 24pts/6reb/1ast vs Georgetown",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
+    },
+    {
+      "type": "BREAKOUT",
+      "priority": "MEDIUM",
+      "player": "Brett Freeman",
+      "team": "Tarleton St.",
+      "detail": "Game Impact 40.1 vs Season Impact 13.8 (2.9x) -- 21pts/3reb/5ast vs Randall",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
+    },
+    {
+      "type": "BREAKOUT",
+      "priority": "MEDIUM",
+      "player": "Jaiden Haynes",
+      "team": "Youngstown St.",
+      "detail": "Game Impact 36.2 vs Season Impact 22.6 (1.6x) -- 20pts/1reb/6ast vs Cleveland St.",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
+    },
+    {
+      "type": "BREAKOUT",
+      "priority": "MEDIUM",
+      "player": "Nikola Janicic",
+      "team": "Tennessee Martin",
+      "detail": "Game Impact 34.9 vs Season Impact 14.9 (2.3x) -- 16pts/7reb/3ast vs Eastern Kentucky",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
+    },
+    {
+      "type": "BREAKOUT",
+      "priority": "MEDIUM",
+      "player": "Samuel Dada",
+      "team": "Western Carolina",
+      "detail": "Game Impact 37.0 vs Season Impact 18.0 (2.1x) -- 13pts/15reb/0ast vs Piedmont",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
+    },
+    {
+      "type": "BREAKOUT",
+      "priority": "MEDIUM",
+      "player": "Matheo Coffi",
+      "team": "NJIT",
+      "detail": "Game Impact 38.2 vs Season Impact 19.9 (1.9x) -- 14pts/11reb/2ast vs Navy",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
+    },
+    {
+      "type": "BREAKOUT",
+      "priority": "MEDIUM",
+      "player": "Damone King",
+      "team": "Eastern Kentucky",
+      "detail": "Game Impact 35.4 vs Season Impact 19.5 (1.8x) -- 25pts/2reb/4ast vs Tennessee Martin",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
+    },
+    {
+      "type": "BREAKOUT",
+      "priority": "MEDIUM",
+      "player": "Ja'Corey Lipkins",
+      "team": "UNC Asheville",
+      "detail": "Game Impact 30.3 vs Season Impact 17.7 (1.7x) -- 22pts/4reb/1ast vs Lipscomb",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
+    },
+    {
+      "type": "BREAKOUT",
+      "priority": "MEDIUM",
+      "player": "Thiago Sucatzky",
+      "team": "Stetson",
+      "detail": "Game Impact 33.9 vs Season Impact 19.0 (1.8x) -- 3pts/2reb/11ast vs Trinity Co Jax",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
+    },
+    {
+      "type": "BREAKOUT",
+      "priority": "MEDIUM",
+      "player": "Dom Aekins",
+      "team": "Youngstown St.",
+      "detail": "Game Impact 31.7 vs Season Impact 18.0 (1.8x) -- 21pts/6reb/1ast vs Cleveland St.",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
+    },
+    {
+      "type": "BREAKOUT",
+      "priority": "MEDIUM",
+      "player": "Jai'chaunn Hayes",
+      "team": "Arkansas Pine Bluff",
+      "detail": "Game Impact 29.6 vs Season Impact 11.8 (2.5x) -- 13pts/8reb/2ast vs Saint Louis",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
     },
     {
       "type": "EFFICIENCY_FLAG",
@@ -436,12 +572,1308 @@
       "team": "Missouri St.",
       "detail": "Ranked #64, PPG 16.0, eFG% 39.3",
       "recommendation": "High volume but low efficiency -- may not translate to higher level"
+    },
+    {
+      "type": "EFFICIENCY_FLAG",
+      "priority": "LOW",
+      "player": "Karris Bilal",
+      "team": "Texas Southern",
+      "detail": "Ranked #102, PPG 20.2, eFG% 39.7",
+      "recommendation": "High volume but low efficiency -- may not translate to higher level"
+    },
+    {
+      "type": "EFFICIENCY_FLAG",
+      "priority": "LOW",
+      "player": "D'arrae Goodwin",
+      "team": "Incarnate Word",
+      "detail": "Ranked #103, PPG 13.8, eFG% 37.0",
+      "recommendation": "High volume but low efficiency -- may not translate to higher level"
+    },
+    {
+      "type": "EFFICIENCY_FLAG",
+      "priority": "LOW",
+      "player": "Shane Cherry",
+      "team": "Mercer",
+      "detail": "Ranked #174, PPG 12.9, eFG% 38.2",
+      "recommendation": "High volume but low efficiency -- may not translate to higher level"
+    },
+    {
+      "type": "EFFICIENCY_FLAG",
+      "priority": "LOW",
+      "player": "Chas Lewless",
+      "team": "West Georgia",
+      "detail": "Ranked #302, PPG 13.0, eFG% 36.9",
+      "recommendation": "High volume but low efficiency -- may not translate to higher level"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Kyle Waltz",
+      "team": "Miami OH",
+      "detail": "Ranked #41, PPG 9.5, eFG% 80.0",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Matheo Coffi",
+      "team": "NJIT",
+      "detail": "Ranked #52, PPG 9.7, eFG% 57.7",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Zach Bleshoy",
+      "team": "Chattanooga",
+      "detail": "Ranked #57, PPG 9.7, eFG% 61.8",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Latif Diouf",
+      "team": "Kent St.",
+      "detail": "Ranked #65, PPG 9.3, eFG% 60.9",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "David Simonovic",
+      "team": "Drexel",
+      "detail": "Ranked #75, PPG 9.6, eFG% 62.3",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Ore Odutayo",
+      "team": "Iona",
+      "detail": "Ranked #101, PPG 9.1, eFG% 56.4",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Manning Shareef",
+      "team": "Northern Colorado",
+      "detail": "Ranked #108, PPG 8.8, eFG% 66.7",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "BJ Plummer",
+      "team": "North Florida",
+      "detail": "Ranked #121, PPG 9.7, eFG% 58.1",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Howie Keene",
+      "team": "Montana St.",
+      "detail": "Ranked #124, PPG 7.9, eFG% 70.3",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Timmy Bollin",
+      "team": "Brown",
+      "detail": "Ranked #138, PPG 7.7, eFG% 58.6",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Nate Malosa",
+      "team": "Milwaukee",
+      "detail": "Ranked #140, PPG 7.1, eFG% 55.7",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Jhett Carter",
+      "team": "Wofford",
+      "detail": "Ranked #146, PPG 7.0, eFG% 62.5",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Devin Brown",
+      "team": "Alabama A&M",
+      "detail": "Ranked #152, PPG 9.1, eFG% 57.6",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Ethan Croley",
+      "team": "Jacksonville St.",
+      "detail": "Ranked #156, PPG 8.5, eFG% 61.1",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Gavin Ward",
+      "team": "William & Mary",
+      "detail": "Ranked #159, PPG 9.8, eFG% 67.3",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Iyran Francis",
+      "team": "Louisiana Tech",
+      "detail": "Ranked #164, PPG 7.6, eFG% 71.0",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Petar Ivancic",
+      "team": "Cal St. Bakersfield",
+      "detail": "Ranked #168, PPG 8.0, eFG% 76.5",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Harry Beauchamp",
+      "team": "Central Arkansas",
+      "detail": "Ranked #177, PPG 8.2, eFG% 55.6",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Moussa Konare",
+      "team": "Western Kentucky",
+      "detail": "Ranked #183, PPG 6.8, eFG% 78.3",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Jibbe Sicking",
+      "team": "Kansas City",
+      "detail": "Ranked #184, PPG 7.8, eFG% 55.7",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Markus Maxwell-Grimes",
+      "team": "Mercyhurst",
+      "detail": "Ranked #187, PPG 7.0, eFG% 67.3",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Tamiel Green",
+      "team": "Northern Arizona",
+      "detail": "Ranked #195, PPG 6.1, eFG% 68.4",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Jake Holmes",
+      "team": "UC San Diego",
+      "detail": "Ranked #204, PPG 8.4, eFG% 68.1",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Cameron Elwer",
+      "team": "Furman",
+      "detail": "Ranked #206, PPG 8.6, eFG% 65.8",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Roi Behar",
+      "team": "Bryant",
+      "detail": "Ranked #208, PPG 8.5, eFG% 73.9",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "London Praytor",
+      "team": "Montana St.",
+      "detail": "Ranked #210, PPG 6.7, eFG% 56.9",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "RJ Young",
+      "team": "Central Arkansas",
+      "detail": "Ranked #211, PPG 7.4, eFG% 64.3",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Tyrell Bowles",
+      "team": "LIU",
+      "detail": "Ranked #215, PPG 5.6, eFG% 59.4",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Samuel Obenjo",
+      "team": "Robert Morris",
+      "detail": "Ranked #216, PPG 4.8, eFG% 65.2",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Daniel Ogunyemi",
+      "team": "Yale",
+      "detail": "Ranked #219, PPG 8.1, eFG% 56.1",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Kyler Fox",
+      "team": "Tennessee Tech",
+      "detail": "Ranked #220, PPG 8.5, eFG% 73.9",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Nikas Stuknys",
+      "team": "Tennessee Martin",
+      "detail": "Ranked #224, PPG 4.1, eFG% 62.5",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Mikehi Williams",
+      "team": "Cornell",
+      "detail": "Ranked #227, PPG 8.4, eFG% 76.7",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Eric Dibami",
+      "team": "UC Santa Barbara",
+      "detail": "Ranked #228, PPG 8.3, eFG% 58.6",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Drae Vasser",
+      "team": "Eastern Kentucky",
+      "detail": "Ranked #237, PPG 8.9, eFG% 57.8",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Ries Naugle",
+      "team": "USC Upstate",
+      "detail": "Ranked #241, PPG 9.1, eFG% 57.3",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Cam Hiatt",
+      "team": "Dartmouth",
+      "detail": "Ranked #243, PPG 9.5, eFG% 61.4",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Cortez Graham-Howard",
+      "team": "North Alabama",
+      "detail": "Ranked #244, PPG 7.4, eFG% 69.6",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Garrett Shoemaker",
+      "team": "Southeastern Louisiana",
+      "detail": "Ranked #245, PPG 5.0, eFG% 61.1",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Abdou Yadd",
+      "team": "Sacred Heart",
+      "detail": "Ranked #246, PPG 8.8, eFG% 73.2",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Eze Nwakamma",
+      "team": "LSU New Orleans",
+      "detail": "Ranked #249, PPG 7.8, eFG% 78.3",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Langston Hackworth",
+      "team": "Presbyterian",
+      "detail": "Ranked #253, PPG 6.5, eFG% 59.4",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Nathan Amoran",
+      "team": "Idaho St.",
+      "detail": "Ranked #255, PPG 7.7, eFG% 59.0",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Kobi Pearson",
+      "team": "Stephen F. Austin",
+      "detail": "Ranked #257, PPG 6.2, eFG% 78.1",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Chris Jones",
+      "team": "Georgia St.",
+      "detail": "Ranked #258, PPG 8.8, eFG% 66.7",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Arminas Vilkas",
+      "team": "Tennessee Martin",
+      "detail": "Ranked #259, PPG 7.8, eFG% 63.3",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Zack Parks",
+      "team": "North Dakota",
+      "detail": "Ranked #264, PPG 9.0, eFG% 55.9",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "TJ Drain",
+      "team": "Liberty",
+      "detail": "Ranked #270, PPG 7.5, eFG% 67.7",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Jacobe Whitted",
+      "team": "North Alabama",
+      "detail": "Ranked #298, PPG 6.8, eFG% 55.6",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Alec Squires",
+      "team": "South Dakota St.",
+      "detail": "Ranked #300, PPG 6.7, eFG% 64.7",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Hugo Tidare",
+      "team": "Lipscomb",
+      "detail": "Ranked #312, PPG 7.2, eFG% 60.8",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Luke Soden",
+      "team": "Bucknell",
+      "detail": "Ranked #314, PPG 7.7, eFG% 58.3",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Bobby Crawford",
+      "team": "UT Rio Grande Valley",
+      "detail": "Ranked #318, PPG 4.7, eFG% 75.0",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Camarion Bead",
+      "team": "Central Arkansas",
+      "detail": "Ranked #319, PPG 7.5, eFG% 64.7",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Matt Dann",
+      "team": "Sam Houston St.",
+      "detail": "Ranked #324, PPG 5.3, eFG% 69.2",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Julien Gomez",
+      "team": "Western Michigan",
+      "detail": "Ranked #330, PPG 8.7, eFG% 68.3",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Atuka Bakhtadze",
+      "team": "Kansas City",
+      "detail": "Ranked #331, PPG 6.0, eFG% 68.0",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Bobby Montgomery",
+      "team": "Binghamton",
+      "detail": "Ranked #338, PPG 8.6, eFG% 72.6",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Marcos Gonzales",
+      "team": "The Citadel",
+      "detail": "Ranked #339, PPG 5.0, eFG% 66.7",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Ethan Lin",
+      "team": "Penn",
+      "detail": "Ranked #341, PPG 7.4, eFG% 60.0",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Ted Neal",
+      "team": "Appalachian St.",
+      "detail": "Ranked #343, PPG 4.7, eFG% 60.7",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Troy Plumtree",
+      "team": "Cal Poly",
+      "detail": "Ranked #344, PPG 5.8, eFG% 62.5",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Josh Bowman",
+      "team": "Chattanooga",
+      "detail": "Ranked #345, PPG 5.9, eFG% 63.2",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Gideon Ekukwai",
+      "team": "Delaware St.",
+      "detail": "Ranked #346, PPG 5.3, eFG% 65.4",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Oliver Faubert",
+      "team": "Maine",
+      "detail": "Ranked #348, PPG 8.0, eFG% 61.5",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Kristian Payne",
+      "team": "Cal St. Bakersfield",
+      "detail": "Ranked #350, PPG 5.9, eFG% 65.6",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Landon Vanderwarker",
+      "team": "Kent St.",
+      "detail": "Ranked #354, PPG 6.4, eFG% 73.7",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Jyi Dawkins",
+      "team": "Wofford",
+      "detail": "Ranked #355, PPG 8.0, eFG% 56.9",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Trevor Polite",
+      "team": "Northern Illinois",
+      "detail": "Ranked #363, PPG 5.2, eFG% 78.1",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Alessandro Perotti",
+      "team": "USC Upstate",
+      "detail": "Ranked #371, PPG 7.7, eFG% 63.0",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Eddie Cooke",
+      "team": "Robert Morris",
+      "detail": "Ranked #379, PPG 5.0, eFG% 65.6",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Cheick Sylla",
+      "team": "Massachusetts",
+      "detail": "Ranked #380, PPG 6.2, eFG% 72.7",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Robbie Long",
+      "team": "Loyola MD",
+      "detail": "Ranked #381, PPG 7.8, eFG% 56.1",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Uzziah Buntyn",
+      "team": "Northern Illinois",
+      "detail": "Ranked #382, PPG 7.6, eFG% 63.8",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Blake Nettles",
+      "team": "Jackson St.",
+      "detail": "Ranked #384, PPG 4.5, eFG% 75.0",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Parker Seithel",
+      "team": "Lindenwood",
+      "detail": "Ranked #386, PPG 3.1, eFG% 63.6",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Vladimir Khryapa",
+      "team": "Tennessee Martin",
+      "detail": "Ranked #389, PPG 5.2, eFG% 65.4",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Dylan Benner",
+      "team": "Army",
+      "detail": "Ranked #390, PPG 5.4, eFG% 60.0",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Semaj Stampley",
+      "team": "South Dakota St.",
+      "detail": "Ranked #392, PPG 5.3, eFG% 57.4",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Daye Kaba",
+      "team": "Wagner",
+      "detail": "Ranked #399, PPG 8.0, eFG% 58.3",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Shane Kirker",
+      "team": "Mercyhurst",
+      "detail": "Ranked #404, PPG 4.4, eFG% 63.6",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Seydina N'Diaye",
+      "team": "FIU",
+      "detail": "Ranked #405, PPG 5.3, eFG% 55.6",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Tayeshaun Smith",
+      "team": "Western Carolina",
+      "detail": "Ranked #406, PPG 2.8, eFG% 68.8",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Rokas Zilys",
+      "team": "VMI",
+      "detail": "Ranked #408, PPG 7.8, eFG% 55.1",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Carl Thompson",
+      "team": "Purdue Fort Wayne",
+      "detail": "Ranked #416, PPG 7.7, eFG% 58.3",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Caleb Zhu",
+      "team": "Elon",
+      "detail": "Ranked #417, PPG 4.8, eFG% 56.7",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Isaiah Campbell-Finch",
+      "team": "Samford",
+      "detail": "Ranked #420, PPG 9.2, eFG% 60.0",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Marley Zeller",
+      "team": "Cal St. Fullerton",
+      "detail": "Ranked #421, PPG 5.8, eFG% 61.4",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Trevaun Clark",
+      "team": "UT Arlington",
+      "detail": "Ranked #423, PPG 6.7, eFG% 87.5",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Roderick Williams",
+      "team": "South Alabama",
+      "detail": "Ranked #424, PPG 6.3, eFG% 69.0",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Evan Harrell",
+      "team": "Bellarmine",
+      "detail": "Ranked #428, PPG 4.5, eFG% 62.5",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Ace Meeks",
+      "team": "James Madison",
+      "detail": "Ranked #429, PPG 7.2, eFG% 63.0",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Vasileios Pourlidas",
+      "team": "North Carolina A&T",
+      "detail": "Ranked #444, PPG 4.9, eFG% 58.8",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Derrick Florence",
+      "team": "Louisiana",
+      "detail": "Ranked #446, PPG 2.4, eFG% 100.0",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Alex Montes",
+      "team": "Florida A&M",
+      "detail": "Ranked #449, PPG 7.0, eFG% 55.6",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Will Mortimore",
+      "team": "Charleston",
+      "detail": "Ranked #451, PPG 5.6, eFG% 66.7",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Declan Duru",
+      "team": "UC Santa Barbara",
+      "detail": "Ranked #452, PPG 4.3, eFG% 83.3",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Caden Wilkins",
+      "team": "St. Thomas",
+      "detail": "Ranked #453, PPG 5.9, eFG% 60.3",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Chris Adlam",
+      "team": "East Texas A&M",
+      "detail": "Ranked #454, PPG 7.8, eFG% 80.0",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Will Feagles",
+      "team": "William & Mary",
+      "detail": "Ranked #457, PPG 7.1, eFG% 58.1",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Jordan Charles",
+      "team": "UC Santa Barbara",
+      "detail": "Ranked #458, PPG 5.2, eFG% 62.5",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Elijah Parker",
+      "team": "Central Connecticut",
+      "detail": "Ranked #467, PPG 4.1, eFG% 61.8",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Julius Gizzi",
+      "team": "Bellarmine",
+      "detail": "Ranked #471, PPG 7.0, eFG% 65.2",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Jerrin Samuel",
+      "team": "Furman",
+      "detail": "Ranked #472, PPG 4.7, eFG% 100.0",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Isaiah Brown",
+      "team": "North Florida",
+      "detail": "Ranked #473, PPG 3.9, eFG% 61.5",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Che Brogan",
+      "team": "Ohio",
+      "detail": "Ranked #477, PPG 5.5, eFG% 65.4",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Abou Magassa",
+      "team": "UNC Asheville",
+      "detail": "Ranked #495, PPG 3.4, eFG% 55.6",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Alliou Fall",
+      "team": "Iona",
+      "detail": "Ranked #499, PPG 3.4, eFG% 64.7",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Isaiah Williams",
+      "team": "Wright St.",
+      "detail": "Ranked #501, PPG 3.9, eFG% 68.4",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "DeMarcus Surratt",
+      "team": "Bellarmine",
+      "detail": "Ranked #511, PPG 5.3, eFG% 56.2",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Trey Pearson",
+      "team": "High Point",
+      "detail": "Ranked #512, PPG 4.9, eFG% 65.9",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Sam Nosakhare",
+      "team": "Gardner Webb",
+      "detail": "Ranked #522, PPG 2.5, eFG% 61.5",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Zion Ibekwe",
+      "team": "Hampton",
+      "detail": "Ranked #523, PPG 5.3, eFG% 64.7",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Anton Safin",
+      "team": "Cal Baptist",
+      "detail": "Ranked #528, PPG 3.2, eFG% 61.5",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Xavier Blake",
+      "team": "Hofstra",
+      "detail": "Ranked #532, PPG 7.6, eFG% 66.7",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Kai McGrew",
+      "team": "Ball St.",
+      "detail": "Ranked #537, PPG 2.9, eFG% 55.6",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Jaden Vance",
+      "team": "UC San Diego",
+      "detail": "Ranked #538, PPG 4.8, eFG% 61.8",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "CJ Geathers",
+      "team": "Arkansas St.",
+      "detail": "Ranked #542, PPG 6.1, eFG% 55.9",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Alan Gballou",
+      "team": "Eastern Washington",
+      "detail": "Ranked #548, PPG 4.6, eFG% 57.9",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Cam Swearengen",
+      "team": "South Dakota St.",
+      "detail": "Ranked #553, PPG 4.0, eFG% 71.4",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "EJ Vernon",
+      "team": "Boston University",
+      "detail": "Ranked #554, PPG 4.6, eFG% 58.6",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Preston Copeland",
+      "team": "Miami OH",
+      "detail": "Ranked #557, PPG 3.7, eFG% 80.0",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Nic McLean",
+      "team": "Queens",
+      "detail": "Ranked #558, PPG 4.5, eFG% 56.2",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Aidan Losiewicz",
+      "team": "New Haven",
+      "detail": "Ranked #562, PPG 4.9, eFG% 66.1",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Maruan Cicic",
+      "team": "Green Bay",
+      "detail": "Ranked #564, PPG 2.8, eFG% 80.0",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "DJ Daniel",
+      "team": "Gardner Webb",
+      "detail": "Ranked #565, PPG 4.4, eFG% 56.5",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Alex Kazanecki",
+      "team": "Delaware",
+      "detail": "Ranked #570, PPG 3.9, eFG% 60.0",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Jafet Valencia",
+      "team": "Delaware",
+      "detail": "Ranked #571, PPG 1.7, eFG% 83.3",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Rrezon Elezaj",
+      "team": "Appalachian St.",
+      "detail": "Ranked #574, PPG 2.5, eFG% 66.7",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Kobe Edwards",
+      "team": "Charleston",
+      "detail": "Ranked #575, PPG 4.1, eFG% 65.4",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Krisnan-Cole Ioane",
+      "team": "Incarnate Word",
+      "detail": "Ranked #584, PPG 2.6, eFG% 71.4",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Mert Kocagozoglu",
+      "team": "Bucknell",
+      "detail": "Ranked #585, PPG 2.8, eFG% 66.7",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Luke Mayberry",
+      "team": "Navy",
+      "detail": "Ranked #586, PPG 2.9, eFG% 62.5",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Ethan Griffin",
+      "team": "Alcorn St.",
+      "detail": "Ranked #589, PPG 2.7, eFG% 58.7",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Martin Giant",
+      "team": "UNC Greensboro",
+      "detail": "Ranked #605, PPG 3.4, eFG% 67.7",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Moek Icke",
+      "team": "Ohio",
+      "detail": "Ranked #606, PPG 7.0, eFG% 60.0",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Colton Watson",
+      "team": "Lehigh",
+      "detail": "Ranked #607, PPG 4.0, eFG% 55.6",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Grant Gondrezick",
+      "team": "Jacksonville St.",
+      "detail": "Ranked #608, PPG 3.6, eFG% 63.9",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Jason Scott",
+      "team": "Cal Poly",
+      "detail": "Ranked #622, PPG 5.0, eFG% 90.9",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Logan Rodriguez",
+      "team": "Marist",
+      "detail": "Ranked #627, PPG 4.0, eFG% 57.1",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Tomas Valentiny",
+      "team": "Stony Brook",
+      "detail": "Ranked #647, PPG 2.7, eFG% 61.1",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Liam Koelsch",
+      "team": "Northeastern",
+      "detail": "Ranked #649, PPG 1.6, eFG% 66.7",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Ian Bailey",
+      "team": "UNC Asheville",
+      "detail": "Ranked #651, PPG 5.0, eFG% 70.0",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Kean Webb",
+      "team": "Albany",
+      "detail": "Ranked #657, PPG 2.3, eFG% 66.7",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Oliver Spence",
+      "team": "Morgan St.",
+      "detail": "Ranked #660, PPG 2.4, eFG% 58.3",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Adam Tokpah",
+      "team": "Alcorn St.",
+      "detail": "Ranked #675, PPG 1.4, eFG% 57.1",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Trey Buchanan",
+      "team": "South Dakota St.",
+      "detail": "Ranked #677, PPG 2.5, eFG% 62.5",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Or Ashkenazi",
+      "team": "Lipscomb",
+      "detail": "Ranked #686, PPG 2.7, eFG% 55.6",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Romari Robinson",
+      "team": "Sacramento St.",
+      "detail": "Ranked #695, PPG 3.2, eFG% 81.2",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "AJ McPeters",
+      "team": "Nicholls",
+      "detail": "Ranked #715, PPG 3.0, eFG% 58.3",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Caleb Thomas",
+      "team": "Lehigh",
+      "detail": "Ranked #720, PPG 4.5, eFG% 57.1",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Will Fowler",
+      "team": "Canisius",
+      "detail": "Ranked #728, PPG 3.4, eFG% 68.4",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Heri Bukinga",
+      "team": "Nebraska Omaha",
+      "detail": "Ranked #738, PPG 1.7, eFG% 60.0",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Logan Johnson",
+      "team": "UNC Asheville",
+      "detail": "Ranked #744, PPG 2.0, eFG% 62.5",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Chidi Nwigwe",
+      "team": "Sacramento St.",
+      "detail": "Ranked #749, PPG 2.2, eFG% 57.1",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Xavier Shegog",
+      "team": "West Georgia",
+      "detail": "Ranked #755, PPG 2.2, eFG% 62.5",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "DJ Sandi",
+      "team": "American",
+      "detail": "Ranked #771, PPG 1.0, eFG% 66.7",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "LOW",
+      "player": "Armani Theus",
+      "team": "Abilene Christian",
+      "detail": "Ranked #785, PPG 1.0, eFG% 66.7",
+      "recommendation": "Efficient but minimal scoring volume -- limited transfer appeal"
     }
   ],
   "summary": {
-    "total_flags": 54,
+    "total_flags": 233,
     "high_priority": 2,
-    "medium_priority": 50,
-    "low_priority": 2
+    "medium_priority": 67,
+    "low_priority": 164
   }
 }
