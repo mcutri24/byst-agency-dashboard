@@ -1,0 +1,74 @@
+[Thu 12/03/2026  9:34:28.02] === DAILY PIPELINE START === 
+[Thu 12/03/2026  9:34:28.03] Step 1: Generating daily report... 
+============================================================
+  DAILY TOP PERFORMERS — Games of 2026-12-02
+============================================================
+
+Loading data...
+  Team map: 365 teams
+  Roster loaded: 4459 players
+  Loading weekly prospects from: Weekly_DI_Stats_2026-12-02.xlsx
+  Weekly prospects loaded: 805 players
+  Target teams (Low Mid + Low DI): 219
+
+Fetching ESPN scoreboard for 2026-12-02...
+  Final games found: 7
+  Games involving Low Mid/Low DI teams: 1
+
+Fetching box scores for 1 games...
+  [1/1] C Arkansas @ Houston (38-77)
+
+  Total player performances parsed: 26
+
+Filtering to Fr/So on Low Mid + Low DI teams...
+  Fr/So performances: 5
+
+============================================================
+  TOP 5 PERFORMERS — 2026-12-02
+============================================================
+   1. Ty Robinson            Central Arkansas     11pts  3reb  2ast (vs Houston, L) Score: 30.8
+   2. Simm-Marten Saadi      Central Arkansas      9pts  1reb  1ast (vs Houston, L) Score: 16.5
+   3. Luke Moore             Central Arkansas      3pts  2reb  3ast (vs Houston, L) Score: 14.9
+   4. Harry Beauchamp        Central Arkansas      5pts  3reb  1ast (vs Houston, L) Score: 13.2
+   5. Camarion Bead          Central Arkansas      2pts  2reb  0ast (vs Houston, L) Score: 10.5
+
+Building Excel: Daily_Top_Performers_2026-12-02.xlsx
+  5 top performers
+  Saved: C:\Users\mcutr\Claude Code Project\CBB-Agency-Analytics\data\reports\Daily_Top_Performers_2026-12-02.xlsx
+[Thu 12/03/2026  9:34:37.86] Exit code: 0 
+[Thu 12/03/2026  9:34:37.89] Step 2: Validating report... 
+== Daily Report Validation ==
+  [PASS] Report file exists
+  File: Daily_Top_Performers_2026-12-02.xlsx
+  [PASS] Column count - expected 26, got 26
+  [PASS] Header names - got ['Rank', 'Score', 'Player', 'Pos', 'Ht', 'Class']...
+  [PASS] Row count - 5 data rows
+  [PASS] No duplicate players
+  [PASS] All tiers valid
+  [PASS] All classes valid
+  [PASS] Scores in range - range [10.5, 30.8]
+
+  Result: ALL CHECKS PASSED
+[Thu 12/03/2026  9:34:40.99] Exit code: 0 
+[Thu 12/03/2026  9:34:41.01] Step 3: Running prospect auditor (daily)... 
+== Prospect Auditor (daily) -- 2026-12-02 ==
+  Reading: Daily_Top_Performers_2026-12-02.xlsx
+  Accumulated: 5 new, 5 total players tracked
+  Saved: daily_accumulator.json
+[Thu 12/03/2026  9:34:44.30] Exit code: 0 
+[Thu 12/03/2026  9:34:44.33] Step 4: Data quality check... 
+== Data Quality Monitor -- 2026-12-02 ==
+  [PASS] ESPN API reachable - status 200
+  [PASS] Game count - 7 games found
+  [PASS] Team map freshness - 4 days old
+  [PASS] KenPom roster file - kenpom_roster_2027.csv (0 days old)
+
+  Result: ALL CHECKS PASSED
+[Thu 12/03/2026  9:34:46.70] Exit code: 0 
+[Thu 12/03/2026  9:34:46.72] Step 5: Sending daily email... 
+== Daily Email Digest -- 2026-12-02 ==
+  Email sent to: mcutri24@gmail.com, psaifi35@gmail.com
+
+  Result: SENT
+[Thu 12/03/2026  9:34:52.19] Exit code: 0 
+[Thu 12/03/2026  9:34:52.21] === DAILY PIPELINE COMPLETE === 

@@ -1,0 +1,447 @@
+{
+  "audit_date": "2026-12-02",
+  "game_week": "2026-11-26 to 2026-12-02",
+  "weekly_report": "Weekly_DI_Stats_2026-12-02.xlsx",
+  "prospects_count": 805,
+  "daily_players_tracked": 4,
+  "flags": [
+    {
+      "type": "RISING",
+      "priority": "HIGH",
+      "player": "Chris Jones",
+      "team": "Georgia St.",
+      "detail": "TVS 49.8 -> 59.0 (+9.2), rank #417 -> #258",
+      "recommendation": "Breakout candidate -- prioritize for outreach"
+    },
+    {
+      "type": "RISING",
+      "priority": "HIGH",
+      "player": "Oliver Faubert",
+      "team": "Maine",
+      "detail": "TVS 46.3 -> 54.4 (+8.1), rank #495 -> #348",
+      "recommendation": "Breakout candidate -- prioritize for outreach"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Tim Ibukunoluwa",
+      "team": "Siena",
+      "detail": "Ranked #1 (TVS: 86.4, PPG: 25.0), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Mohamed Diakite",
+      "team": "East Texas A&M",
+      "detail": "Ranked #2 (TVS: 85.9, PPG: 15.8), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Mohammad Habhab",
+      "team": "Eastern Michigan",
+      "detail": "Ranked #3 (TVS: 85.3, PPG: 15.9), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Sasha Savkov",
+      "team": "Tennessee Martin",
+      "detail": "Ranked #4 (TVS: 84.7, PPG: 11.6), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Clayton Parker",
+      "team": "Morehead St.",
+      "detail": "Ranked #5 (TVS: 84.5, PPG: 19.8), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Keshawn Fisher",
+      "team": "Winthrop",
+      "detail": "Ranked #6 (TVS: 83.8, PPG: 20.2), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Kellen Pickett",
+      "team": "Wright St.",
+      "detail": "Ranked #7 (TVS: 83.4, PPG: 13.8), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Lucas Toukam",
+      "team": "Northern Arizona",
+      "detail": "Ranked #8 (TVS: 82.3, PPG: 16.9), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Jess Esso Essis",
+      "team": "Cal Poly",
+      "detail": "Ranked #9 (TVS: 82.0, PPG: 13.0), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Eli Sancomb",
+      "team": "Liberty",
+      "detail": "Ranked #10 (TVS: 80.6, PPG: 17.6), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Dusan Makitan",
+      "team": "Ohio",
+      "detail": "Ranked #11 (TVS: 80.1, PPG: 12.3), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Chris Komin",
+      "team": "Northern Arizona",
+      "detail": "Ranked #12 (TVS: 80.1, PPG: 18.9), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Caleb Sanders",
+      "team": "Tennessee Tech",
+      "detail": "Ranked #13 (TVS: 79.2, PPG: 17.8), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Shareef Jackson",
+      "team": "Lafayette",
+      "detail": "Ranked #14 (TVS: 79.0, PPG: 12.4), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Malachi Johnson",
+      "team": "Idaho St.",
+      "detail": "Ranked #15 (TVS: 78.3, PPG: 16.9), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Davi Remagen",
+      "team": "Tennessee Martin",
+      "detail": "Ranked #16 (TVS: 78.3, PPG: 19.1), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Trent Egbiremolen",
+      "team": "Siena",
+      "detail": "Ranked #17 (TVS: 77.8, PPG: 16.1), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Panagiotis Pagonis",
+      "team": "Drexel",
+      "detail": "Ranked #18 (TVS: 77.6, PPG: 10.0), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Boden Williams",
+      "team": "Oral Roberts",
+      "detail": "Ranked #19 (TVS: 77.4, PPG: 14.2), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Andrew Alekseyenko",
+      "team": "Colgate",
+      "detail": "Ranked #20 (TVS: 77.4, PPG: 17.6), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Caleb Jones",
+      "team": "Queens",
+      "detail": "Ranked #21 (TVS: 77.2, PPG: 14.0), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Drew Harris",
+      "team": "Howard",
+      "detail": "Ranked #22 (TVS: 77.2, PPG: 11.1), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Bryce Slay",
+      "team": "Marshall",
+      "detail": "Ranked #23 (TVS: 76.9, PPG: 17.2), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Owen Mackay",
+      "team": "Utah Tech",
+      "detail": "Ranked #24 (TVS: 76.8, PPG: 11.6), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Zander Carter",
+      "team": "Liberty",
+      "detail": "Ranked #25 (TVS: 76.2, PPG: 13.9), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Dorian Grosber",
+      "team": "Northeastern",
+      "detail": "Ranked #26 (TVS: 75.9, PPG: 9.6), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Noah Lewis",
+      "team": "Wright St.",
+      "detail": "Ranked #27 (TVS: 75.8, PPG: 10.2), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Josh Dalton",
+      "team": "Elon",
+      "detail": "Ranked #28 (TVS: 75.7, PPG: 12.4), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Devyn Martin",
+      "team": "Lipscomb",
+      "detail": "Ranked #29 (TVS: 75.7, PPG: 16.0), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Kobe McDowell-White",
+      "team": "Chattanooga",
+      "detail": "Ranked #30 (TVS: 75.5, PPG: 14.8), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Riley Jacobs",
+      "team": "UMBC",
+      "detail": "Ranked #31 (TVS: 75.4, PPG: 9.3), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Madden Collins",
+      "team": "American",
+      "detail": "Ranked #32 (TVS: 75.4, PPG: 19.6), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Bryce Cofield",
+      "team": "Cal St. Bakersfield",
+      "detail": "Ranked #33 (TVS: 75.2, PPG: 12.6), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Cutter Sisk",
+      "team": "Wofford",
+      "detail": "Ranked #34 (TVS: 75.2, PPG: 13.4), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Sam Donald",
+      "team": "Bellarmine",
+      "detail": "Ranked #35 (TVS: 75.2, PPG: 11.2), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Jaylon Dean-Vines",
+      "team": "McNeese",
+      "detail": "Ranked #36 (TVS: 75.0, PPG: 11.7), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Myles Mayfield",
+      "team": "UNC Asheville",
+      "detail": "Ranked #37 (TVS: 74.8, PPG: 12.3), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Aaron Ekwere",
+      "team": "The Citadel",
+      "detail": "Ranked #38 (TVS: 74.7, PPG: 13.2), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Timeo Pons",
+      "team": "Abilene Christian",
+      "detail": "Ranked #39 (TVS: 74.6, PPG: 12.7), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Hayden Wood",
+      "team": "Jacksonville",
+      "detail": "Ranked #40 (TVS: 74.6, PPG: 19.0), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Kyle Waltz",
+      "team": "Miami OH",
+      "detail": "Ranked #41 (TVS: 74.5, PPG: 9.5), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Yaroslav Nikonov",
+      "team": "Portland St.",
+      "detail": "Ranked #42 (TVS: 74.5, PPG: 16.9), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Declan Wucherpfennig",
+      "team": "Fairfield",
+      "detail": "Ranked #43 (TVS: 74.4, PPG: 17.5), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Ty Robinson",
+      "team": "Central Arkansas",
+      "detail": "Ranked #44 (TVS: 74.4, PPG: 15.0), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Zyree Collins",
+      "team": "Austin Peay",
+      "detail": "Ranked #45 (TVS: 74.3, PPG: 22.9), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Davis Kern",
+      "team": "South Dakota St.",
+      "detail": "Ranked #46 (TVS: 74.2, PPG: 13.1), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Zacch Wiggins",
+      "team": "Old Dominion",
+      "detail": "Ranked #47 (TVS: 74.1, PPG: 13.2), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Lenny Anigbata",
+      "team": "Chattanooga",
+      "detail": "Ranked #48 (TVS: 73.6, PPG: 11.4), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Felipe Minzer",
+      "team": "Austin Peay",
+      "detail": "Ranked #49 (TVS: 73.6, PPG: 9.6), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "OVERRATED",
+      "priority": "MEDIUM",
+      "player": "Amir Taylor",
+      "team": "Kennesaw St.",
+      "detail": "Ranked #50 (TVS: 73.5, PPG: 10.7), but 0 daily top-25 appearances",
+      "recommendation": "May have inflated stats from weak opponents or low game count"
+    },
+    {
+      "type": "EFFICIENCY_FLAG",
+      "priority": "LOW",
+      "player": "Jordan Skyers",
+      "team": "Norfolk St.",
+      "detail": "Ranked #63, PPG 14.2, eFG% 39.3",
+      "recommendation": "High volume but low efficiency -- may not translate to higher level"
+    },
+    {
+      "type": "EFFICIENCY_FLAG",
+      "priority": "LOW",
+      "player": "Andrej Acimovic",
+      "team": "Missouri St.",
+      "detail": "Ranked #64, PPG 16.0, eFG% 39.3",
+      "recommendation": "High volume but low efficiency -- may not translate to higher level"
+    }
+  ],
+  "summary": {
+    "total_flags": 54,
+    "high_priority": 2,
+    "medium_priority": 50,
+    "low_priority": 2
+  }
+}
