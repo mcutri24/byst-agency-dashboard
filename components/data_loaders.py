@@ -197,7 +197,7 @@ def parse_pipeline_log(path: str) -> dict[str, Any]:
     }
 
     try:
-        with open(path, "r", encoding="utf-8") as fh:
+        with open(path, "r", encoding="utf-8", errors="replace") as fh:
             lines = fh.readlines()
     except OSError:
         return result
