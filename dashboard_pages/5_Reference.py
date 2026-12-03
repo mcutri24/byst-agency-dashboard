@@ -107,10 +107,10 @@ def main() -> None:
             "scripts/prospect_auditor.py",
             "Daily (accumulate) + Weekly (audit)",
             "Core intelligence agent. <strong>Daily:</strong> reads daily Excel, accumulates "
-            "appearances/scores/trends in daily_accumulator.json. <strong>Weekly:</strong> "
-            "cross-reference audit comparing daily standouts vs weekly rankings, generates "
-            "flags (RISING, OVERRATED, DROPPING, etc.), computes WoW changes, archives to "
-            "audit_history.json.",
+            "appearances, scores, game impacts, and trends in daily_accumulator.json. "
+            "<strong>Weekly:</strong> cross-reference audit comparing daily standouts vs weekly "
+            "rankings, generates flags (RISING, DROPPING, BREAKOUT, LOW_VOLUME, USAGE, "
+            "EFFICIENCY_FLAG), computes WoW changes, archives to audit_history.json.",
         ),
         unsafe_allow_html=True,
     )
@@ -146,39 +146,35 @@ def main() -> None:
 
     flag_rows = [
         [
-            f'<span style="font-weight:700;">MISSING_PROSPECT</span>',
-            f'<span style="color:{RED};">HIGH</span>',
-            "3+ daily top-25 appearances, avg score &ge; 25, but absent or ranked &gt;200 on weekly Prospects",
-        ],
-        [
             f'<span style="font-weight:700;">RISING</span>',
             f'<span style="color:{RED};">HIGH</span>',
             "TVS increased &ge; 8 points week-over-week",
         ],
         [
+            f'<span style="font-weight:700;">DROPPING</span>',
+            f'<span style="color:{RED};">HIGH</span>',
+            "TVS decreased &ge; 8 points week-over-week",
+        ],
+        [
             f'<span style="font-weight:700;">BREAKOUT</span>',
             f'<span style="color:{GOLD};">MEDIUM</span>',
-            "First daily top-25 appearance with score &ge; 40",
+            "Game Impact &ge; 1.5x Season Impact AND &ge; 20. "
+            "Impact = PTS + REB&times;1.2 + AST&times;1.5 + STL&times;2 + BLK&times;2",
         ],
         [
-            f'<span style="font-weight:700;">OVERRATED</span>',
+            f'<span style="font-weight:700;">LOW_VOLUME</span>',
             f'<span style="color:{GOLD};">MEDIUM</span>',
-            "Weekly rank &le; 50, but 0 daily appearances in past 7 days",
+            "eFG% &gt; 55% but PPG &lt; 10 — efficient but minimal scoring volume",
         ],
         [
-            f'<span style="font-weight:700;">DROPPING</span>',
-            f'<span style="color:{GOLD};">MEDIUM</span>',
-            "TVS decreased &ge; 8 points week-over-week",
+            f'<span style="font-weight:700;">USAGE</span>',
+            f'<span style="color:rgba(255,255,255,0.35);">LOW</span>',
+            "Usage% &gt; 25% and eFG% &lt; 50% — high usage but inefficient, production may be volume-driven",
         ],
         [
             f'<span style="font-weight:700;">EFFICIENCY_FLAG</span>',
             f'<span style="color:rgba(255,255,255,0.35);">LOW</span>',
-            "Weekly rank &le; 100, PPG &ge; 12, but eFG% &lt; 40%",
-        ],
-        [
-            f'<span style="font-weight:700;">LOW_VOLUME</span>',
-            f'<span style="color:rgba(255,255,255,0.35);">LOW</span>',
-            "Weekly rank &le; 100, eFG% &gt; 55%, but PPG &lt; 6",
+            "PPG &gt; 12 but eFG% &lt; 40% — high volume, low efficiency",
         ],
     ]
 
@@ -326,6 +322,7 @@ def main() -> None:
         "prospect_auditor.py --daily",
         "data_quality_monitor.py",
         "email_digest.py --daily",
+        "sync_dashboard.bat",
     ]
     daily_html = "".join(
         f'<div style="padding:0.35rem 0; font-size:0.82rem; color:{TEXT_DIM}; '
@@ -347,6 +344,7 @@ def main() -> None:
         "report_validator.py --weekly",
         "prospect_auditor.py --weekly",
         "email_digest.py --weekly",
+        "sync_dashboard.bat",
     ]
     weekly_html = "".join(
         f'<div style="padding:0.35rem 0; font-size:0.82rem; color:{TEXT_DIM}; '
