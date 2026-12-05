@@ -3004,6 +3004,11 @@
           "trend": "new"
         }
       }
+    },
+    {
+      "audit_date": "2026-12-04",
+      "player_count": 0,
+      "players": {}
     }
   ]
 }
