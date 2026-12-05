@@ -110,7 +110,8 @@ def main() -> None:
             "appearances, scores, game impacts, and trends in daily_accumulator.json. "
             "<strong>Weekly:</strong> cross-reference audit comparing daily standouts vs weekly "
             "rankings, generates flags (RISING, DROPPING, BREAKOUT, LOW_VOLUME, USAGE, "
-            "EFFICIENCY_FLAG), computes WoW changes, archives to audit_history.json.",
+            "EFFICIENCY_FLAG), writes Flag column directly into the weekly Excel Prospects "
+            "tab (color-coded by priority), computes WoW changes, archives to audit_history.json.",
         ),
         unsafe_allow_html=True,
     )
@@ -133,8 +134,8 @@ def main() -> None:
             "scripts/email_digest.py",
             "After daily + weekly pipelines",
             "Gmail SMTP emails with Excel attachments. <strong>Daily:</strong> top performers "
-            "Excel + brief summary. <strong>Weekly:</strong> prospects Excel + count + flag "
-            "summary. Recipients via AGENCY_EMAILS in .env.",
+            "Excel + brief summary. <strong>Weekly:</strong> prospects Excel (includes Flag column "
+            "from audit) + count + flag summary. Recipients via AGENCY_EMAILS in .env.",
         ),
         unsafe_allow_html=True,
     )
@@ -164,12 +165,12 @@ def main() -> None:
         [
             f'<span style="font-weight:700;">LOW_VOLUME</span>',
             f'<span style="color:{GOLD};">MEDIUM</span>',
-            "eFG% &gt; 55% but PPG &lt; 10 — efficient but minimal scoring volume",
+            "eFG% &gt; 55% and Usage% &lt; 15% and PPG &gt; 5 — very efficient but underutilized, hidden gem with breakout potential",
         ],
         [
             f'<span style="font-weight:700;">USAGE</span>',
             f'<span style="color:rgba(255,255,255,0.35);">LOW</span>',
-            "Usage% &gt; 25% and eFG% &lt; 50% — high usage but inefficient, production may be volume-driven",
+            "Usage% &gt; 25% and eFG% &lt; 40% and PPG &gt; 10 — high usage but inefficient, production may be volume-driven",
         ],
         [
             f'<span style="font-weight:700;">EFFICIENCY_FLAG</span>',
