@@ -7,11 +7,14 @@ import pandas as pd
 import streamlit as st
 
 from components.theme import (
+    BYST_BRIGHT,
     EXCEL_GREEN_BG,
     EXCEL_GREEN_FG,
     EXCEL_LIGHT_GREEN_BG,
     EXCEL_RED_BG,
     EXCEL_YELLOW_BG,
+    GOLD,
+    RED,
     TEXT_MUTED,
     inject_css,
     page_footer,
@@ -109,8 +112,9 @@ has_conf = "Conf" in df.columns
 has_class = "Class" in df.columns
 has_pos = "Pos" in df.columns
 has_tier = "Tier" in df.columns
+has_flag = "Flag" in df.columns and df["Flag"].fillna("").str.strip().ne("").any()
 
-num_filters = sum([has_conf, has_class, has_pos, has_tier, True])  # TVS slider
+num_filters = sum([has_conf, has_class, has_pos, has_tier, has_flag, True])  # TVS slider
 cols = st.columns(num_filters)
 idx = 0
 
@@ -146,6 +150,21 @@ if has_tier:
 else:
     sel_tier = "All"
 
+if has_flag:
+    with cols[idx]:
+        # Build unique flag types from comma-separated values
+        all_flags = set()
+        for val in df["Flag"].dropna():
+            for f in str(val).split(","):
+                f = f.strip()
+                if f:
+                    all_flags.add(f)
+        flag_opts = ["All", "Flagged Only"] + sorted(all_flags)
+        sel_flag = st.selectbox("Flag", flag_opts, index=0)
+    idx += 1
+else:
+    sel_flag = "All"
+
 with cols[idx]:
     min_tvs = st.slider("Min TVS", 0, 100, 0, step=5)
 
@@ -159,6 +178,10 @@ if sel_pos != "All" and "Pos" in filtered.columns:
     filtered = filtered[filtered["Pos"] == sel_pos]
 if sel_tier != "All" and "Tier" in filtered.columns:
     filtered = filtered[filtered["Tier"] == sel_tier]
+if sel_flag == "Flagged Only" and "Flag" in filtered.columns:
+    filtered = filtered[filtered["Flag"].fillna("").str.strip().ne("")]
+elif sel_flag not in ("All", "Flagged Only") and "Flag" in filtered.columns:
+    filtered = filtered[filtered["Flag"].fillna("").str.contains(sel_flag, na=False)]
 if min_tvs > 0 and "Score" in filtered.columns:
     filtered = filtered[filtered["Score"] >= min_tvs]
 
@@ -166,7 +189,7 @@ if min_tvs > 0 and "Score" in filtered.columns:
 # Display column ordering — match Excel Prospects sheet
 # ---------------------------------------------------------------------------
 display_order = [
-    "Rank", "Score", "Grade",
+    "Rank", "Score", "Grade", "Flag",
     "Player", "Pos", "Ht", "Wt", "Class", "Team", "Conf", "Tier",
     "Record", "GP", "GS", "Min%", "MPG",
     "PPG", "RPG", "APG", "SPG", "BPG", "3PM PG", "FTM PG",
@@ -250,6 +273,21 @@ def _style_usage(val):
     return ""
 
 
+def _style_flag(val):
+    """Flag column: color by priority."""
+    s = str(val).strip() if pd.notna(val) else ""
+    if not s:
+        return ""
+    high = {"RISING", "DROPPING"}
+    medium = {"BREAKOUT", "LOW_VOLUME"}
+    flags = {f.strip() for f in s.split(",")}
+    if flags & high:
+        return f"background-color: {RED}; color: #000; font-weight: bold"
+    if flags & medium:
+        return f"background-color: {GOLD}; color: #000; font-weight: bold"
+    return f"background-color: {BYST_BRIGHT}; color: #000; font-weight: bold"
+
+
 # Apply conditional formatting
 styled = filtered.style
 if "Score" in filtered.columns:
@@ -262,6 +300,8 @@ if "eFG%" in filtered.columns:
     styled = styled.map(_style_efg, subset=["eFG%"])
 if "Usage%" in filtered.columns:
     styled = styled.map(_style_usage, subset=["Usage%"])
+if "Flag" in filtered.columns:
+    styled = styled.map(_style_flag, subset=["Flag"])
 
 # ---------------------------------------------------------------------------
 # Column config — match Excel number formats
