@@ -1,0 +1,23 @@
+[Mon 12/07/2026  8:58:42.86] === WEEKLY PIPELINE START === 
+[Mon 12/07/2026  8:58:42.88] Step 1: Generating weekly report... 
+
+============================================================
+  SCRAPING KENPOM DATA — 2026-27 SEASON
+============================================================
+
+Logging into kenpom.com...
+  Logged in.
+
+--- 2026-27 ---
+  Teams 2027: 365 rows -> kenpom_teams_2027.csv
+    [1/365] Houston: 12 players
+    [2/365] Illinois: 14 players
+    [3/365] Vanderbilt: 14 players
+    [4/365] Kansas: 16 players
+    [5/365] Duke: 12 players
+    [6/365] Florida: 14 players
+    [7/365] Arizona: 11 players
+    [8/365] Miami FL: 13 players
+    [9/365] Texas: 11 players
+    [10/365] St. John's: 14 players
+    [11/365] Virginia: 14 players

@@ -1,0 +1,119 @@
+[Mon 12/07/2026  8:58:41.93] === DAILY PIPELINE START === 
+[Mon 12/07/2026  8:58:41.94] Step 1: Generating daily report... 
+============================================================
+  DAILY TOP PERFORMERS — Games of 2026-12-06
+============================================================
+
+Loading data...
+  Team map: 365 teams
+  Roster loaded: 4459 players
+  Loading weekly prospects from: Weekly_DI_Stats_2026-12-02.xlsx
+  Weekly prospects loaded: 805 players
+  Target teams (Low Mid + Low DI): 219
+
+Fetching ESPN scoreboard for 2026-12-06...
+  Final games found: 41
+  Games involving Low Mid/Low DI teams: 33
+
+Fetching box scores for 33 games...
+  [1/33] Vermont @ Florida (47-87)
+  [2/33] UT Martin @ South Carolina (57-64)
+  [3/33] Fairfield @ Merrimack (60-67)
+  [4/33] S Indiana @ Indiana St (65-64)
+  [5/33] Marist @ Iona (55-57)
+  [6/33] Princeton @ Northeastern (72-77)
+  [7/33] Mount St Marys @ Canisius (68-65)
+  [8/33] Le Moyne @ Clemson (40-64)
+  [9/33] American @ UCF (58-86)
+  [10/33] Wake Forest @ UMass (88-59)
+  [11/33] North Alabama @ Charlotte (78-89)
+  [12/33] Davidson @ Charleston (98-79)
+  [13/33] Sacred Heart @ Saint Peter's (64-79)
+  [14/33] Siena @ Quinnipiac (99-78)
+  [15/33] Rider @ Niagara (75-80)
+  [16/33] Alice Lloyd @ UNC Asheville (59-109)
+  [17/33] NC Wesleyan @ Elon (68-102)
+  [18/33] Will Peace @ High Point (61-127)
+  [19/33] Maine Maritime @ Dartmouth (61-98)
+  [20/33] Louisiana @ Tulane (78-73)
+  [21/33] Navy @ Air Force (74-88)
+  [22/33] SE Missouri @ Saint Louis (73-98)
+  [23/33] Little Rock @ Arkansas St (77-88)
+  [24/33] Brown @ C Connecticut (65-76)
+  [25/33] N Dakota St @ Washington St (95-86)
+  [26/33] Louisiana Tech @ Jax State (74-55)
+  [27/33] Miss Valley St @ North Texas (60-67)
+  [28/33] Longwood @ James Madison (81-79)
+  [29/33] AR-Pine Bluff @ Texas A&M (42-120)
+  [30/33] E Kentucky @ Auburn (60-95)
+  [31/33] Medgar Evers @ New Haven (45-88)
+  [32/33] Life Univ @ West Georgia (56-92)
+  [33/33] Tulsa @ Missouri St (75-50)
+
+  Total player performances parsed: 740
+
+Filtering to Fr/So on Low Mid + Low DI teams...
+  Fr/So performances: 115
+
+============================================================
+  TOP 25 PERFORMERS — 2026-12-06
+============================================================
+   1. Jaziah Harper          North Dakota St.     26pts  6reb  2ast (vs Washington St., W) Score: 58.7
+   2. Jaylen Fenner          Louisiana Tech       20pts  9reb  5ast (vs Jacksonville St., W) Score: 54.2
+   3. Lazar Milosevic        Longwood             32pts  7reb  0ast (vs James Madison, W) Score: 47.7
+   4. Deion Ware             Louisiana            21pts  7reb  1ast (vs Tulane, W) Score: 45.5
+   5. Dorian Grosber         Northeastern         17pts  8reb  3ast (vs Princeton, W) Score: 44.1
+   6. Max Iversen            North Dakota St.     18pts  3reb  5ast (vs Washington St., W) Score: 41.4
+   7. Sasha Savkov           Tennessee Martin      8pts 10reb  0ast (vs South Carolina, L) Score: 40.6
+   8. Madden Collins         American             22pts  0reb  0ast (vs UCF, L) Score: 37.1
+   9. Caleb Cameron          Mississippi Valley St. 12pts  4reb  1ast (vs North Texas, L) Score: 33.9
+  10. Melvin Bell Jr.        North Dakota St.     13pts 10reb  0ast (vs Washington St., W) Score: 32.8
+  ... and 15 more
+
+Building Excel: Daily_Top_Performers_2026-12-06.xlsx
+  25 top performers
+  Saved: C:\Users\mcutr\Claude Code Project\CBB-Agency-Analytics\data\reports\Daily_Top_Performers_2026-12-06.xlsx
+[Mon 12/07/2026  8:59:13.46] Exit code: 0 
+[Mon 12/07/2026  8:59:13.48] Step 2: Validating report... 
+== Daily Report Validation ==
+  [PASS] Report file exists
+  File: Daily_Top_Performers_2026-12-06.xlsx
+  [PASS] Column count - expected 26, got 26
+  [PASS] Header names - got ['Rank', 'Score', 'Player', 'Pos', 'Ht', 'Class']...
+  [PASS] Row count - 25 data rows
+  [PASS] No duplicate players
+  [PASS] All tiers valid
+  [PASS] All classes valid
+  [PASS] Scores in range - range [26.8, 58.7]
+
+  Result: ALL CHECKS PASSED
+[Mon 12/07/2026  8:59:17.93] Exit code: 0 
+[Mon 12/07/2026  8:59:17.94] Step 3: Running prospect auditor (daily)... 
+== Prospect Auditor (daily) -- 2026-12-06 ==
+  Reading: Daily_Top_Performers_2026-12-06.xlsx
+  Accumulated: 25 new, 50 total players tracked
+  Saved: daily_accumulator.json
+[Mon 12/07/2026  8:59:20.22] Exit code: 0 
+[Mon 12/07/2026  8:59:20.24] Step 4: Data quality check... 
+== Data Quality Monitor -- 2026-12-06 ==
+  [PASS] ESPN API reachable - status 200
+  [PASS] Game count - 4 games found (WARN: unusually low)
+  [PASS] Team map freshness - 8 days old
+  [PASS] KenPom roster file - kenpom_roster_2027.csv (4 days old)
+
+  Result: ALL CHECKS PASSED
+[Mon 12/07/2026  8:59:21.81] Exit code: 0 
+[Mon 12/07/2026  8:59:21.82] Step 5: Sending daily email... 
+== Daily Email Digest -- 2026-12-06 ==
+  Email sent to: mcutri24@gmail.com, perry@njbeastsbasketball.com
+
+  Result: SENT
+[Mon 12/07/2026  8:59:27.06] Exit code: 0 
+[Mon 12/07/2026  8:59:27.08] Step 6: Syncing dashboard data to GitHub... 
+Syncing data to dashboard repo...
+  Copying reports...
+16 File(s) copied
+  Copying agent state...
+6 File(s) copied
+4 File(s) copied
+  Copying logs...

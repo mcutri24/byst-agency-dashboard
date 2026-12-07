@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-06",
   "players": {
     "Mohammad Habhab|Eastern Michigan": {
       "appearances": 1,
@@ -524,6 +524,531 @@
       "last_seen": "2026-12-05",
       "dates": [
         "2026-12-05"
+      ],
+      "trend": "new"
+    },
+    "Jaziah Harper|North Dakota St.": {
+      "appearances": 1,
+      "scores": [
+        58.7
+      ],
+      "avg_score": 58.7,
+      "game_impacts": [
+        40.2
+      ],
+      "best_game": {
+        "date": "2026-12-06",
+        "score": 58.7,
+        "line": "26pts/6reb/2ast vs Washington St.",
+        "game_impact": 40.2
+      },
+      "last_seen": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "trend": "new"
+    },
+    "Jaylen Fenner|Louisiana Tech": {
+      "appearances": 1,
+      "scores": [
+        54.2
+      ],
+      "avg_score": 54.2,
+      "game_impacts": [
+        48.3
+      ],
+      "best_game": {
+        "date": "2026-12-06",
+        "score": 54.2,
+        "line": "20pts/9reb/5ast vs Jacksonville St.",
+        "game_impact": 48.3
+      },
+      "last_seen": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "trend": "new"
+    },
+    "Lazar Milosevic|Longwood": {
+      "appearances": 1,
+      "scores": [
+        47.7
+      ],
+      "avg_score": 47.7,
+      "game_impacts": [
+        40.4
+      ],
+      "best_game": {
+        "date": "2026-12-06",
+        "score": 47.7,
+        "line": "32pts/7reb/0ast vs James Madison",
+        "game_impact": 40.4
+      },
+      "last_seen": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "trend": "new"
+    },
+    "Deion Ware|Louisiana": {
+      "appearances": 1,
+      "scores": [
+        45.5
+      ],
+      "avg_score": 45.5,
+      "game_impacts": [
+        38.9
+      ],
+      "best_game": {
+        "date": "2026-12-06",
+        "score": 45.5,
+        "line": "21pts/7reb/1ast vs Tulane",
+        "game_impact": 38.9
+      },
+      "last_seen": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "trend": "new"
+    },
+    "Dorian Grosber|Northeastern": {
+      "appearances": 1,
+      "scores": [
+        44.1
+      ],
+      "avg_score": 44.1,
+      "game_impacts": [
+        39.1
+      ],
+      "best_game": {
+        "date": "2026-12-06",
+        "score": 44.1,
+        "line": "17pts/8reb/3ast vs Princeton",
+        "game_impact": 39.1
+      },
+      "last_seen": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "trend": "new"
+    },
+    "Max Iversen|North Dakota St.": {
+      "appearances": 1,
+      "scores": [
+        41.4
+      ],
+      "avg_score": 41.4,
+      "game_impacts": [
+        31.1
+      ],
+      "best_game": {
+        "date": "2026-12-06",
+        "score": 41.4,
+        "line": "18pts/3reb/5ast vs Washington St.",
+        "game_impact": 31.1
+      },
+      "last_seen": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "trend": "new"
+    },
+    "Sasha Savkov|Tennessee Martin": {
+      "appearances": 1,
+      "scores": [
+        40.6
+      ],
+      "avg_score": 40.6,
+      "game_impacts": [
+        32.0
+      ],
+      "best_game": {
+        "date": "2026-12-06",
+        "score": 40.6,
+        "line": "8pts/10reb/0ast vs South Carolina",
+        "game_impact": 32.0
+      },
+      "last_seen": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "trend": "new"
+    },
+    "Madden Collins|American": {
+      "appearances": 1,
+      "scores": [
+        37.1
+      ],
+      "avg_score": 37.1,
+      "game_impacts": [
+        26.0
+      ],
+      "best_game": {
+        "date": "2026-12-06",
+        "score": 37.1,
+        "line": "22pts/0reb/0ast vs UCF",
+        "game_impact": 26.0
+      },
+      "last_seen": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "trend": "new"
+    },
+    "Caleb Cameron|Mississippi Valley St.": {
+      "appearances": 1,
+      "scores": [
+        33.9
+      ],
+      "avg_score": 33.9,
+      "game_impacts": [
+        30.3
+      ],
+      "best_game": {
+        "date": "2026-12-06",
+        "score": 33.9,
+        "line": "12pts/4reb/1ast vs North Texas",
+        "game_impact": 30.3
+      },
+      "last_seen": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "trend": "new"
+    },
+    "Melvin Bell Jr.|North Dakota St.": {
+      "appearances": 1,
+      "scores": [
+        32.8
+      ],
+      "avg_score": 32.8,
+      "game_impacts": [
+        25.0
+      ],
+      "best_game": {
+        "date": "2026-12-06",
+        "score": 32.8,
+        "line": "13pts/10reb/0ast vs Washington St.",
+        "game_impact": 25.0
+      },
+      "last_seen": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "trend": "new"
+    },
+    "Ja'Corey Lipkins|UNC Asheville": {
+      "appearances": 1,
+      "scores": [
+        32.2
+      ],
+      "avg_score": 32.2,
+      "game_impacts": [
+        27.3
+      ],
+      "best_game": {
+        "date": "2026-12-06",
+        "score": 32.2,
+        "line": "16pts/4reb/3ast vs Alice Lloyd",
+        "game_impact": 27.3
+      },
+      "last_seen": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "trend": "new"
+    },
+    "Josh Dalton|Elon": {
+      "appearances": 1,
+      "scores": [
+        31.6
+      ],
+      "avg_score": 31.6,
+      "game_impacts": [
+        28.7
+      ],
+      "best_game": {
+        "date": "2026-12-06",
+        "score": 31.6,
+        "line": "20pts/6reb/1ast vs NC Wesleyan",
+        "game_impact": 28.7
+      },
+      "last_seen": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "trend": "new"
+    },
+    "Tim Walker|New Haven": {
+      "appearances": 1,
+      "scores": [
+        31.5
+      ],
+      "avg_score": 31.5,
+      "game_impacts": [
+        30.5
+      ],
+      "best_game": {
+        "date": "2026-12-06",
+        "score": 31.5,
+        "line": "16pts/5reb/3ast vs Medgar Evers",
+        "game_impact": 30.5
+      },
+      "last_seen": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "trend": "new"
+    },
+    "Tim Ibukunoluwa|Siena": {
+      "appearances": 1,
+      "scores": [
+        31.3
+      ],
+      "avg_score": 31.3,
+      "game_impacts": [
+        33.0
+      ],
+      "best_game": {
+        "date": "2026-12-06",
+        "score": 31.3,
+        "line": "12pts/10reb/6ast vs Quinnipiac",
+        "game_impact": 33.0
+      },
+      "last_seen": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "trend": "new"
+    },
+    "Ruey Ruey|Niagara": {
+      "appearances": 1,
+      "scores": [
+        31.1
+      ],
+      "avg_score": 31.1,
+      "game_impacts": [
+        38.0
+      ],
+      "best_game": {
+        "date": "2026-12-06",
+        "score": 31.1,
+        "line": "16pts/10reb/4ast vs Rider",
+        "game_impact": 38.0
+      },
+      "last_seen": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "trend": "new"
+    },
+    "Cheick Sylla|Massachusetts": {
+      "appearances": 1,
+      "scores": [
+        30.5
+      ],
+      "avg_score": 30.5,
+      "game_impacts": [
+        24.4
+      ],
+      "best_game": {
+        "date": "2026-12-06",
+        "score": 30.5,
+        "line": "6pts/12reb/0ast vs Wake Forest",
+        "game_impact": 24.4
+      },
+      "last_seen": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "trend": "new"
+    },
+    "Myles Mayfield|UNC Asheville": {
+      "appearances": 1,
+      "scores": [
+        29.7
+      ],
+      "avg_score": 29.7,
+      "game_impacts": [
+        29.7
+      ],
+      "best_game": {
+        "date": "2026-12-06",
+        "score": 29.7,
+        "line": "11pts/6reb/5ast vs Alice Lloyd",
+        "game_impact": 29.7
+      },
+      "last_seen": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "trend": "new"
+    },
+    "Trey Pearson|High Point": {
+      "appearances": 1,
+      "scores": [
+        28.7
+      ],
+      "avg_score": 28.7,
+      "game_impacts": [
+        28.7
+      ],
+      "best_game": {
+        "date": "2026-12-06",
+        "score": 28.7,
+        "line": "11pts/1reb/7ast vs Will Peace",
+        "game_impact": 28.7
+      },
+      "last_seen": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "trend": "new"
+    },
+    "Kenneth Chime|West Georgia": {
+      "appearances": 1,
+      "scores": [
+        28.2
+      ],
+      "avg_score": 28.2,
+      "game_impacts": [
+        28.2
+      ],
+      "best_game": {
+        "date": "2026-12-06",
+        "score": 28.2,
+        "line": "9pts/11reb/0ast vs Life Univ",
+        "game_impact": 28.2
+      },
+      "last_seen": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "trend": "new"
+    },
+    "Tyler Garrett|Dartmouth": {
+      "appearances": 1,
+      "scores": [
+        28.1
+      ],
+      "avg_score": 28.1,
+      "game_impacts": [
+        27.6
+      ],
+      "best_game": {
+        "date": "2026-12-06",
+        "score": 28.1,
+        "line": "12pts/13reb/0ast vs Maine Maritime",
+        "game_impact": 27.6
+      },
+      "last_seen": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "trend": "new"
+    },
+    "Keith McKnight|Quinnipiac": {
+      "appearances": 1,
+      "scores": [
+        28.0
+      ],
+      "avg_score": 28.0,
+      "game_impacts": [
+        28.5
+      ],
+      "best_game": {
+        "date": "2026-12-06",
+        "score": 28.0,
+        "line": "13pts/10reb/1ast vs Siena",
+        "game_impact": 28.5
+      },
+      "last_seen": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "trend": "new"
+    },
+    "Iyran Francis Jr.|Louisiana Tech": {
+      "appearances": 1,
+      "scores": [
+        27.9
+      ],
+      "avg_score": 27.9,
+      "game_impacts": [
+        27.9
+      ],
+      "best_game": {
+        "date": "2026-12-06",
+        "score": 27.9,
+        "line": "10pts/7reb/1ast vs Jacksonville St.",
+        "game_impact": 27.9
+      },
+      "last_seen": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "trend": "new"
+    },
+    "Brad Ballinger|New Haven": {
+      "appearances": 1,
+      "scores": [
+        27.8
+      ],
+      "avg_score": 27.8,
+      "game_impacts": [
+        26.3
+      ],
+      "best_game": {
+        "date": "2026-12-06",
+        "score": 27.8,
+        "line": "11pts/9reb/3ast vs Medgar Evers",
+        "game_impact": 26.3
+      },
+      "last_seen": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "trend": "new"
+    },
+    "Jordan Gabriel|Marist": {
+      "appearances": 1,
+      "scores": [
+        26.9
+      ],
+      "avg_score": 26.9,
+      "game_impacts": [
+        28.3
+      ],
+      "best_game": {
+        "date": "2026-12-06",
+        "score": 26.9,
+        "line": "6pts/9reb/5ast vs Iona",
+        "game_impact": 28.3
+      },
+      "last_seen": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "trend": "new"
+    },
+    "Omer Hamama|Eastern Kentucky": {
+      "appearances": 1,
+      "scores": [
+        26.8
+      ],
+      "avg_score": 26.8,
+      "game_impacts": [
+        20.9
+      ],
+      "best_game": {
+        "date": "2026-12-06",
+        "score": 26.8,
+        "line": "9pts/2reb/5ast vs Auburn",
+        "game_impact": 20.9
+      },
+      "last_seen": "2026-12-06",
+      "dates": [
+        "2026-12-06"
       ],
       "trend": "new"
     }
