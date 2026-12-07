@@ -21,3 +21,539 @@ Logging into kenpom.com...
     [9/365] Texas: 11 players
     [10/365] St. John's: 14 players
     [11/365] Virginia: 14 players
+    [12/365] Connecticut: 13 players
+    [13/365] Iowa St.: 12 players
+    [14/365] Michigan St.: 13 players
+    [15/365] Utah St.: 12 players
+    [16/365] Mississippi: 14 players
+    [17/365] UCLA: 14 players
+    [18/365] Gonzaga: 13 players
+    [19/365] Texas Tech: 12 players
+    [20/365] Nebraska: 14 players
+    [21/365] Auburn: 10 players
+    [22/365] Texas A&M: 15 players
+    [23/365] Oklahoma St.: 13 players
+    [24/365] Indiana: 12 players
+    [25/365] Louisville: 11 players
+    [26/365] Iowa: 14 players
+    [27/365] USC: 12 players
+    [28/365] Pittsburgh: 10 players
+    [29/365] West Virginia: 13 players
+    [30/365] BYU: 12 players
+    [31/365] Marquette: 14 players
+    [32/365] Cincinnati: 13 players
+    [33/365] Tennessee: 12 players
+    [34/365] LSU: 10 players
+    [35/365] Minnesota: 12 players
+    [36/365] Alabama: 13 players
+    [37/365] Ohio St.: 11 players
+    [38/365] TCU: 12 players
+    [39/365] Baylor: 12 players
+    [40/365] Arkansas: 11 players
+    [41/365] Creighton: 13 players
+    [42/365] Michigan: 12 players
+    [43/365] Saint Mary's: 14 players
+    [44/365] Wichita St.: 12 players
+    [45/365] DePaul: 13 players
+    [46/365] Missouri: 13 players
+    [47/365] Florida St.: 10 players
+    [48/365] San Diego St.: 11 players
+    [49/365] Virginia Tech: 12 players
+    [50/365] N.C. State: 11 players
+    [51/365] Grand Canyon: 12 players
+    [52/365] Kentucky: 11 players
+    [53/365] High Point: 12 players
+    [54/365] Notre Dame: 14 players
+    [55/365] Texas St.: 14 players
+    [56/365] Memphis: 13 players
+    [57/365] Villanova: 10 players
+    [58/365] Xavier: 12 players
+    [59/365] VCU: 13 players
+    [60/365] North Carolina: 12 players
+    [61/365] Georgia: 11 players
+^C[Mon 12/07/2026 11:04:41.51] === WEEKLY PIPELINE START === 
+[Mon 12/07/2026 11:04:41.52] Step 1: Generating weekly report... 
+
+============================================================
+  SCRAPING KENPOM DATA — 2026-27 SEASON
+============================================================
+
+Logging into kenpom.com...
+  Logged in.
+
+--- 2026-27 ---
+  Teams 2027: 365 rows -> kenpom_teams_2027.csv
+    [1/365] Houston: 12 players
+    [2/365] Illinois: 14 players
+    [3/365] Vanderbilt: 14 players
+    [4/365] Kansas: 16 players
+    [5/365] Duke: 12 players
+    [6/365] Florida: 14 players
+    [7/365] Arizona: 11 players
+    [8/365] Miami FL: 13 players
+    [9/365] Texas: 11 players
+    [10/365] St. John's: 14 players
+    [11/365] Virginia: 14 players
+    [12/365] Connecticut: 13 players
+    [13/365] Iowa St.: 12 players
+    [14/365] Michigan St.: 13 players
+    [15/365] Utah St.: 12 players
+    [16/365] Mississippi: 14 players
+    [17/365] UCLA: 14 players
+    [18/365] Gonzaga: 13 players
+    [19/365] Texas Tech: 12 players
+    [20/365] Nebraska: 14 players
+    [21/365] Auburn: 10 players
+    [22/365] Texas A&M: 15 players
+    [23/365] Oklahoma St.: 13 players
+    [24/365] Indiana: 12 players
+    [25/365] Louisville: 11 players
+    [26/365] Iowa: 14 players
+    [27/365] USC: 12 players
+    [28/365] Pittsburgh: 10 players
+    [29/365] West Virginia: 13 players
+    [30/365] BYU: 12 players
+    [31/365] Marquette: 14 players
+    [32/365] Cincinnati: 13 players
+    [33/365] Tennessee: 12 players
+    [34/365] LSU: 10 players
+    [35/365] Minnesota: 12 players
+    [36/365] Alabama: 13 players
+    [37/365] Ohio St.: 11 players
+    [38/365] TCU: 12 players
+    [39/365] Baylor: 12 players
+    [40/365] Arkansas: 11 players
+    [41/365] Creighton: 13 players
+    [42/365] Michigan: 12 players
+    [43/365] Saint Mary's: 14 players
+    [44/365] Wichita St.: 12 players
+    [45/365] DePaul: 13 players
+    [46/365] Missouri: 13 players
+    [47/365] Florida St.: 10 players
+    [48/365] San Diego St.: 11 players
+    [49/365] Virginia Tech: 12 players
+    [50/365] N.C. State: 11 players
+    [51/365] Grand Canyon: 12 players
+    [52/365] Kentucky: 11 players
+    [53/365] High Point: 12 players
+    [54/365] Notre Dame: 14 players
+    [55/365] Texas St.: 14 players
+    [56/365] Memphis: 13 players
+    [57/365] Villanova: 10 players
+    [58/365] Xavier: 12 players
+    [59/365] VCU: 13 players
+    [60/365] North Carolina: 12 players
+    [61/365] Georgia: 11 players
+    [62/365] Rutgers: 16 players
+    [63/365] Seton Hall: 15 players
+    [64/365] Purdue: 11 players
+    [65/365] Oregon: 13 players
+    [66/365] Wake Forest: 12 players
+    [67/365] Saint Louis: 15 players
+    [68/365] Providence: 13 players
+    [69/365] UCF: 13 players
+    [70/365] Murray St.: 14 players
+    [71/365] Mississippi St.: 12 players
+    [72/365] Nevada: 14 players
+    [73/365] California: 12 players
+    [74/365] New Mexico: 12 players
+    [75/365] South Carolina: 11 players
+    [76/365] SMU: 14 players
+    [77/365] Wisconsin: 12 players
+    [78/365] UC Santa Barbara: 14 players
+    [79/365] Arizona St.: 13 players
+    [80/365] Maryland: 13 players
+    [81/365] Stanford: 13 players
+    [82/365] Boise St.: 12 players
+    [83/365] Oregon St.: 12 players
+    [84/365] Butler: 12 players
+    [85/365] Colorado: 11 players
+    [86/365] Santa Clara: 14 players
+    [87/365] Wyoming: 12 players
+    [88/365] Georgetown: 11 players
+    [89/365] Syracuse: 11 players
+    [90/365] Davidson: 10 players
+    [91/365] South Florida: 12 players
+    [92/365] George Washington: 14 players
+    [93/365] Oklahoma: 12 players
+    [94/365] Boston College: 10 players
+    [95/365] Washington: 11 players
+    [96/365] Penn St.: 12 players
+    [97/365] Seattle: 13 players
+    [98/365] George Mason: 15 players
+    [99/365] Clemson: 10 players
+    [100/365] UNLV: 13 players
+    [101/365] Wright St.: 10 players
+    [102/365] Tulsa: 13 players
+    [103/365] Colorado St.: 11 players
+    [104/365] UC Irvine: 13 players
+    [105/365] Rhode Island: 11 players
+    [106/365] Charlotte: 13 players
+    [107/365] Dayton: 13 players
+    [108/365] UNC Wilmington: 9 players
+    [109/365] Western Kentucky: 12 players
+    [110/365] McNeese: 10 players
+    [111/365] San Diego: 11 players
+    [112/365] Miami OH: 11 players
+    [113/365] Akron: 11 players
+    [114/365] Illinois St.: 11 players
+    [115/365] Tennessee Tech: 15 players
+    [116/365] Fordham: 13 players
+    [117/365] St. Bonaventure: 14 players
+    [118/365] North Texas: 12 players
+    [119/365] Loyola Chicago: 13 players
+    [120/365] Saint Joseph's: 11 players
+    [121/365] Northwestern: 11 players
+    [122/365] Montana St.: 11 players
+    [123/365] Sam Houston St.: 12 players
+    [124/365] Kansas St.: 13 players
+    [125/365] Utah: 12 players
+    [126/365] Florida Atlantic: 11 players
+    [127/365] Washington St.: 12 players
+    [128/365] Richmond: 10 players
+    [129/365] James Madison: 9 players
+    [130/365] Illinois Chicago: 11 players
+    [131/365] Old Dominion: 12 players
+    [132/365] Central Arkansas: 14 players
+    [133/365] Utah Valley: 14 players
+    [134/365] Liberty: 13 players
+    [135/365] Furman: 12 players
+    [136/365] Pacific: 10 players
+    [137/365] San Jose St.: 11 players
+    [138/365] Stephen F. Austin: 11 players
+    [139/365] Columbia: 11 players
+    [140/365] Georgia Tech: 13 players
+    [141/365] Penn: 14 players
+    [142/365] Charleston: 13 players
+    [143/365] UTEP: 14 players
+    [144/365] Duquesne: 12 players
+    [145/365] Marshall: 12 players
+    [146/365] Princeton: 11 players
+    [147/365] Kent St.: 12 players
+    [148/365] Colgate: 12 players
+    [149/365] Ohio: 11 players
+    [150/365] Kennesaw St.: 12 players
+    [151/365] Western Michigan: 11 players
+    [152/365] Southern Illinois: 11 players
+    [153/365] Northern Illinois: 13 players
+    [154/365] Cal St. Fullerton: 10 players
+    [155/365] UAB: 13 players
+    [156/365] Rice: 12 players
+    [157/365] Valparaiso: 11 players
+    [158/365] Appalachian St.: 12 players
+    [159/365] Loyola Marymount: 11 players
+    [160/365] Towson: 15 players
+    [161/365] Arkansas St.: 15 players
+    [162/365] Fresno St.: 12 players
+    [163/365] William & Mary: 13 players
+    [164/365] Pepperdine: 10 players
+    [165/365] Drake: 11 players
+    [166/365] Siena: 11 players
+    [167/365] CSUN: 11 players
+    [168/365] Delaware: 13 players
+    [169/365] Hawaii: 11 players
+    [170/365] San Francisco: 12 players
+    [171/365] Tennessee St.: 13 players
+    [172/365] Toledo: 10 players
+    [173/365] Portland St.: 13 players
+    [174/365] Temple: 14 players
+    [175/365] Tennessee Martin: 12 players
+    [176/365] St. Thomas: 12 players
+    [177/365] Lamar: 11 players
+    [178/365] Belmont: 11 players
+    [179/365] American: 11 players
+    [180/365] UC San Diego: 14 players
+    [181/365] Massachusetts: 12 players
+    [182/365] Bowling Green: 11 players
+    [183/365] Texas A&M Corpus Chris: 15 players
+    [184/365] New Mexico St.: 13 players
+    [185/365] Howard: 13 players
+    [186/365] Samford: 13 players
+    [187/365] Louisiana Tech: 12 players
+    [188/365] South Dakota St.: 12 players
+    [189/365] Stony Brook: 11 players
+    [190/365] Yale: 10 players
+    [191/365] Elon: 12 players
+    [192/365] Middle Tennessee: 12 players
+    [193/365] Cornell: 14 players
+    [194/365] Radford: 11 players
+    [195/365] Queens: 12 players
+    [196/365] Western Carolina: 11 players
+    [197/365] Eastern Michigan: 12 players
+    [198/365] Georgia St.: 12 players
+    [199/365] Houston Christian: 11 players
+    [200/365] Cal Poly: 14 players
+    [201/365] Bethune Cookman: 12 players
+    [202/365] Merrimack: 11 players
+    [203/365] Chattanooga: 11 players
+    [204/365] Buffalo: 11 players
+    [205/365] Portland: 12 players
+    [206/365] East Tennessee St.: 11 players
+    [207/365] Tarleton St.: 12 players
+    [208/365] UT Arlington: 10 players
+    [209/365] Tulane: 11 players
+    [210/365] FIU: 12 players
+    [211/365] Mercer: 12 players
+    [212/365] Cal St. Bakersfield: 11 players
+    [213/365] South Alabama: 12 players
+    [214/365] UMass Lowell: 10 players
+    [215/365] Evansville: 11 players
+    [216/365] Jacksonville St.: 12 players
+    [217/365] East Carolina: 12 players
+    [218/365] Denver: 12 players
+    [219/365] Northern Arizona: 12 players
+    [220/365] Northern Iowa: 13 players
+    [221/365] Northeastern: 13 players
+    [222/365] La Salle: 12 players
+    [223/365] Oral Roberts: 12 players
+    [224/365] Campbell: 12 players
+    [225/365] Florida Gulf Coast: 13 players
+    [226/365] Long Beach St.: 12 players
+    [227/365] Eastern Washington: 15 players
+    [228/365] Longwood: 13 players
+    [229/365] Youngstown St.: 11 players
+    [230/365] Monmouth: 13 players
+    [231/365] Montana: 14 players
+    [232/365] North Dakota St.: 12 players
+    [233/365] UC Davis: 12 players
+    [234/365] Hofstra: 12 players
+    [235/365] Troy: 13 players
+    [236/365] UC Riverside: 11 players
+    [237/365] UT Rio Grande Valley: 11 players
+    [238/365] Harvard: 12 players
+    [239/365] Boston University: 10 players
+    [240/365] Drexel: 12 players
+    [241/365] Fairfield: 14 players
+    [242/365] Green Bay: 14 players
+    [243/365] Central Michigan: 11 players
+    [244/365] Utah Tech: 12 players
+    [245/365] Bellarmine: 13 players
+    [246/365] Abilene Christian: 10 players
+    [247/365] Kansas City: 13 players
+    [248/365] North Carolina A&T: 12 players
+    [249/365] Austin Peay: 11 players
+    [250/365] Idaho: 11 players
+    [251/365] Lipscomb: 14 players
+    [252/365] Sacramento St.: 15 players
+    [253/365] Ball St.: 12 players
+    [254/365] Indiana St.: 12 players
+    [255/365] Idaho St.: 15 players
+    [256/365] Southern Miss: 15 players
+    [257/365] UTSA: 14 players
+    [258/365] Wofford: 11 players
+    [259/365] North Dakota: 12 players
+    [260/365] Presbyterian: 11 players
+    [261/365] Lehigh: 14 players
+    [262/365] Louisiana: 13 players
+    [263/365] Northern Kentucky: 11 players
+    [264/365] Alabama A&M: 13 players
+    [265/365] Grambling St.: 12 players
+    [266/365] North Alabama: 13 players
+    [267/365] Little Rock: 12 players
+    [268/365] Oakland: 13 players
+    [269/365] Milwaukee: 13 players
+    [270/365] UNC Asheville: 12 players
+    [271/365] Vermont: 11 players
+    [272/365] Lafayette: 11 players
+    [273/365] Nebraska Omaha: 12 players
+    [274/365] Northern Colorado: 11 players
+    [275/365] Jacksonville: 13 players
+    [276/365] East Texas A&M: 15 players
+    [277/365] Charleston Southern: 10 players
+    [278/365] Eastern Kentucky: 11 players
+    [279/365] Northwestern St.: 13 players
+    [280/365] Georgia Southern: 11 players
+    [281/365] Bradley: 12 players
+    [282/365] Iona: 11 players
+    [283/365] Coastal Carolina: 13 players
+    [284/365] Southeastern Louisiana: 12 players
+    [285/365] South Dakota: 11 players
+    [286/365] Cal Baptist: 13 players
+    [287/365] UNC Greensboro: 12 players
+    [288/365] Purdue Fort Wayne: 12 players
+    [289/365] IU Indy: 13 players
+    [290/365] SIUE: 14 players
+    [291/365] Fairleigh Dickinson: 11 players
+    [292/365] Alabama St.: 13 players
+    [293/365] Air Force: 12 players
+    [294/365] VMI: 11 players
+    [295/365] Bryant: 10 players
+    [296/365] Chicago St.: 15 players
+    [297/365] New Hampshire: 12 players
+    [298/365] North Florida: 11 players
+    [299/365] Winthrop: 13 players
+    [300/365] Robert Morris: 10 players
+    [301/365] The Citadel: 11 players
+    [302/365] Cleveland St.: 13 players
+    [303/365] LIU: 13 players
+    [304/365] Stetson: 14 players
+    [305/365] Lindenwood: 12 players
+    [306/365] Brown: 15 players
+    [307/365] Quinnipiac: 11 players
+    [308/365] Southern: 16 players
+    [309/365] Jackson St.: 13 players
+    [310/365] Dartmouth: 11 players
+    [311/365] Binghamton: 14 players
+    [312/365] LSU New Orleans: 13 players
+    [313/365] Southern Utah: 13 players
+    [314/365] UMBC: 14 players
+    [315/365] Prairie View A&M: 12 players
+    [316/365] Weber St.: 12 players
+    [317/365] Southeast Missouri: 12 players
+    [318/365] Marist: 11 players
+    [319/365] Missouri St.: 14 players
+    [320/365] Nicholls: 13 players
+    [321/365] Incarnate Word: 11 players
+    [322/365] Manhattan: 13 players
+    [323/365] Hampton: 12 players
+    [324/365] Le Moyne: 13 players
+    [325/365] Morehead St.: 12 players
+    [326/365] Bucknell: 14 players
+    [327/365] Sacred Heart: 11 players
+    [328/365] Mercyhurst: 12 players
+    [329/365] Central Connecticut: 14 players
+    [330/365] Southern Indiana: 15 players
+    [331/365] Saint Peter's: 13 players
+    [332/365] West Florida: 11 players
+    [333/365] Maine: 12 players
+    [334/365] Wagner: 13 players
+    [335/365] Stonehill: 13 players
+    [336/365] Louisiana Monroe: 13 players
+    [337/365] South Carolina St.: 15 players
+    [338/365] Army: 12 players
+    [339/365] West Georgia: 11 players
+    [340/365] Norfolk St.: 12 players
+    [341/365] Detroit Mercy: 14 players
+    [342/365] New Haven: 12 players
+    [343/365] Niagara: 12 players
+    [344/365] Navy: 13 players
+    [345/365] Texas Southern: 11 players
+    [346/365] Mount St. Mary's: 11 players
+    [347/365] Gardner Webb: 13 players
+    [348/365] USC Upstate: 11 players
+    [349/365] Western Illinois: 13 players
+    [350/365] Coppin St.: 13 players
+    [351/365] NJIT: 12 players
+    [352/365] North Carolina Central: 12 players
+    [353/365] Albany: 12 players
+    [354/365] Alcorn St.: 15 players
+    [355/365] Mississippi Valley St.: 8 players
+    [356/365] Rider: 14 players
+    [357/365] Delaware St.: 12 players
+    [358/365] Loyola MD: 12 players
+    [359/365] Eastern Illinois: 14 players
+    [360/365] Holy Cross: 12 players
+    [361/365] Morgan St.: 14 players
+    [362/365] Canisius: 11 players
+    [363/365] Maryland Eastern Shore: 13 players
+    [364/365] Florida A&M: 13 players
+    [365/365] Arkansas Pine Bluff: 14 players
+  Roster 2027: 4475 player-rows -> kenpom_roster_2027.csv
+
+KenPom scrape complete.
+
+KenPom scrape complete.
+
+
+Loading KenPom data for 2026-27 season...
+  Teams: 365 rows
+  Rosters: 4475 player rows
+
+Fetching Barttorvik per-game stats...
+  Fetching Barttorvik data from https://barttorvik.com/getadvstats.php?year=2027...
+  Barttorvik: 5066 players received
+
+Merging data...
+  Barttorvik match: 4429/4475 players (99%)
+  Merged: 4475 players
+  Tier distribution:
+    High DI     : 1,084
+    Strong Mid  : 708
+    Low Mid     : 1,823
+    Low DI      : 860
+
+Scoring young prospects...
+  805 Fr/So prospects in Low DI + Low Mid, >10 MPG
+  Score range: 13.8 – 86.6
+  Grade distribution: {'A': 3, 'A-': 8, 'B': 50, 'B+': 32, 'B-': 61, 'C': 571, 'C+': 80}
+
+Building Excel: Weekly_DI_Stats_2026-12-07.xlsx
+  4475 players across 365 teams
+  Prospects tab: 805 players ranked
+  Saved: C:\Users\mcutr\Claude Code Project\CBB-Agency-Analytics\data\reports\Weekly_DI_Stats_2026-12-07.xlsx
+  4475 players | 365 teams
+
+Done. Report saved to: C:\Users\mcutr\Claude Code Project\CBB-Agency-Analytics\data\reports\Weekly_DI_Stats_2026-12-07.xlsx
+[Mon 12/07/2026 11:19:13.96] Exit code: 0 
+[Mon 12/07/2026 11:19:13.98] Step 2: Validating report... 
+== Weekly Report Validation ==
+  [PASS] Report file exists
+  File: Weekly_DI_Stats_2026-12-07.xlsx
+  [PASS] Has Prospects tab - sheets: ['2026-27 DI Stats', 'Prospects']
+  [PASS] Has All Players tab
+  [PASS] All Players row count - 4475 data rows
+  [PASS] Prospects row count - 805 data rows
+  [PASS] No duplicate prospects
+  [PASS] Transfer scores in range - range [13.8, 86.6]
+
+  Result: ALL CHECKS PASSED
+[Mon 12/07/2026 11:19:19.35] Exit code: 0 
+[Mon 12/07/2026 11:19:19.36] Step 3: Running weekly prospect audit... 
+== Prospect Auditor (weekly) -- 2026-12-07 ==
+  Weekly report: Weekly_DI_Stats_2026-12-07.xlsx
+  Snapshot saved: prospects_2026-12-07.json
+  Daily accumulator: 50 players tracked
+  Previous snapshot: prospects_2026-12-04.json (805 prospects)
+  Flag column written to Excel: 65 players flagged
+  Daily accumulator reset for new week.
+
+  Audit complete: weekly_audit_2026-12-07.json
+  Flags: 69 total (21 HIGH, 40 MEDIUM, 8 LOW)
+
+  -- Flag Summary --
+  !!! [RISING] Dennis Johnson (Portland St.)
+       TVS 64.4 -> 72.7 (+8.3), rank #166 -> #64
+  !!! [RISING] Josh Goodwin (Northeastern)
+       TVS 46.3 -> 60.2 (+13.9), rank #496 -> #230
+  !!! [RISING] Jaden Vance (UC San Diego)
+       TVS 44.3 -> 58.9 (+14.6), rank #538 -> #251
+  !!! [RISING] Lazar Milosevic (Longwood)
+       TVS 41.0 -> 58.5 (+17.5), rank #598 -> #256
+  !!! [RISING] Jaziah Harper (North Dakota St.)
+       TVS 42.1 -> 58.0 (+15.9), rank #569 -> #265
+  !!! [RISING] Nikola Janicic (Tennessee Martin)
+       TVS 48.9 -> 57.7 (+8.8), rank #441 -> #273
+  !!! [RISING] Iker Garmendia (Elon)
+       TVS 45.2 -> 56.3 (+11.1), rank #514 -> #308
+  !!! [RISING] Mikhail Dulkay (Louisiana)
+       TVS 45.0 -> 55.1 (+10.1), rank #525 -> #339
+  !!! [RISING] Dallas Washington (UC Riverside)
+       TVS 44.7 -> 54.8 (+10.1), rank #530 -> #347
+  !!! [RISING] Steven Reynolds (Cal Baptist)
+       TVS 31.6 -> 50.3 (+18.7), rank #718 -> #426
+  !!! [RISING] Ethan Elliott (Northern Kentucky)
+       TVS 34.9 -> 49.7 (+14.8), rank #680 -> #438
+  !!! [RISING] Deke Cooper (Army)
+       TVS 37.2 -> 45.7 (+8.5), rank #658 -> #518
+  !!! [RISING] Rashawn Tibby (Central Connecticut)
+       TVS 31.0 -> 41.9 (+10.9), rank #729 -> #568
+  !!! [DROPPING] Daye Kaba (Wagner)
+       TVS 51.0 -> 41.6 (-9.4), rank #399 -> #574
+  !!! [RISING] AJ McPeters (Nicholls)
+       TVS 31.9 -> 40.6 (+8.7), rank #715 -> #589
+  ... and 54 more flags
+[Mon 12/07/2026 11:19:28.13] Exit code: 0 
+[Mon 12/07/2026 11:19:28.15] Step 4: Sending weekly email... 
+== Weekly Email Digest -- 2026-12-07 ==
+  Email sent to: mcutri24@gmail.com, perry@njbeastsbasketball.com
+
+  Result: SENT
+[Mon 12/07/2026 11:19:34.24] Exit code: 0 
+[Mon 12/07/2026 11:19:34.26] Step 5: Syncing dashboard data to GitHub... 
+Syncing data to dashboard repo...
+  Copying reports...
+17 File(s) copied
+  Copying agent state...
+7 File(s) copied
+5 File(s) copied
+  Copying logs...
