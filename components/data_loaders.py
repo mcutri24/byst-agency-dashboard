@@ -13,9 +13,9 @@ import pandas as pd
 import streamlit as st
 
 # ---------------------------------------------------------------------------
-# Base path — repo root (one parent up from components/)
+# Base path — project root (two parents up from app/components/)
 # ---------------------------------------------------------------------------
-BASE: Path = Path(__file__).resolve().parents[1]
+BASE: Path = Path(__file__).resolve().parents[2]
 
 REPORTS_DIR = BASE / "data" / "reports"
 AGENTS_DIR = BASE / "data" / "agents"
@@ -197,7 +197,7 @@ def parse_pipeline_log(path: str) -> dict[str, Any]:
     }
 
     try:
-        with open(path, "r", encoding="utf-8", errors="replace") as fh:
+        with open(path, "r", encoding="utf-8") as fh:
             lines = fh.readlines()
     except OSError:
         return result
@@ -208,8 +208,13 @@ def parse_pipeline_log(path: str) -> dict[str, Any]:
         stripped = line.strip()
 
         if "PIPELINE START" in stripped:
+            # Reset on each PIPELINE START so only the last run counts
             result["started"] = True
+            result["completed"] = False
             result["start_time"] = _extract_timestamp(stripped)
+            result["end_time"] = None
+            result["steps"] = []
+            current_step = None
             continue
 
         if "PIPELINE COMPLETE" in stripped:
