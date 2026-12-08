@@ -13,9 +13,9 @@ import pandas as pd
 import streamlit as st
 
 # ---------------------------------------------------------------------------
-# Base path — project root (two parents up from app/components/)
+# Base path — repo root (one parent up from components/)
 # ---------------------------------------------------------------------------
-BASE: Path = Path(__file__).resolve().parents[2]
+BASE: Path = Path(__file__).resolve().parents[1]
 
 REPORTS_DIR = BASE / "data" / "reports"
 AGENTS_DIR = BASE / "data" / "agents"
@@ -197,7 +197,7 @@ def parse_pipeline_log(path: str) -> dict[str, Any]:
     }
 
     try:
-        with open(path, "r", encoding="utf-8") as fh:
+        with open(path, "r", encoding="utf-8", errors="replace") as fh:
             lines = fh.readlines()
     except OSError:
         return result
