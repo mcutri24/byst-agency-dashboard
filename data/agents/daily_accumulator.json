@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "players": {
     "Aaron Ekwere|The Citadel": {
       "appearances": 1,
@@ -524,6 +524,531 @@
       "last_seen": "2026-12-09",
       "dates": [
         "2026-12-09"
+      ],
+      "trend": "new"
+    },
+    "Zyree Collins|Austin Peay": {
+      "appearances": 1,
+      "scores": [
+        71.8
+      ],
+      "avg_score": 71.8,
+      "game_impacts": [
+        59.7
+      ],
+      "best_game": {
+        "date": "2026-12-10",
+        "score": 71.8,
+        "line": "34pts/6reb/7ast vs Air Force",
+        "game_impact": 59.7
+      },
+      "last_seen": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "trend": "new"
+    },
+    "Christian Williams|Cal St. Fullerton": {
+      "appearances": 1,
+      "scores": [
+        47.8
+      ],
+      "avg_score": 47.8,
+      "game_impacts": [
+        43.0
+      ],
+      "best_game": {
+        "date": "2026-12-10",
+        "score": 47.8,
+        "line": "23pts/10reb/4ast vs Idaho St.",
+        "game_impact": 43.0
+      },
+      "last_seen": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "trend": "new"
+    },
+    "Larry Johnson|McNeese": {
+      "appearances": 1,
+      "scores": [
+        39.3
+      ],
+      "avg_score": 39.3,
+      "game_impacts": [
+        38.8
+      ],
+      "best_game": {
+        "date": "2026-12-10",
+        "score": 39.3,
+        "line": "31pts/4reb/2ast vs Southern Miss",
+        "game_impact": 38.8
+      },
+      "last_seen": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "trend": "new"
+    },
+    "Bradley Floyd|Austin Peay": {
+      "appearances": 1,
+      "scores": [
+        37.5
+      ],
+      "avg_score": 37.5,
+      "game_impacts": [
+        34.1
+      ],
+      "best_game": {
+        "date": "2026-12-10",
+        "score": 37.5,
+        "line": "14pts/3reb/3ast vs Air Force",
+        "game_impact": 34.1
+      },
+      "last_seen": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "trend": "new"
+    },
+    "Ja'Corey Lipkins|UNC Asheville": {
+      "appearances": 1,
+      "scores": [
+        34.7
+      ],
+      "avg_score": 34.7,
+      "game_impacts": [
+        29.0
+      ],
+      "best_game": {
+        "date": "2026-12-10",
+        "score": 34.7,
+        "line": "19pts/5reb/0ast vs St. Thomas",
+        "game_impact": 29.0
+      },
+      "last_seen": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "trend": "new"
+    },
+    "Julius Gizzi|Bellarmine": {
+      "appearances": 1,
+      "scores": [
+        33.1
+      ],
+      "avg_score": 33.1,
+      "game_impacts": [
+        32.1
+      ],
+      "best_game": {
+        "date": "2026-12-10",
+        "score": 33.1,
+        "line": "20pts/3reb/3ast vs Spalding",
+        "game_impact": 32.1
+      },
+      "last_seen": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "trend": "new"
+    },
+    "Christian Gibson|Utah Tech": {
+      "appearances": 1,
+      "scores": [
+        32.2
+      ],
+      "avg_score": 32.2,
+      "game_impacts": [
+        30.2
+      ],
+      "best_game": {
+        "date": "2026-12-10",
+        "score": 32.2,
+        "line": "14pts/11reb/2ast vs Justice",
+        "game_impact": 30.2
+      },
+      "last_seen": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "trend": "new"
+    },
+    "Garrett Shoemaker|Southeastern Louisiana": {
+      "appearances": 1,
+      "scores": [
+        31.2
+      ],
+      "avg_score": 31.2,
+      "game_impacts": [
+        24.5
+      ],
+      "best_game": {
+        "date": "2026-12-10",
+        "score": 31.2,
+        "line": "7pts/10reb/1ast vs California",
+        "game_impact": 24.5
+      },
+      "last_seen": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "trend": "new"
+    },
+    "Tamiel Green|Northern Arizona": {
+      "appearances": 1,
+      "scores": [
+        27.9
+      ],
+      "avg_score": 27.9,
+      "game_impacts": [
+        27.9
+      ],
+      "best_game": {
+        "date": "2026-12-10",
+        "score": 27.9,
+        "line": "12pts/12reb/1ast vs Nelson AIC",
+        "game_impact": 27.9
+      },
+      "last_seen": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "trend": "new"
+    },
+    "Elijah Moore|McNeese": {
+      "appearances": 1,
+      "scores": [
+        27.4
+      ],
+      "avg_score": 27.4,
+      "game_impacts": [
+        25.9
+      ],
+      "best_game": {
+        "date": "2026-12-10",
+        "score": 27.4,
+        "line": "14pts/7reb/1ast vs Southern Miss",
+        "game_impact": 25.9
+      },
+      "last_seen": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "trend": "new"
+    },
+    "Alexander Daushvili|VMI": {
+      "appearances": 1,
+      "scores": [
+        25.7
+      ],
+      "avg_score": 25.7,
+      "game_impacts": [
+        24.2
+      ],
+      "best_game": {
+        "date": "2026-12-10",
+        "score": 25.7,
+        "line": "17pts/6reb/0ast vs Bluefield",
+        "game_impact": 24.2
+      },
+      "last_seen": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "trend": "new"
+    },
+    "Brogan Madson|St. Thomas": {
+      "appearances": 1,
+      "scores": [
+        25.4
+      ],
+      "avg_score": 25.4,
+      "game_impacts": [
+        26.7
+      ],
+      "best_game": {
+        "date": "2026-12-10",
+        "score": 25.4,
+        "line": "10pts/1reb/5ast vs UNC Asheville",
+        "game_impact": 26.7
+      },
+      "last_seen": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "trend": "new"
+    },
+    "Owen Mackay|Utah Tech": {
+      "appearances": 1,
+      "scores": [
+        24.8
+      ],
+      "avg_score": 24.8,
+      "game_impacts": [
+        23.8
+      ],
+      "best_game": {
+        "date": "2026-12-10",
+        "score": 24.8,
+        "line": "15pts/4reb/0ast vs Justice",
+        "game_impact": 23.8
+      },
+      "last_seen": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "trend": "new"
+    },
+    "Zion Vaamonde|VMI": {
+      "appearances": 1,
+      "scores": [
+        23.9
+      ],
+      "avg_score": 23.9,
+      "game_impacts": [
+        22.9
+      ],
+      "best_game": {
+        "date": "2026-12-10",
+        "score": 23.9,
+        "line": "8pts/2reb/3ast vs Bluefield",
+        "game_impact": 22.9
+      },
+      "last_seen": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "trend": "new"
+    },
+    "Tommy Clark|Bellarmine": {
+      "appearances": 1,
+      "scores": [
+        23.9
+      ],
+      "avg_score": 23.9,
+      "game_impacts": [
+        22.9
+      ],
+      "best_game": {
+        "date": "2026-12-10",
+        "score": 23.9,
+        "line": "10pts/2reb/3ast vs Spalding",
+        "game_impact": 22.9
+      },
+      "last_seen": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "trend": "new"
+    },
+    "Lucas Toukam|Northern Arizona": {
+      "appearances": 1,
+      "scores": [
+        23.6
+      ],
+      "avg_score": 23.6,
+      "game_impacts": [
+        23.6
+      ],
+      "best_game": {
+        "date": "2026-12-10",
+        "score": 23.6,
+        "line": "12pts/8reb/0ast vs Nelson AIC",
+        "game_impact": 23.6
+      },
+      "last_seen": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "trend": "new"
+    },
+    "Jesse McIntosh|William & Mary": {
+      "appearances": 1,
+      "scores": [
+        23.5
+      ],
+      "avg_score": 23.5,
+      "game_impacts": [
+        22.4
+      ],
+      "best_game": {
+        "date": "2026-12-10",
+        "score": 23.5,
+        "line": "10pts/7reb/0ast vs Delaware",
+        "game_impact": 22.4
+      },
+      "last_seen": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "trend": "new"
+    },
+    "Trap Johnson|VMI": {
+      "appearances": 1,
+      "scores": [
+        23.4
+      ],
+      "avg_score": 23.4,
+      "game_impacts": [
+        21.9
+      ],
+      "best_game": {
+        "date": "2026-12-10",
+        "score": 23.4,
+        "line": "12pts/7reb/1ast vs Bluefield",
+        "game_impact": 21.9
+      },
+      "last_seen": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "trend": "new"
+    },
+    "Gavin Ward|William & Mary": {
+      "appearances": 1,
+      "scores": [
+        22.9
+      ],
+      "avg_score": 22.9,
+      "game_impacts": [
+        22.4
+      ],
+      "best_game": {
+        "date": "2026-12-10",
+        "score": 22.9,
+        "line": "9pts/7reb/2ast vs Delaware",
+        "game_impact": 22.4
+      },
+      "last_seen": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "trend": "new"
+    },
+    "Ayden Johnson|Merrimack": {
+      "appearances": 1,
+      "scores": [
+        22.8
+      ],
+      "avg_score": 22.8,
+      "game_impacts": [
+        23.0
+      ],
+      "best_game": {
+        "date": "2026-12-10",
+        "score": 22.8,
+        "line": "13pts/0reb/4ast vs Vermont",
+        "game_impact": 23.0
+      },
+      "last_seen": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "trend": "new"
+    },
+    "Malachi Johnson|Idaho St.": {
+      "appearances": 1,
+      "scores": [
+        22.6
+      ],
+      "avg_score": 22.6,
+      "game_impacts": [
+        22.6
+      ],
+      "best_game": {
+        "date": "2026-12-10",
+        "score": 22.6,
+        "line": "5pts/8reb/0ast vs Cal St. Fullerton",
+        "game_impact": 22.6
+      },
+      "last_seen": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "trend": "new"
+    },
+    "Eric Chatfield Jr.|Bryant": {
+      "appearances": 1,
+      "scores": [
+        22.1
+      ],
+      "avg_score": 22.1,
+      "game_impacts": [
+        20.1
+      ],
+      "best_game": {
+        "date": "2026-12-10",
+        "score": 22.1,
+        "line": "6pts/3reb/7ast vs Fordham",
+        "game_impact": 20.1
+      },
+      "last_seen": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "trend": "new"
+    },
+    "Myles Mayfield|UNC Asheville": {
+      "appearances": 1,
+      "scores": [
+        21.7
+      ],
+      "avg_score": 21.7,
+      "game_impacts": [
+        21.7
+      ],
+      "best_game": {
+        "date": "2026-12-10",
+        "score": 21.7,
+        "line": "10pts/6reb/3ast vs St. Thomas",
+        "game_impact": 21.7
+      },
+      "last_seen": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "trend": "new"
+    },
+    "Felipe Minzer|Austin Peay": {
+      "appearances": 1,
+      "scores": [
+        21.6
+      ],
+      "avg_score": 21.6,
+      "game_impacts": [
+        19.6
+      ],
+      "best_game": {
+        "date": "2026-12-10",
+        "score": 21.6,
+        "line": "2pts/8reb/4ast vs Air Force",
+        "game_impact": 19.6
+      },
+      "last_seen": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "trend": "new"
+    },
+    "Jackson Furman|Southeastern Louisiana": {
+      "appearances": 1,
+      "scores": [
+        21.4
+      ],
+      "avg_score": 21.4,
+      "game_impacts": [
+        15.6
+      ],
+      "best_game": {
+        "date": "2026-12-10",
+        "score": 21.4,
+        "line": "9pts/3reb/2ast vs California",
+        "game_impact": 15.6
+      },
+      "last_seen": "2026-12-10",
+      "dates": [
+        "2026-12-10"
       ],
       "trend": "new"
     }

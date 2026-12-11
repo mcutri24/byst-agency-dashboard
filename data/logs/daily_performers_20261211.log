@@ -1,0 +1,104 @@
+[Fri 12/11/2026  9:10:08.81] === DAILY PIPELINE START === 
+[Fri 12/11/2026  9:10:08.84] Step 1: Generating daily report... 
+============================================================
+  DAILY TOP PERFORMERS — Games of 2026-12-10
+============================================================
+
+Loading data...
+  Team map: 365 teams
+  Roster loaded: 4475 players
+  Loading weekly prospects from: Weekly_DI_Stats_2026-12-07.xlsx
+  Weekly prospects loaded: 805 players
+  Target teams (Low Mid + Low DI): 219
+
+Fetching ESPN scoreboard for 2026-12-10...
+  Final games found: 19
+  Games involving Low Mid/Low DI teams: 18
+
+Fetching box scores for 18 games...
+  [1/18] Lamar @ Portland (79-88)
+  [2/18] Bluefield @ VMI (46-89)
+  [3/18] Long Beach St @ Illinois St (54-78)
+  [4/18] Spalding @ Bellarmine (44-80)
+  [5/18] Mount St Marys @ Coppin St (60-63)
+  [6/18] Vermont @ Merrimack (84-74)
+  [7/18] MD Eastern @ Virginia Tech (51-83)
+  [8/18] William & Mary @ Delaware (69-84)
+  [9/18] Bryant @ Fordham (60-77)
+  [10/18] Southern Miss @ McNeese (68-83)
+  [11/18] Nelson AIC @ N Arizona (68-82)
+  [12/18] Loyola Chicago @ Howard (71-61)
+  [13/18] Nicholls @ Rice (59-88)
+  [14/18] UNC Asheville @ St Thomas (75-82)
+  [15/18] Air Force @ Austin Peay (68-76)
+  [16/18] Justice @ Utah Tech (79-110)
+  [17/18] Fullerton @ Idaho St (81-51)
+  [18/18] SE Louisiana @ California (62-77)
+
+  Total player performances parsed: 404
+
+Filtering to Fr/So on Low Mid + Low DI teams...
+  Fr/So performances: 54
+
+============================================================
+  TOP 25 PERFORMERS — 2026-12-10
+============================================================
+   1. Zyree Collins          Austin Peay          34pts  6reb  7ast (vs Air Force, W) Score: 71.8
+   2. Christian Williams     Cal St. Fullerton    23pts 10reb  4ast (vs Idaho St., W) Score: 47.8
+   3. Larry Johnson          McNeese              31pts  4reb  2ast (vs Southern Miss, W) Score: 39.3
+   4. Bradley Floyd          Austin Peay          14pts  3reb  3ast (vs Air Force, W) Score: 37.5
+   5. Ja'Corey Lipkins       UNC Asheville        19pts  5reb  0ast (vs St. Thomas, L) Score: 34.7
+   6. Julius Gizzi           Bellarmine           20pts  3reb  3ast (vs Spalding, W) Score: 33.1
+   7. Christian Gibson       Utah Tech            14pts 11reb  2ast (vs Justice, W) Score: 32.2
+   8. Garrett Shoemaker      Southeastern Louisiana  7pts 10reb  1ast (vs California, L) Score: 31.2
+   9. Tamiel Green           Northern Arizona     12pts 12reb  1ast (vs Nelson AIC, W) Score: 27.9
+  10. Elijah Moore           McNeese              14pts  7reb  1ast (vs Southern Miss, W) Score: 27.4
+  ... and 15 more
+
+Building Excel: Daily_Top_Performers_2026-12-10.xlsx
+  25 top performers
+  Saved: C:\Users\mcutr\Claude Code Project\CBB-Agency-Analytics\data\reports\Daily_Top_Performers_2026-12-10.xlsx
+[Fri 12/11/2026  9:10:44.40] Exit code: 0 
+[Fri 12/11/2026  9:10:44.41] Step 2: Validating report... 
+== Daily Report Validation ==
+  [PASS] Report file exists
+  File: Daily_Top_Performers_2026-12-10.xlsx
+  [PASS] Column count - expected 26, got 26
+  [PASS] Header names - got ['Rank', 'Score', 'Player', 'Pos', 'Ht', 'Class']...
+  [PASS] Row count - 25 data rows
+  [PASS] No duplicate players
+  [PASS] All tiers valid
+  [PASS] All classes valid
+  [PASS] Scores in range - range [21.4, 71.8]
+
+  Result: ALL CHECKS PASSED
+[Fri 12/11/2026  9:10:50.30] Exit code: 0 
+[Fri 12/11/2026  9:10:50.32] Step 3: Running prospect auditor (daily)... 
+== Prospect Auditor (daily) -- 2026-12-10 ==
+  Reading: Daily_Top_Performers_2026-12-10.xlsx
+  Accumulated: 25 new, 50 total players tracked
+  Saved: daily_accumulator.json
+[Fri 12/11/2026  9:10:53.35] Exit code: 0 
+[Fri 12/11/2026  9:10:53.38] Step 4: Data quality check... 
+== Data Quality Monitor -- 2026-12-10 ==
+  [PASS] ESPN API reachable - status 200
+  [PASS] Game count - 19 games found
+  [PASS] Team map freshness - 12 days old
+  [PASS] KenPom roster file - kenpom_roster_2027.csv (3 days old)
+
+  Result: ALL CHECKS PASSED
+[Fri 12/11/2026  9:10:56.38] Exit code: 0 
+[Fri 12/11/2026  9:10:56.40] Step 5: Sending daily email... 
+== Daily Email Digest -- 2026-12-10 ==
+  Email sent to: mcutri24@gmail.com, perry@njbeastsbasketball.com
+
+  Result: SENT
+[Fri 12/11/2026  9:11:03.98] Exit code: 0 
+[Fri 12/11/2026  9:11:04.01] === DAILY PIPELINE COMPLETE === 
+Syncing data to dashboard repo...
+  Copying reports...
+19 File(s) copied
+  Copying agent state...
+7 File(s) copied
+5 File(s) copied
+  Copying logs...
