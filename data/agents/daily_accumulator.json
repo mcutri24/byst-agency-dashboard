@@ -1,5 +1,531 @@
 {
   "season": "2026-27",
-  "last_updated": null,
-  "players": {}
+  "last_updated": "2026-12-09",
+  "players": {
+    "Aaron Ekwere|The Citadel": {
+      "appearances": 1,
+      "scores": [
+        60.1
+      ],
+      "avg_score": 60.1,
+      "game_impacts": [
+        43.2
+      ],
+      "best_game": {
+        "date": "2026-12-09",
+        "score": 60.1,
+        "line": "21pts/11reb/2ast vs Georgia Tech",
+        "game_impact": 43.2
+      },
+      "last_seen": "2026-12-09",
+      "dates": [
+        "2026-12-09"
+      ],
+      "trend": "new"
+    },
+    "Jordan Skyers|Norfolk St.": {
+      "appearances": 1,
+      "scores": [
+        59.6
+      ],
+      "avg_score": 59.6,
+      "game_impacts": [
+        53.7
+      ],
+      "best_game": {
+        "date": "2026-12-09",
+        "score": 59.6,
+        "line": "18pts/6reb/7ast vs Apprentice",
+        "game_impact": 53.7
+      },
+      "last_seen": "2026-12-09",
+      "dates": [
+        "2026-12-09"
+      ],
+      "trend": "new"
+    },
+    "Trent Egbiremolen|Siena": {
+      "appearances": 1,
+      "scores": [
+        56.0
+      ],
+      "avg_score": 56.0,
+      "game_impacts": [
+        46.5
+      ],
+      "best_game": {
+        "date": "2026-12-09",
+        "score": 56.0,
+        "line": "32pts/5reb/3ast vs St. Bonaventure",
+        "game_impact": 46.5
+      },
+      "last_seen": "2026-12-09",
+      "dates": [
+        "2026-12-09"
+      ],
+      "trend": "new"
+    },
+    "Mohammad Habhab|Eastern Michigan": {
+      "appearances": 1,
+      "scores": [
+        55.9
+      ],
+      "avg_score": 55.9,
+      "game_impacts": [
+        53.2
+      ],
+      "best_game": {
+        "date": "2026-12-09",
+        "score": 55.9,
+        "line": "19pts/11reb/6ast vs Toledo",
+        "game_impact": 53.2
+      },
+      "last_seen": "2026-12-09",
+      "dates": [
+        "2026-12-09"
+      ],
+      "trend": "new"
+    },
+    "Martin Kalu|Charleston": {
+      "appearances": 1,
+      "scores": [
+        51.8
+      ],
+      "avg_score": 51.8,
+      "game_impacts": [
+        44.6
+      ],
+      "best_game": {
+        "date": "2026-12-09",
+        "score": 51.8,
+        "line": "29pts/8reb/4ast vs Voorhees",
+        "game_impact": 44.6
+      },
+      "last_seen": "2026-12-09",
+      "dates": [
+        "2026-12-09"
+      ],
+      "trend": "new"
+    },
+    "Victor Vanderstraeten|NJIT": {
+      "appearances": 1,
+      "scores": [
+        47.0
+      ],
+      "avg_score": 47.0,
+      "game_impacts": [
+        45.0
+      ],
+      "best_game": {
+        "date": "2026-12-09",
+        "score": 47.0,
+        "line": "23pts/15reb/0ast vs New Haven",
+        "game_impact": 45.0
+      },
+      "last_seen": "2026-12-09",
+      "dates": [
+        "2026-12-09"
+      ],
+      "trend": "new"
+    },
+    "Dwayne Wimbley Jr.|Massachusetts": {
+      "appearances": 1,
+      "scores": [
+        47.0
+      ],
+      "avg_score": 47.0,
+      "game_impacts": [
+        42.2
+      ],
+      "best_game": {
+        "date": "2026-12-09",
+        "score": 47.0,
+        "line": "27pts/6reb/4ast vs Western Michigan",
+        "game_impact": 42.2
+      },
+      "last_seen": "2026-12-09",
+      "dates": [
+        "2026-12-09"
+      ],
+      "trend": "new"
+    },
+    "Teshaun Steele|New Haven": {
+      "appearances": 1,
+      "scores": [
+        45.7
+      ],
+      "avg_score": 45.7,
+      "game_impacts": [
+        44.8
+      ],
+      "best_game": {
+        "date": "2026-12-09",
+        "score": 45.7,
+        "line": "22pts/9reb/4ast vs NJIT",
+        "game_impact": 44.8
+      },
+      "last_seen": "2026-12-09",
+      "dates": [
+        "2026-12-09"
+      ],
+      "trend": "new"
+    },
+    "Danny Delgardo III|North Carolina A&T": {
+      "appearances": 1,
+      "scores": [
+        42.7
+      ],
+      "avg_score": 42.7,
+      "game_impacts": [
+        38.7
+      ],
+      "best_game": {
+        "date": "2026-12-09",
+        "score": 42.7,
+        "line": "21pts/6reb/3ast vs James Madison",
+        "game_impact": 38.7
+      },
+      "last_seen": "2026-12-09",
+      "dates": [
+        "2026-12-09"
+      ],
+      "trend": "new"
+    },
+    "Louis Bond|Northeastern": {
+      "appearances": 1,
+      "scores": [
+        38.1
+      ],
+      "avg_score": 38.1,
+      "game_impacts": [
+        28.5
+      ],
+      "best_game": {
+        "date": "2026-12-09",
+        "score": 38.1,
+        "line": "15pts/5reb/1ast vs Boston College",
+        "game_impact": 28.5
+      },
+      "last_seen": "2026-12-09",
+      "dates": [
+        "2026-12-09"
+      ],
+      "trend": "new"
+    },
+    "Tim Ibukunoluwa|Siena": {
+      "appearances": 1,
+      "scores": [
+        37.5
+      ],
+      "avg_score": 37.5,
+      "game_impacts": [
+        33.6
+      ],
+      "best_game": {
+        "date": "2026-12-09",
+        "score": 37.5,
+        "line": "13pts/8reb/2ast vs St. Bonaventure",
+        "game_impact": 33.6
+      },
+      "last_seen": "2026-12-09",
+      "dates": [
+        "2026-12-09"
+      ],
+      "trend": "new"
+    },
+    "Gavin Lowe|Weber St.": {
+      "appearances": 1,
+      "scores": [
+        37.4
+      ],
+      "avg_score": 37.4,
+      "game_impacts": [
+        29.4
+      ],
+      "best_game": {
+        "date": "2026-12-09",
+        "score": 37.4,
+        "line": "9pts/2reb/12ast vs Washington St.",
+        "game_impact": 29.4
+      },
+      "last_seen": "2026-12-09",
+      "dates": [
+        "2026-12-09"
+      ],
+      "trend": "new"
+    },
+    "Dhani Miller|Kent St.": {
+      "appearances": 1,
+      "scores": [
+        37.3
+      ],
+      "avg_score": 37.3,
+      "game_impacts": [
+        37.3
+      ],
+      "best_game": {
+        "date": "2026-12-09",
+        "score": 37.3,
+        "line": "18pts/9reb/3ast vs Central Michigan",
+        "game_impact": 37.3
+      },
+      "last_seen": "2026-12-09",
+      "dates": [
+        "2026-12-09"
+      ],
+      "trend": "new"
+    },
+    "Brandon Lee|James Madison": {
+      "appearances": 1,
+      "scores": [
+        36.6
+      ],
+      "avg_score": 36.6,
+      "game_impacts": [
+        35.1
+      ],
+      "best_game": {
+        "date": "2026-12-09",
+        "score": 36.6,
+        "line": "24pts/8reb/1ast vs North Carolina A&T",
+        "game_impact": 35.1
+      },
+      "last_seen": "2026-12-09",
+      "dates": [
+        "2026-12-09"
+      ],
+      "trend": "new"
+    },
+    "Sasha Savkov|Tennessee Martin": {
+      "appearances": 1,
+      "scores": [
+        35.9
+      ],
+      "avg_score": 35.9,
+      "game_impacts": [
+        33.4
+      ],
+      "best_game": {
+        "date": "2026-12-09",
+        "score": 35.9,
+        "line": "23pts/2reb/0ast vs North Alabama",
+        "game_impact": 33.4
+      },
+      "last_seen": "2026-12-09",
+      "dates": [
+        "2026-12-09"
+      ],
+      "trend": "new"
+    },
+    "Richie Rosa|Rider": {
+      "appearances": 1,
+      "scores": [
+        35.7
+      ],
+      "avg_score": 35.7,
+      "game_impacts": [
+        25.2
+      ],
+      "best_game": {
+        "date": "2026-12-09",
+        "score": 35.7,
+        "line": "16pts/1reb/4ast vs Georgetown",
+        "game_impact": 25.2
+      },
+      "last_seen": "2026-12-09",
+      "dates": [
+        "2026-12-09"
+      ],
+      "trend": "new"
+    },
+    "Jaylen Cross|Coastal Carolina": {
+      "appearances": 1,
+      "scores": [
+        35.6
+      ],
+      "avg_score": 35.6,
+      "game_impacts": [
+        29.8
+      ],
+      "best_game": {
+        "date": "2026-12-09",
+        "score": 35.6,
+        "line": "19pts/4reb/0ast vs East Carolina",
+        "game_impact": 29.8
+      },
+      "last_seen": "2026-12-09",
+      "dates": [
+        "2026-12-09"
+      ],
+      "trend": "new"
+    },
+    "Terrence Hayes Jr.|Wright St.": {
+      "appearances": 1,
+      "scores": [
+        34.4
+      ],
+      "avg_score": 34.4,
+      "game_impacts": [
+        29.8
+      ],
+      "best_game": {
+        "date": "2026-12-09",
+        "score": 34.4,
+        "line": "15pts/4reb/4ast vs Cornerstone",
+        "game_impact": 29.8
+      },
+      "last_seen": "2026-12-09",
+      "dates": [
+        "2026-12-09"
+      ],
+      "trend": "new"
+    },
+    "D'Arrae Goodwin|Incarnate Word": {
+      "appearances": 1,
+      "scores": [
+        34.4
+      ],
+      "avg_score": 34.4,
+      "game_impacts": [
+        27.5
+      ],
+      "best_game": {
+        "date": "2026-12-09",
+        "score": 34.4,
+        "line": "12pts/10reb/1ast vs Gonzaga",
+        "game_impact": 27.5
+      },
+      "last_seen": "2026-12-09",
+      "dates": [
+        "2026-12-09"
+      ],
+      "trend": "new"
+    },
+    "Hayden Wood|Jacksonville": {
+      "appearances": 1,
+      "scores": [
+        33.4
+      ],
+      "avg_score": 33.4,
+      "game_impacts": [
+        29.9
+      ],
+      "best_game": {
+        "date": "2026-12-09",
+        "score": 33.4,
+        "line": "19pts/2reb/3ast vs South Florida",
+        "game_impact": 29.9
+      },
+      "last_seen": "2026-12-09",
+      "dates": [
+        "2026-12-09"
+      ],
+      "trend": "new"
+    },
+    "Will James Jr.|Toledo": {
+      "appearances": 1,
+      "scores": [
+        32.8
+      ],
+      "avg_score": 32.8,
+      "game_impacts": [
+        29.7
+      ],
+      "best_game": {
+        "date": "2026-12-09",
+        "score": 32.8,
+        "line": "15pts/6reb/1ast vs Eastern Michigan",
+        "game_impact": 29.7
+      },
+      "last_seen": "2026-12-09",
+      "dates": [
+        "2026-12-09"
+      ],
+      "trend": "new"
+    },
+    "Jaylen Fenner|Louisiana Tech": {
+      "appearances": 1,
+      "scores": [
+        32.8
+      ],
+      "avg_score": 32.8,
+      "game_impacts": [
+        32.8
+      ],
+      "best_game": {
+        "date": "2026-12-09",
+        "score": 32.8,
+        "line": "13pts/4reb/6ast vs Ark Baptist",
+        "game_impact": 32.8
+      },
+      "last_seen": "2026-12-09",
+      "dates": [
+        "2026-12-09"
+      ],
+      "trend": "new"
+    },
+    "Brennan Miller|SIUE": {
+      "appearances": 1,
+      "scores": [
+        32.4
+      ],
+      "avg_score": 32.4,
+      "game_impacts": [
+        32.4
+      ],
+      "best_game": {
+        "date": "2026-12-09",
+        "score": 32.4,
+        "line": "12pts/7reb/4ast vs North Dakota",
+        "game_impact": 32.4
+      },
+      "last_seen": "2026-12-09",
+      "dates": [
+        "2026-12-09"
+      ],
+      "trend": "new"
+    },
+    "Atuka Bakhtadze|Kansas City": {
+      "appearances": 1,
+      "scores": [
+        32.3
+      ],
+      "avg_score": 32.3,
+      "game_impacts": [
+        32.3
+      ],
+      "best_game": {
+        "date": "2026-12-09",
+        "score": 32.3,
+        "line": "15pts/9reb/3ast vs Eastern Illinois",
+        "game_impact": 32.3
+      },
+      "last_seen": "2026-12-09",
+      "dates": [
+        "2026-12-09"
+      ],
+      "trend": "new"
+    },
+    "Adam Boyd|Louisiana Tech": {
+      "appearances": 1,
+      "scores": [
+        32.1
+      ],
+      "avg_score": 32.1,
+      "game_impacts": [
+        31.6
+      ],
+      "best_game": {
+        "date": "2026-12-09",
+        "score": 32.1,
+        "line": "15pts/3reb/6ast vs Ark Baptist",
+        "game_impact": 31.6
+      },
+      "last_seen": "2026-12-09",
+      "dates": [
+        "2026-12-09"
+      ],
+      "trend": "new"
+    }
+  }
 }
