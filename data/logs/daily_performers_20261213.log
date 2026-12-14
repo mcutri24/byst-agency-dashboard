@@ -1,0 +1,169 @@
+[Sun 12/13/2026 23:47:55.35] === DAILY PIPELINE START === 
+[Sun 12/13/2026 23:47:55.35] Step 1: Generating daily report... 
+============================================================
+  DAILY TOP PERFORMERS — Games of 2026-12-12
+============================================================
+
+Loading data...
+  Team map: 365 teams
+  Roster loaded: 4475 players
+  Loading weekly prospects from: Weekly_DI_Stats_2026-12-07.xlsx
+  Weekly prospects loaded: 805 players
+  Target teams (Low Mid + Low DI): 219
+
+Fetching ESPN scoreboard for 2026-12-12...
+  Final games found: 102
+  Games involving Low Mid/Low DI teams: 70
+
+Fetching box scores for 70 games...
+  [1/70] Merrimack @ Michigan St (55-83)
+  [2/70] West Georgia @ Vanderbilt (59-109)
+  [3/70] Tennessee Tech @ Arizona (101-132)
+  [4/70] Fullerton @ BYU (57-98)
+  [5/70] UL Monroe @ Ole Miss (58-85)
+  [6/70] Winthrop @ Utah State (72-127)
+  [7/70] Old Dominion @ George Mason (70-79)
+  [8/70] Missouri St @ Tarleton St (58-66)
+  [9/70] VA Lynchburg @ Wofford (41-128)
+  [10/70] Boston U @ Maine (75-49)
+  [11/70] UMBC @ Wagner (51-62)
+  [12/70] Dartmouth @ New Hampshire (87-75)
+  [13/70] Princeton @ Long Island (83-84)
+  [14/70] Campbell @ Gardner-Webb (75-71)
+  [15/70] Miami OH @ High Point (69-92)
+  [16/70] La Salle @ Stony Brook (51-77)
+  [17/70] Hofstra @ Quinnipiac (63-66)
+  [18/70] City (NY) @ Manhattan (68-102)
+  [19/70] North Florida @ South Dakota (89-82)
+  [20/70] Longwood @ Delaware St (80-91)
+  [21/70] N Illinois @ Lindenwood (61-67)
+  [22/70] Stonehill @ UMass Lowell (72-66)
+  [23/70] Toledo @ W Michigan (66-75)
+  [24/70] C Michigan @ E Michigan (44-67)
+  [25/70] Purdue FW @ Buffalo (45-73)
+  [26/70] Texas A&M-CC @ Boise St (62-94)
+  [27/70] Louisiana @ Oral Roberts (67-68)
+  [28/70] UIC @ Milwaukee (74-68)
+  [29/70] AR-Pine Bluff @ E Illinois (47-68)
+  [30/70] Florida A&M @ Tulsa (64-85)
+  [31/70] Baptist (Fl) @ Jacksonville (43-104)
+  [32/70] Arkansas St @ St Thomas (84-96)
+  [33/70] Chicago St @ Valparaiso (57-87)
+  [34/70] UC Riverside @ California (72-90)
+  [35/70] Texas Southern @ Georgia St (80-85)
+  [36/70] Norfolk St @ Hampton (73-86)
+  [37/70] SF Austin @ Louisiana Tech (61-64)
+  [38/70] SC Upstate @ Davidson (62-69)
+  [39/70] NC A&T @ Furman (76-91)
+  [40/70] Youngstown St @ South Carolina (67-76)
+  [41/70] MS for Women @ Troy (74-84)
+  [42/70] Kansas City @ SE Missouri (66-67)
+  [43/70] ETSU @ Jax State (72-75)
+  [44/70] George Fox @ Portland St (53-104)
+  [45/70] UNC Wilmington @ GA Southern (78-68)
+  [46/70] Utah Valley @ Pacific (57-77)
+  [47/70] Mercyhurst @ Syracuse (51-91)
+  [48/70] Idaho @ S Dakota St (87-94)
+  [49/70] Montana @ Cal Poly (61-60)
+  [50/70] Justice @ Idaho St (81-97)
+  [51/70] Elon @ Richmond (68-87)
+  [52/70] FIU @ Xavier (73-92)
+  [53/70] Samford @ Presbyterian (57-73)
+  [54/70] SUNY Oneonta @ Marist (49-77)
+  [55/70] Siena @ UAlbany (104-72)
+  [56/70] KCU @ Marshall (70-115)
+  [57/70] Colgate @ Iona (48-69)
+  [58/70] UAB @ Western KY (68-89)
+  [59/70] UMass @ Kent State (71-75)
+  [60/70] Canisius @ Duquesne (67-85)
+  [61/70] Yale @ Santa Barbara (51-60)
+  [62/70] IU Indy @ Loyola Chicago (66-69)
+  [63/70] S Illinois @ Little Rock (99-93)
+  [64/70] Stanton @ UC San Diego (57-91)
+  [65/70] Southern Utah @ San José St (71-82)
+  [66/70] C Arkansas @ Colorado (72-70)
+  [67/70] Whittier @ Bakersfield (70-101)
+  [68/70] North Dakota @ CSU Northridge (72-82)
+  [69/70] Sam Houston @ Nevada (64-79)
+  [70/70] SE Louisiana @ Hawai'i (55-81)
+
+  Total player performances parsed: 1517
+
+Filtering to Fr/So on Low Mid + Low DI teams...
+  Fr/So performances: 242
+
+============================================================
+  TOP 25 PERFORMERS — 2026-12-12
+============================================================
+   1. Ty Robinson            Central Arkansas     30pts  5reb  4ast (vs Colorado, W) Score: 61.0
+   2. Malachi Johnson        Idaho St.            26pts 15reb  2ast (vs Justice, W) Score: 53.6
+   3. Davis Kern             South Dakota St.     32pts  5reb  0ast (vs Idaho, W) Score: 52.3
+   4. Jhett Carter           Wofford              21pts 12reb  6ast (vs VA Lynchburg, W) Score: 50.5
+   5. Quron Elliott          Manhattan            18pts  4reb  9ast (vs City (NY), W) Score: 50.4
+   6. Mohammad Habhab        Eastern Michigan     14pts 15reb  6ast (vs Central Michigan, W) Score: 49.5
+   7. Tahlan Pettway         UNC Wilmington       17pts  7reb  6ast (vs Georgia Southern, W) Score: 44.4
+   8. Jyi Dawkins            Wofford              20pts  5reb  6ast (vs VA Lynchburg, W) Score: 44.0
+   9. Trent Egbiremolen      Siena                25pts  4reb  3ast (vs Albany, W) Score: 43.2
+  10. Chas Lewless           West Georgia         23pts  5reb  3ast (vs Vanderbilt, L) Score: 43.1
+  ... and 15 more
+
+Building Excel: Daily_Top_Performers_2026-12-12.xlsx
+  25 top performers
+  Saved: C:\Users\mcutr\Claude Code Project\CBB-Agency-Analytics\data\reports\Daily_Top_Performers_2026-12-12.xlsx
+[Sun 12/13/2026 23:48:45.12] Exit code: 0 
+[Sun 12/13/2026 23:48:45.15] Step 2: Validating report... 
+== Daily Report Validation ==
+  [PASS] Report file exists
+  File: Daily_Top_Performers_2026-12-12.xlsx
+  [PASS] Column count - expected 26, got 26
+  [PASS] Header names - got ['Rank', 'Score', 'Player', 'Pos', 'Ht', 'Class']...
+  [PASS] Row count - 25 data rows
+  [PASS] No duplicate players
+  [PASS] All tiers valid
+  [PASS] All classes valid
+  [PASS] Scores in range - range [35.4, 61.0]
+
+  Result: ALL CHECKS PASSED
+[Sun 12/13/2026 23:48:49.05] Exit code: 0 
+[Sun 12/13/2026 23:48:49.07] Step 3: Running prospect auditor (daily)... 
+== Prospect Auditor (daily) -- 2026-12-12 ==
+  Reading: Daily_Top_Performers_2026-12-12.xlsx
+  Accumulated: 18 new, 68 total players tracked
+  Saved: daily_accumulator.json
+[Sun 12/13/2026 23:48:52.08] Exit code: 0 
+[Sun 12/13/2026 23:48:52.10] Step 4: Data quality check... 
+== Data Quality Monitor -- 2026-12-12 ==
+  [PASS] ESPN API reachable - status 200
+  [PASS] Game count - 14 games found
+  [PASS] Team map freshness - 14 days old
+  [PASS] KenPom roster file - kenpom_roster_2027.csv (5 days old)
+
+  Result: ALL CHECKS PASSED
+== Prospect Auditor (daily) -- 2026-12-12 ==
+  Reading: Daily_Top_Performers_2026-12-12.xlsx
+  Accumulated: 0 new, 68 total players tracked
+  Saved: daily_accumulator.json
+[Sun 12/13/2026 23:48:58.18] Exit code: 0 
+[Sun 12/13/2026 23:48:58.19] Step 4: Data quality check... 
+== Data Quality Monitor -- 2026-12-12 ==
+  [PASS] ESPN API reachable - status 200
+  [PASS] Game count - 14 games found
+  [PASS] Team map freshness - 14 days old
+  [PASS] KenPom roster file - kenpom_roster_2027.csv (5 days old)
+
+  Result: ALL CHECKS PASSED
+[Sun 12/13/2026 23:48:59.91] Exit code: 0 
+[Sun 12/13/2026 23:48:59.92] Step 5: Sending daily email... 
+== Daily Email Digest -- 2026-12-12 ==
+  Email sent to: mcutri24@gmail.com, perry@njbeastsbasketball.com
+
+  Result: SENT
+[Sun 12/13/2026 23:49:05.74] Exit code: 0 
+[Sun 12/13/2026 23:49:05.76] === DAILY PIPELINE COMPLETE === 
+Syncing data to dashboard repo...
+  Copying reports...
+20 File(s) copied
+  Copying agent state...
+7 File(s) copied
+5 File(s) copied
+  Copying logs...
