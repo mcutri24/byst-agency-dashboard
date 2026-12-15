@@ -58,8 +58,11 @@ def inject_css() -> None:
     st.markdown(
         f"""
         <style>
-        /* ---- Hide default Streamlit chrome ---- */
-        #MainMenu, header, footer {{visibility: hidden;}}
+        /* ---- Hide default Streamlit chrome (keep sidebar + nav visible) ---- */
+        /* NOTE: #MainMenu hides the sidebar nav in Streamlit 1.68 — do not use */
+        footer {{visibility: hidden;}}
+        [data-testid="stToolbar"] {{visibility: hidden;}}
+        .stDeployButton {{visibility: hidden;}}
 
         /* ---- Global background ---- */
         .stApp {{

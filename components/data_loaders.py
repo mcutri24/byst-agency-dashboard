@@ -13,7 +13,7 @@ import pandas as pd
 import streamlit as st
 
 # ---------------------------------------------------------------------------
-# Base path — repo root (one parent up from components/)
+# Base path — project root (one parent up from components/)
 # ---------------------------------------------------------------------------
 BASE: Path = Path(__file__).resolve().parents[1]
 
@@ -105,6 +105,41 @@ def list_weekly_logs() -> list[Path]:
 
 
 # ---------------------------------------------------------------------------
+# D2 file listing helpers
+# ---------------------------------------------------------------------------
+
+def list_d2_weekly_reports() -> list[Path]:
+    """Return Weekly_D2_Stats Excel files, newest first."""
+    if not REPORTS_DIR.exists():
+        return []
+    return _skip_temp(sorted(REPORTS_DIR.glob("Weekly_D2_Stats_*.xlsx"), reverse=True))
+
+
+def list_d2_weekly_logs() -> list[Path]:
+    """Return D2 weekly pipeline log files, newest first."""
+    if not LOGS_DIR.exists():
+        return []
+    return sorted(LOGS_DIR.glob("weekly_d2_*.log"), reverse=True)
+
+
+D2_SNAPSHOTS_DIR = AGENTS_DIR / "d2_weekly_snapshots"
+
+
+def list_d2_audit_files() -> list[Path]:
+    """Return D2 weekly audit JSON files, newest first."""
+    if not AGENTS_DIR.exists():
+        return []
+    return sorted(AGENTS_DIR.glob("d2_weekly_audit_*.json"), reverse=True)
+
+
+def list_d2_snapshots() -> list[Path]:
+    """Return D2 weekly prospect snapshot JSON files, newest first."""
+    if not D2_SNAPSHOTS_DIR.exists():
+        return []
+    return sorted(D2_SNAPSHOTS_DIR.glob("d2_prospects_*.json"), reverse=True)
+
+
+# ---------------------------------------------------------------------------
 # Excel loaders (ttl=None — bust via _mtime param)
 # ---------------------------------------------------------------------------
 
@@ -123,6 +158,18 @@ def load_weekly_all_players(path: str, _mtime: float) -> pd.DataFrame:
 @st.cache_data(ttl=None)
 def load_weekly_prospects_excel(path: str, _mtime: float) -> pd.DataFrame:
     """Load the 'Prospects' sheet from a Weekly DI Stats file."""
+    return pd.read_excel(path, sheet_name="Prospects")
+
+
+@st.cache_data(ttl=None)
+def load_d2_weekly_all_players(path: str, _mtime: float) -> pd.DataFrame:
+    """Load sheet 0 from a Weekly D2 Stats file."""
+    return pd.read_excel(path, sheet_name=0)
+
+
+@st.cache_data(ttl=None)
+def load_d2_weekly_prospects(path: str, _mtime: float) -> pd.DataFrame:
+    """Load the 'Prospects' sheet from a Weekly D2 Stats file."""
     return pd.read_excel(path, sheet_name="Prospects")
 
 
@@ -164,6 +211,23 @@ def load_audit_history() -> dict[str, Any]:
         return json.load(fh)
 
 
+@st.cache_data(ttl=60)
+def load_d2_audit(path: str) -> dict[str, Any]:
+    """Load a D2 weekly audit JSON file."""
+    with open(path, "r", encoding="utf-8") as fh:
+        return json.load(fh)
+
+
+@st.cache_data(ttl=60)
+def load_d2_audit_history() -> dict[str, Any]:
+    """Load the D2 audit history JSON."""
+    p = AGENTS_DIR / "d2_audit_history.json"
+    if not p.exists():
+        return {}
+    with open(p, "r", encoding="utf-8") as fh:
+        return json.load(fh)
+
+
 # ---------------------------------------------------------------------------
 # Pipeline log parser
 # ---------------------------------------------------------------------------
@@ -197,7 +261,7 @@ def parse_pipeline_log(path: str) -> dict[str, Any]:
     }
 
     try:
-        with open(path, "r", encoding="utf-8", errors="replace") as fh:
+        with open(path, "r", encoding="utf-8") as fh:
             lines = fh.readlines()
     except OSError:
         return result
