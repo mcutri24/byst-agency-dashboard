@@ -59,7 +59,9 @@ def inject_css() -> None:
         f"""
         <style>
         /* ---- Hide default Streamlit chrome ---- */
-        /* All hide rules temporarily disabled to debug sidebar on Streamlit Cloud */
+        /* NOTE: stToolbar hide rule removed — breaks sidebar on Streamlit Cloud */
+        footer {{visibility: hidden;}}
+        .stDeployButton {{visibility: hidden;}}
 
         /* ---- Global background ---- */
         .stApp {{
