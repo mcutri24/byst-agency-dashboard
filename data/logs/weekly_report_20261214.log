@@ -484,3 +484,14 @@ Syncing data to dashboard repo...
 8 File(s) copied
 6 File(s) copied
   Copying logs...
+10 File(s) copied
+  Pushing to GitHub...
+warning: in the working copy of 'data/logs/daily_performers_20261214.log', LF will be replaced by CRLF the next time Git touches it
+[main 36c6d74] data: update reports Mon 12/14/2026
+ 7 files changed, 17756 insertions(+), 1959 deletions(-)
+ create mode 100644 data/agents/weekly_audit_2026-12-14.json
+ create mode 100644 data/agents/weekly_snapshots/prospects_2026-12-14.json
+ create mode 100644 data/reports/Weekly_DI_Stats_2026-12-14.xlsx
+To https://github.com/mcutri24/byst-agency-dashboard.git
+   d74f6fb..36c6d74  main -> main
+  Dashboard data synced and pushed to GitHub.

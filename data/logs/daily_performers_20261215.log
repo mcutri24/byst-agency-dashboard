@@ -1,0 +1,100 @@
+[Tue 12/15/2026 23:38:08.13] === DAILY PIPELINE START === 
+[Tue 12/15/2026 23:38:08.53] Step 1: Generating daily report... 
+============================================================
+  DAILY TOP PERFORMERS — Games of 2026-12-14
+============================================================
+
+Loading data...
+  Team map: 365 teams
+  Roster loaded: 4533 players
+  Loading weekly prospects from: Weekly_DI_Stats_2026-12-14.xlsx
+  Weekly prospects loaded: 812 players
+  Target teams (Low Mid + Low DI): 219
+
+Fetching ESPN scoreboard for 2026-12-14...
+  Final games found: 16
+  Games involving Low Mid/Low DI teams: 14
+
+Fetching box scores for 14 games...
+  [1/14] Queens @ Sacred Heart (89-85)
+  [2/14] Justice @ N Arizona (65-93)
+  [3/14] Mt Aloysius @ Mercyhurst (51-87)
+  [4/14] Towson @ Howard (78-49)
+  [5/14] N'Western St @ UT Martin (72-65)
+  [6/14] Stetson @ Cincinnati (64-89)
+  [7/14] Charleston @ Belmont (74-81)
+  [8/14] Tuskegee @ Southern Miss (43-70)
+  [9/14] Buena Vista @ S Dakota St (39-93)
+  [10/14] Winthrop @ Wyoming (79-88)
+  [11/14] Denver @ Utah Tech (78-89)
+  [12/14] Santa Clara @ McNeese (84-86)
+  [13/14] CA Baptist @ UC Davis (53-71)
+  [14/14] N Colorado @ Stanford (80-92)
+
+  Total player performances parsed: 337
+
+Filtering to Fr/So on Low Mid + Low DI teams...
+  Fr/So performances: 52
+
+============================================================
+  TOP 25 PERFORMERS — 2026-12-14
+============================================================
+   1. Lucas Toukam           Northern Arizona     31pts 10reb  1ast (vs Justice, W) Score: 58.3
+   2. Larry Johnson          McNeese              24pts  6reb  7ast (vs Santa Clara, W) Score: 47.5
+   3. Keshawn Fisher         Winthrop             20pts  3reb  7ast (vs Wyoming, L) Score: 46.3
+   4. Jaquan Womack          Towson               23pts  8reb  1ast (vs Howard, W) Score: 42.4
+   5. Owen Mackay            Utah Tech            20pts  6reb  2ast (vs Denver, W) Score: 42.0
+   6. Abdou Yadd             Sacred Heart         27pts  5reb  0ast (vs Queens, L) Score: 41.2
+   7. Davi Remagen           Tennessee Martin     18pts  6reb  3ast (vs Northwestern St., L) Score: 37.7
+   8. Martin Kalu            Charleston           13pts  6reb  2ast (vs Belmont, L) Score: 34.9
+   9. Elijah Moore           McNeese              17pts  1reb  4ast (vs Santa Clara, W) Score: 33.2
+  10. Christian Gibson       Utah Tech            19pts  3reb  2ast (vs Denver, W) Score: 32.8
+  ... and 15 more
+
+Building Excel: Daily_Top_Performers_2026-12-14.xlsx
+  25 top performers
+  Saved: C:\Users\mcutr\Claude Code Project\CBB-Agency-Analytics\data\reports\Daily_Top_Performers_2026-12-14.xlsx
+[Tue 12/15/2026 23:39:21.55] Exit code: 0 
+[Tue 12/15/2026 23:39:21.56] Step 2: Validating report... 
+== Daily Report Validation ==
+  [PASS] Report file exists
+  File: Daily_Top_Performers_2026-12-14.xlsx
+  [PASS] Column count - expected 26, got 26
+  [PASS] Header names - got ['Rank', 'Score', 'Player', 'Pos', 'Ht', 'Class']...
+  [PASS] Row count - 25 data rows
+  [PASS] No duplicate players
+  [PASS] All tiers valid
+  [PASS] All classes valid
+  [PASS] Scores in range - range [21.3, 58.3]
+
+  Result: ALL CHECKS PASSED
+[Tue 12/15/2026 23:39:26.79] Exit code: 0 
+[Tue 12/15/2026 23:39:26.82] Step 3: Running prospect auditor (daily)... 
+== Prospect Auditor (daily) -- 2026-12-14 ==
+  Reading: Daily_Top_Performers_2026-12-14.xlsx
+  Accumulated: 25 new, 25 total players tracked
+  Saved: daily_accumulator.json
+[Tue 12/15/2026 23:39:31.33] Exit code: 0 
+[Tue 12/15/2026 23:39:31.35] Step 4: Data quality check... 
+== Data Quality Monitor -- 2026-12-14 ==
+  [PASS] ESPN API reachable - status 200
+  [PASS] Game count - 16 games found
+  [PASS] Team map freshness - 16 days old
+  [PASS] KenPom roster file - kenpom_roster_2027.csv (0 days old)
+
+  Result: ALL CHECKS PASSED
+[Tue 12/15/2026 23:39:34.28] Exit code: 0 
+[Tue 12/15/2026 23:39:34.31] Step 5: Sending daily email... 
+== Daily Email Digest -- 2026-12-14 ==
+  Email sent to: mcutri24@gmail.com, perry@njbeastsbasketball.com
+
+  Result: SENT
+[Tue 12/15/2026 23:39:39.64] Exit code: 0 
+[Tue 12/15/2026 23:39:39.66] === DAILY PIPELINE COMPLETE === 
+Syncing data to dashboard repo...
+  Copying reports...
+24 File(s) copied
+  Copying agent state...
+10 File(s) copied
+6 File(s) copied
+  Copying logs...
