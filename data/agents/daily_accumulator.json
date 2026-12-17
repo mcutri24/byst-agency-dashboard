@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-15",
   "players": {
     "Lucas Toukam|Northern Arizona": {
       "appearances": 1,
@@ -524,6 +524,531 @@
       "last_seen": "2026-12-14",
       "dates": [
         "2026-12-14"
+      ],
+      "trend": "new"
+    },
+    "Trent Egbiremolen|Siena": {
+      "appearances": 1,
+      "scores": [
+        55.6
+      ],
+      "avg_score": 55.6,
+      "game_impacts": [
+        50.0
+      ],
+      "best_game": {
+        "date": "2026-12-15",
+        "score": 55.6,
+        "line": "33pts/5reb/2ast vs Monmouth",
+        "game_impact": 50.0
+      },
+      "last_seen": "2026-12-15",
+      "dates": [
+        "2026-12-15"
+      ],
+      "trend": "new"
+    },
+    "Ty Robinson|Central Arkansas": {
+      "appearances": 1,
+      "scores": [
+        55.1
+      ],
+      "avg_score": 55.1,
+      "game_impacts": [
+        52.5
+      ],
+      "best_game": {
+        "date": "2026-12-15",
+        "score": 55.1,
+        "line": "30pts/10reb/3ast vs East Texas A&M",
+        "game_impact": 52.5
+      },
+      "last_seen": "2026-12-15",
+      "dates": [
+        "2026-12-15"
+      ],
+      "trend": "new"
+    },
+    "Mohamed Diakite|East Texas A&M": {
+      "appearances": 1,
+      "scores": [
+        51.6
+      ],
+      "avg_score": 51.6,
+      "game_impacts": [
+        47.1
+      ],
+      "best_game": {
+        "date": "2026-12-15",
+        "score": 51.6,
+        "line": "27pts/13reb/3ast vs Central Arkansas",
+        "game_impact": 47.1
+      },
+      "last_seen": "2026-12-15",
+      "dates": [
+        "2026-12-15"
+      ],
+      "trend": "new"
+    },
+    "Mike Williams|Jackson St.": {
+      "appearances": 1,
+      "scores": [
+        44.6
+      ],
+      "avg_score": 44.6,
+      "game_impacts": [
+        39.0
+      ],
+      "best_game": {
+        "date": "2026-12-15",
+        "score": 44.6,
+        "line": "21pts/5reb/4ast vs Tulsa",
+        "game_impact": 39.0
+      },
+      "last_seen": "2026-12-15",
+      "dates": [
+        "2026-12-15"
+      ],
+      "trend": "new"
+    },
+    "Jess Esso Essis|Cal Poly": {
+      "appearances": 1,
+      "scores": [
+        44.1
+      ],
+      "avg_score": 44.1,
+      "game_impacts": [
+        33.3
+      ],
+      "best_game": {
+        "date": "2026-12-15",
+        "score": 44.1,
+        "line": "20pts/4reb/3ast vs Colorado",
+        "game_impact": 33.3
+      },
+      "last_seen": "2026-12-15",
+      "dates": [
+        "2026-12-15"
+      ],
+      "trend": "new"
+    },
+    "Torrey Brooks Jr.|Monmouth": {
+      "appearances": 1,
+      "scores": [
+        38.7
+      ],
+      "avg_score": 38.7,
+      "game_impacts": [
+        36.5
+      ],
+      "best_game": {
+        "date": "2026-12-15",
+        "score": 38.7,
+        "line": "21pts/0reb/5ast vs Siena",
+        "game_impact": 36.5
+      },
+      "last_seen": "2026-12-15",
+      "dates": [
+        "2026-12-15"
+      ],
+      "trend": "new"
+    },
+    "Tristan Hankins|UT Arlington": {
+      "appearances": 1,
+      "scores": [
+        38.6
+      ],
+      "avg_score": 38.6,
+      "game_impacts": [
+        36.1
+      ],
+      "best_game": {
+        "date": "2026-12-15",
+        "score": 38.6,
+        "line": "17pts/3reb/9ast vs LeTourneau",
+        "game_impact": 36.1
+      },
+      "last_seen": "2026-12-15",
+      "dates": [
+        "2026-12-15"
+      ],
+      "trend": "new"
+    },
+    "Mathieu Grujicic|Radford": {
+      "appearances": 1,
+      "scores": [
+        38.1
+      ],
+      "avg_score": 38.1,
+      "game_impacts": [
+        36.6
+      ],
+      "best_game": {
+        "date": "2026-12-15",
+        "score": 38.1,
+        "line": "18pts/8reb/2ast vs Bluefield",
+        "game_impact": 36.6
+      },
+      "last_seen": "2026-12-15",
+      "dates": [
+        "2026-12-15"
+      ],
+      "trend": "new"
+    },
+    "Dom Aekins|Youngstown St.": {
+      "appearances": 1,
+      "scores": [
+        37.6
+      ],
+      "avg_score": 37.6,
+      "game_impacts": [
+        28.6
+      ],
+      "best_game": {
+        "date": "2026-12-15",
+        "score": 37.6,
+        "line": "11pts/3reb/8ast vs Mississippi",
+        "game_impact": 28.6
+      },
+      "last_seen": "2026-12-15",
+      "dates": [
+        "2026-12-15"
+      ],
+      "trend": "new"
+    },
+    "Trey Pearson|High Point": {
+      "appearances": 1,
+      "scores": [
+        37.2
+      ],
+      "avg_score": 37.2,
+      "game_impacts": [
+        38.7
+      ],
+      "best_game": {
+        "date": "2026-12-15",
+        "score": 37.2,
+        "line": "16pts/6reb/5ast vs North Carolina Central",
+        "game_impact": 38.7
+      },
+      "last_seen": "2026-12-15",
+      "dates": [
+        "2026-12-15"
+      ],
+      "trend": "new"
+    },
+    "Stefanos Spartalis|Monmouth": {
+      "appearances": 1,
+      "scores": [
+        37.0
+      ],
+      "avg_score": 37.0,
+      "game_impacts": [
+        39.0
+      ],
+      "best_game": {
+        "date": "2026-12-15",
+        "score": 37.0,
+        "line": "18pts/10reb/2ast vs Siena",
+        "game_impact": 39.0
+      },
+      "last_seen": "2026-12-15",
+      "dates": [
+        "2026-12-15"
+      ],
+      "trend": "new"
+    },
+    "Ozgur Cengiz|Stony Brook": {
+      "appearances": 1,
+      "scores": [
+        35.1
+      ],
+      "avg_score": 35.1,
+      "game_impacts": [
+        26.1
+      ],
+      "best_game": {
+        "date": "2026-12-15",
+        "score": 35.1,
+        "line": "18pts/3reb/3ast vs Ohio St.",
+        "game_impact": 26.1
+      },
+      "last_seen": "2026-12-15",
+      "dates": [
+        "2026-12-15"
+      ],
+      "trend": "new"
+    },
+    "Kellen Robinson|Lindenwood": {
+      "appearances": 1,
+      "scores": [
+        33.9
+      ],
+      "avg_score": 33.9,
+      "game_impacts": [
+        31.3
+      ],
+      "best_game": {
+        "date": "2026-12-15",
+        "score": 33.9,
+        "line": "14pts/4reb/7ast vs Westminster MO",
+        "game_impact": 31.3
+      },
+      "last_seen": "2026-12-15",
+      "dates": [
+        "2026-12-15"
+      ],
+      "trend": "new"
+    },
+    "Eli Greenberg|Stonehill": {
+      "appearances": 1,
+      "scores": [
+        32.9
+      ],
+      "avg_score": 32.9,
+      "game_impacts": [
+        30.9
+      ],
+      "best_game": {
+        "date": "2026-12-15",
+        "score": 32.9,
+        "line": "20pts/2reb/3ast vs Regis College",
+        "game_impact": 30.9
+      },
+      "last_seen": "2026-12-15",
+      "dates": [
+        "2026-12-15"
+      ],
+      "trend": "new"
+    },
+    "Rashawn Inglemon|Campbell": {
+      "appearances": 1,
+      "scores": [
+        31.9
+      ],
+      "avg_score": 31.9,
+      "game_impacts": [
+        24.5
+      ],
+      "best_game": {
+        "date": "2026-12-15",
+        "score": 31.9,
+        "line": "19pts/0reb/1ast vs Duke",
+        "game_impact": 24.5
+      },
+      "last_seen": "2026-12-15",
+      "dates": [
+        "2026-12-15"
+      ],
+      "trend": "new"
+    },
+    "Deke Thompson|Nebraska Omaha": {
+      "appearances": 1,
+      "scores": [
+        31.7
+      ],
+      "avg_score": 31.7,
+      "game_impacts": [
+        29.7
+      ],
+      "best_game": {
+        "date": "2026-12-15",
+        "score": 31.7,
+        "line": "14pts/6reb/3ast vs Sam Houston St.",
+        "game_impact": 29.7
+      },
+      "last_seen": "2026-12-15",
+      "dates": [
+        "2026-12-15"
+      ],
+      "trend": "new"
+    },
+    "Luke Moore|Central Arkansas": {
+      "appearances": 1,
+      "scores": [
+        31.5
+      ],
+      "avg_score": 31.5,
+      "game_impacts": [
+        31.5
+      ],
+      "best_game": {
+        "date": "2026-12-15",
+        "score": 31.5,
+        "line": "13pts/5reb/3ast vs East Texas A&M",
+        "game_impact": 31.5
+      },
+      "last_seen": "2026-12-15",
+      "dates": [
+        "2026-12-15"
+      ],
+      "trend": "new"
+    },
+    "Ashton Walker|Monmouth": {
+      "appearances": 1,
+      "scores": [
+        31.4
+      ],
+      "avg_score": 31.4,
+      "game_impacts": [
+        33.1
+      ],
+      "best_game": {
+        "date": "2026-12-15",
+        "score": 31.4,
+        "line": "11pts/8reb/3ast vs Siena",
+        "game_impact": 33.1
+      },
+      "last_seen": "2026-12-15",
+      "dates": [
+        "2026-12-15"
+      ],
+      "trend": "new"
+    },
+    "Dionte Neal|UNC Greensboro": {
+      "appearances": 1,
+      "scores": [
+        31.4
+      ],
+      "avg_score": 31.4,
+      "game_impacts": [
+        25.1
+      ],
+      "best_game": {
+        "date": "2026-12-15",
+        "score": 31.4,
+        "line": "9pts/3reb/7ast vs Seton Hall",
+        "game_impact": 25.1
+      },
+      "last_seen": "2026-12-15",
+      "dates": [
+        "2026-12-15"
+      ],
+      "trend": "new"
+    },
+    "Codrut Dinu|East Texas A&M": {
+      "appearances": 1,
+      "scores": [
+        30.0
+      ],
+      "avg_score": 30.0,
+      "game_impacts": [
+        28.0
+      ],
+      "best_game": {
+        "date": "2026-12-15",
+        "score": 30.0,
+        "line": "12pts/5reb/4ast vs Central Arkansas",
+        "game_impact": 28.0
+      },
+      "last_seen": "2026-12-15",
+      "dates": [
+        "2026-12-15"
+      ],
+      "trend": "new"
+    },
+    "Tristen Wilson|Holy Cross": {
+      "appearances": 1,
+      "scores": [
+        29.9
+      ],
+      "avg_score": 29.9,
+      "game_impacts": [
+        29.9
+      ],
+      "best_game": {
+        "date": "2026-12-15",
+        "score": 29.9,
+        "line": "6pts/7reb/5ast vs Lesley",
+        "game_impact": 29.9
+      },
+      "last_seen": "2026-12-15",
+      "dates": [
+        "2026-12-15"
+      ],
+      "trend": "new"
+    },
+    "Tim Ibukunoluwa|Siena": {
+      "appearances": 1,
+      "scores": [
+        29.6
+      ],
+      "avg_score": 29.6,
+      "game_impacts": [
+        29.1
+      ],
+      "best_game": {
+        "date": "2026-12-15",
+        "score": 29.6,
+        "line": "9pts/8reb/3ast vs Monmouth",
+        "game_impact": 29.1
+      },
+      "last_seen": "2026-12-15",
+      "dates": [
+        "2026-12-15"
+      ],
+      "trend": "new"
+    },
+    "Jacobe Coleman|Sam Houston St.": {
+      "appearances": 1,
+      "scores": [
+        29.2
+      ],
+      "avg_score": 29.2,
+      "game_impacts": [
+        25.8
+      ],
+      "best_game": {
+        "date": "2026-12-15",
+        "score": 29.2,
+        "line": "14pts/4reb/2ast vs Nebraska Omaha",
+        "game_impact": 25.8
+      },
+      "last_seen": "2026-12-15",
+      "dates": [
+        "2026-12-15"
+      ],
+      "trend": "new"
+    },
+    "Caleb Cameron|Mississippi Valley St.": {
+      "appearances": 1,
+      "scores": [
+        29.0
+      ],
+      "avg_score": 29.0,
+      "game_impacts": [
+        23.2
+      ],
+      "best_game": {
+        "date": "2026-12-15",
+        "score": 29.0,
+        "line": "14pts/6reb/0ast vs Mississippi St.",
+        "game_impact": 23.2
+      },
+      "last_seen": "2026-12-15",
+      "dates": [
+        "2026-12-15"
+      ],
+      "trend": "new"
+    },
+    "Shane Cherry|Mercer": {
+      "appearances": 1,
+      "scores": [
+        28.8
+      ],
+      "avg_score": 28.8,
+      "game_impacts": [
+        24.7
+      ],
+      "best_game": {
+        "date": "2026-12-15",
+        "score": 28.8,
+        "line": "13pts/1reb/3ast vs New Mexico",
+        "game_impact": 24.7
+      },
+      "last_seen": "2026-12-15",
+      "dates": [
+        "2026-12-15"
       ],
       "trend": "new"
     }
