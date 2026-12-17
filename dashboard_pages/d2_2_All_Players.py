@@ -10,6 +10,7 @@ from components.theme import (
     EXCEL_GREEN_BG,
     EXCEL_GREEN_FG,
     EXCEL_LIGHT_GREEN_BG,
+    EXCEL_YELLOW_BG,
     TEXT_MUTED,
     inject_css,
     page_footer,
@@ -63,6 +64,18 @@ if df.empty:
 
 total_rows = len(df)
 
+# ── Compute Eval Boxes: count of 5 efficiency thresholds met ──
+if all(c in df.columns for c in ["2P%", "3P%", "FTA Rate", "FT%", "AST/TOV"]):
+    df.insert(
+        0,
+        "Eval Boxes",
+        (df["2P%"] >= 44).astype(int)
+        + (df["3P%"] >= 37).astype(int)
+        + (df["FTA Rate"] >= 25).astype(int)
+        + (df["FT%"] >= 75).astype(int)
+        + (df["AST/TOV"] >= 1.5).astype(int),
+    )
+
 # ---------------------------------------------------------------------------
 # Filters
 # ---------------------------------------------------------------------------
@@ -101,7 +114,7 @@ if sel_pos != "All" and "Pos" in filtered.columns:
 # Display column ordering — match D2 Excel sheet
 # ---------------------------------------------------------------------------
 display_order = [
-    "Player", "Pos", "Ht", "Class", "Team",
+    "Eval Boxes", "Player", "Pos", "Ht", "Class", "Team",
     "GP", "GS", "MPG",
     "PPG", "RPG", "APG", "SPG", "BPG", "TOPG",
     "AST/TOV", "TS%", "2P%", "3P%", "FT%", "FTA Rate", "3PAr", "Usage%",
@@ -142,7 +155,21 @@ def _style_usage(val):
     return ""
 
 
+def _style_eval_boxes(val):
+    try:
+        v = int(val)
+    except (ValueError, TypeError):
+        return ""
+    if v >= 4:
+        return f"background-color: {EXCEL_GREEN_BG}; color: {EXCEL_GREEN_FG}"
+    if v >= 3:
+        return f"background-color: {EXCEL_YELLOW_BG}; color: #333"
+    return ""
+
+
 styled = filtered.style
+if "Eval Boxes" in filtered.columns:
+    styled = styled.map(_style_eval_boxes, subset=["Eval Boxes"])
 if "PPG" in filtered.columns:
     styled = styled.map(_style_ppg, subset=["PPG"])
 if "Usage%" in filtered.columns:
@@ -152,6 +179,7 @@ if "Usage%" in filtered.columns:
 # Column config — match D2 Excel number formats
 # ---------------------------------------------------------------------------
 col_cfg: dict = {
+    "Eval Boxes": st.column_config.NumberColumn(format="%d"),
     "GP": st.column_config.NumberColumn(format="%d"),
     "GS": st.column_config.NumberColumn(format="%d"),
     "MPG": st.column_config.NumberColumn(format="%.1f"),

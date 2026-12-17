@@ -135,7 +135,7 @@ if min_tvs > 0 and "Score" in filtered.columns:
 # Display column ordering — match D2 Excel Prospects sheet
 # ---------------------------------------------------------------------------
 display_order = [
-    "Rank", "Score", "Grade",
+    "Rank", "Score", "Grade", "Eval Boxes",
     "Player", "Pos", "Ht", "Class", "Team",
     "GP", "GS", "MPG",
     "PPG", "RPG", "APG", "SPG", "BPG", "TOPG",
@@ -201,12 +201,26 @@ def _style_usage(val):
     return ""
 
 
+def _style_eval_boxes(val):
+    try:
+        v = int(val)
+    except (ValueError, TypeError):
+        return ""
+    if v >= 4:
+        return f"background-color: {EXCEL_GREEN_BG}; color: {EXCEL_GREEN_FG}"
+    if v >= 3:
+        return f"background-color: {EXCEL_YELLOW_BG}; color: #333"
+    return ""
+
+
 # Apply conditional formatting
 styled = filtered.style
 if "Score" in filtered.columns:
     styled = styled.map(_style_score, subset=["Score"])
 if "Grade" in filtered.columns:
     styled = styled.map(_style_grade, subset=["Grade"])
+if "Eval Boxes" in filtered.columns:
+    styled = styled.map(_style_eval_boxes, subset=["Eval Boxes"])
 if "PPG" in filtered.columns:
     styled = styled.map(_style_ppg, subset=["PPG"])
 if "Usage%" in filtered.columns:
@@ -218,6 +232,7 @@ if "Usage%" in filtered.columns:
 col_cfg: dict = {
     "Rank": st.column_config.NumberColumn(format="%d"),
     "Score": st.column_config.NumberColumn(format="%.1f"),
+    "Eval Boxes": st.column_config.NumberColumn(format="%d"),
     "GP": st.column_config.NumberColumn(format="%d"),
     "GS": st.column_config.NumberColumn(format="%d"),
     "MPG": st.column_config.NumberColumn(format="%.1f"),
