@@ -206,10 +206,9 @@ def _style_eval_boxes(val):
         v = int(val)
     except (ValueError, TypeError):
         return ""
-    if v >= 4:
-        return f"background-color: {EXCEL_GREEN_BG}; color: {EXCEL_GREEN_FG}"
-    if v >= 3:
-        return f"background-color: {EXCEL_YELLOW_BG}; color: #333"
+    colors = {5: "#006100", 4: "#2E8B57", 3: "#B8860B", 2: "#CC4422", 1: "#CC0000"}
+    if v in colors:
+        return f"color: {colors[v]}; font-weight: bold"
     return ""
 
 
