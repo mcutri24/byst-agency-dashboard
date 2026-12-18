@@ -1,0 +1,104 @@
+[Fri 12/18/2026  9:11:31.15] === DAILY PIPELINE START === 
+[Fri 12/18/2026  9:11:31.15] Step 1: Generating daily report... 
+============================================================
+  DAILY TOP PERFORMERS — Games of 2026-12-17
+============================================================
+
+Loading data...
+  Team map: 365 teams
+  Roster loaded: 4533 players
+  Loading weekly prospects from: Weekly_DI_Stats_2026-12-14.xlsx
+  Weekly prospects loaded: 812 players
+  Target teams (Low Mid + Low DI): 219
+
+Fetching ESPN scoreboard for 2026-12-17...
+  Final games found: 18
+  Games involving Low Mid/Low DI teams: 17
+
+Fetching box scores for 17 games...
+  [1/17] Grambling @ Duke (64-99)
+  [2/17] Mount St Marys @ Nebraska (47-105)
+  [3/17] Holy Cross @ Texas A&M (70-86)
+  [4/17] Judson @ IU Indy (61-122)
+  [5/17] Coppin St @ Liberty (62-81)
+  [6/17] Manhattan @ Wagner (81-71)
+  [7/17] MTSU @ UAB (83-70)
+  [8/17] Green Bay @ North Dakota (80-87)
+  [9/17] NC A&T @ Howard (56-82)
+  [10/17] Southwest @ New Mexico St (55-115)
+  [11/17] Nicholls @ Hou Christian (61-85)
+  [12/17] Champ Chrstn @ C Arkansas (54-123)
+  [13/17] Bethune @ Iowa (58-66)
+  [14/17] Seattle Pac @ E Washington (68-91)
+  [15/17] Idaho St @ UC Davis (58-83)
+  [16/17] Jackson St @ Oklahoma (58-100)
+  [17/17] Cleveland St @ Oregon St (76-107)
+
+  Total player performances parsed: 400
+
+Filtering to Fr/So on Low Mid + Low DI teams...
+  Fr/So performances: 51
+
+============================================================
+  TOP 25 PERFORMERS — 2026-12-17
+============================================================
+   1. Isaiah Templeton       Central Arkansas     23pts  8reb  2ast (vs Champ Chrstn, W) Score: 46.3
+   2. Ognjen Stankovic       Manhattan            24pts  7reb  2ast (vs Wagner, W) Score: 41.2
+   3. Eli Sancomb            Liberty              22pts  7reb  2ast (vs Coppin St., W) Score: 39.6
+   4. Tristen Wilson         Holy Cross            8pts  5reb  7ast (vs Texas A&M, L) Score: 38.1
+   5. Manasseh Stackhouse    IU Indy              14pts 10reb  2ast (vs Judson, W) Score: 35.0
+   6. Jamil Miller           Eastern Washington   19pts  5reb  0ast (vs Seattle Pac, W) Score: 34.6
+   7. R.J. Newton            Central Arkansas     10pts  3reb  6ast (vs Champ Chrstn, W) Score: 33.6
+   8. Quron Elliott          Manhattan             9pts  4reb 11ast (vs Wagner, W) Score: 32.6
+   9. Vuk Boskovic           Bethune Cookman      11pts  5reb  0ast (vs Iowa, L) Score: 32.5
+  10. Caden Deffebaugh       New Mexico St.       20pts  4reb  0ast (vs Southwest, W) Score: 32.2
+  ... and 15 more
+
+Building Excel: Daily_Top_Performers_2026-12-17.xlsx
+  25 top performers
+  Saved: C:\Users\mcutr\Claude Code Project\CBB-Agency-Analytics\data\reports\Daily_Top_Performers_2026-12-17.xlsx
+[Fri 12/18/2026  9:11:49.03] Exit code: 0 
+[Fri 12/18/2026  9:11:49.06] Step 2: Validating report... 
+== Daily Report Validation ==
+  [PASS] Report file exists
+  File: Daily_Top_Performers_2026-12-17.xlsx
+  [PASS] Column count - expected 26, got 26
+  [PASS] Header names - got ['Rank', 'Score', 'Player', 'Pos', 'Ht', 'Class']...
+  [PASS] Row count - 25 data rows
+  [PASS] No duplicate players
+  [PASS] All tiers valid
+  [PASS] All classes valid
+  [PASS] Scores in range - range [23.1, 46.3]
+
+  Result: ALL CHECKS PASSED
+[Fri 12/18/2026  9:11:50.72] Exit code: 0 
+[Fri 12/18/2026  9:11:50.72] Step 3: Running prospect auditor (daily)... 
+== Prospect Auditor (daily) -- 2026-12-17 ==
+  Reading: Daily_Top_Performers_2026-12-17.xlsx
+  Accumulated: 24 new, 97 total players tracked
+  Saved: daily_accumulator.json
+[Fri 12/18/2026  9:11:52.42] Exit code: 0 
+[Fri 12/18/2026  9:11:52.43] Step 4: Data quality check... 
+== Data Quality Monitor -- 2026-12-17 ==
+  [PASS] ESPN API reachable - status 200
+  [PASS] Game count - 3 games found (WARN: unusually low)
+  [PASS] Team map freshness - 19 days old
+  [PASS] KenPom roster file - kenpom_roster_2027.csv (3 days old)
+
+  Result: ALL CHECKS PASSED
+[Fri 12/18/2026  9:11:53.47] Exit code: 0 
+[Fri 12/18/2026  9:11:53.48] Step 5: Sending daily email... 
+== Daily Email Digest -- 2026-12-17 ==
+  Email sent to: mcutri24@gmail.com, perry@njbeastsbasketball.com
+  CC: bergelieb@gmail.com
+
+  Result: SENT
+[Fri 12/18/2026  9:11:57.28] Exit code: 0 
+[Fri 12/18/2026  9:11:57.30] === DAILY PIPELINE COMPLETE === 
+Syncing data to dashboard repo...
+  Copying reports...
+28 File(s) copied
+  Copying agent state...
+10 File(s) copied
+6 File(s) copied
+  Copying logs...
