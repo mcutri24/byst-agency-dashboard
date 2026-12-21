@@ -1,0 +1,102 @@
+[Mon 12/21/2026 12:08:23.475438] === D2 PIPELINE START ===
+[Mon 12/21/2026 12:08:23.475438] Step 1: D2 data already downloaded (skipped)
+[Mon 12/21/2026 12:08:23.475438] Exit code: 0
+[Mon 12/21/2026 12:08:23.476435] Step 2: Building D2 weekly report...
+Loading: C:\Users\mcutr\Claude Code Project\CBB-Agency-Analytics\data\d2\d2_combined_stats_2026-12-14.csv
+  2556 players loaded
+  Columns transformed. 296 teams
+
+Computing Transfer Value Scores...
+  Prospects: 500 players scored (top 500)
+
+Building Excel: Weekly_D2_Stats_2026-12-21.xlsx
+  2556 players across 296 teams
+  Prospects tab: 500 players ranked
+  Saved: C:\Users\mcutr\Claude Code Project\CBB-Agency-Analytics\data\reports\Weekly_D2_Stats_2026-12-21.xlsx
+
+Done! Report saved to: C:\Users\mcutr\Claude Code Project\CBB-Agency-Analytics\data\reports\Weekly_D2_Stats_2026-12-21.xlsx
+[Mon 12/21/2026 12:08:36.457462] Exit code: 0
+[Mon 12/21/2026 12:08:36.461497] Step 3: Validating D2 report...
+== D2 Weekly Report Validation ==
+  [PASS] Report file exists
+  File: Weekly_D2_Stats_2026-12-21.xlsx
+  [PASS] Has Prospects tab - sheets: ['2026-27 DII Stats', 'Prospects']
+  [PASS] Has All Players tab
+  [PASS] Stats column count - expected 22, got 22
+  [PASS] Stats header names - got ['Player', 'Pos', 'Ht', 'Class', 'Team', 'GP', 'GS', 'MPG', 'PPG', 'RPG']
+  [PASS] Stats row count - 2556 data rows
+  [PASS] All positions valid
+  [PASS] All classes valid
+  [PASS] PPG range sane - range [0.0, 25.7]
+  [PASS] Prospects column count - expected 26(+1 Flag), got 26
+  [PASS] Prospects header names - got ['Rank', 'Score', 'Grade', 'Eval Boxes', 'Player', 'Pos', 'Ht', 'Class', 'Team']
+  [PASS] Prospects row count - 500 data rows
+  [PASS] No duplicate prospects
+  [PASS] Transfer scores in range - range [64.6, 87.8]
+  [PASS] Rank range valid - range [1, 500] for 500 rows
+  [PASS] Grade diversity - grades present: ['A', 'A-', 'B', 'B+', 'B-', 'C+']
+
+  Result: ALL CHECKS PASSED
+[Mon 12/21/2026 12:08:39.431520] Exit code: 0
+[Mon 12/21/2026 12:08:39.431520] Step 4: Running D2 prospect audit...
+== D2 Prospect Auditor (weekly) -- 2026-12-21 ==
+  D2 weekly report: Weekly_D2_Stats_2026-12-21.xlsx
+  Snapshot saved: d2_prospects_2026-12-21.json (500 prospects)
+  Previous snapshot: d2_prospects_2026-12-14.json (500 prospects)
+  Flag column written to Excel: 47 players flagged
+
+  Audit complete: d2_weekly_audit_2026-12-21.json
+  Flags: 47 total (0 HIGH, 46 MEDIUM, 1 LOW)
+
+  -- Flag Summary --
+  !  [LOW_VOLUME] Carson Daniel (Catawba)
+       Ranked #71, TS% 74.3, Usage% 14.7, PPG 12.9
+  !  [LOW_VOLUME] Briggs Ranstrom (Northwest Nazarene)
+       Ranked #263, TS% 58.5, Usage% 13.9, PPG 10.1
+  !  [LOW_VOLUME] Jalen Pichardo (East Stroudsburg)
+       Ranked #271, TS% 71.3, Usage% 14.2, PPG 9.5
+  !  [LOW_VOLUME] Nolan Barkley (St. Edward's)
+       Ranked #290, TS% 63.4, Usage% 14.9, PPG 8.0
+  !  [LOW_VOLUME] Amari Floyd (Fort Valley St.)
+       Ranked #350, TS% 58.9, Usage% 14.8, PPG 8.9
+  !  [LOW_VOLUME] Mason Manning (Flagler)
+       Ranked #402, TS% 65.5, Usage% 11.3, PPG 7.3
+  !  [LOW_VOLUME] Ty Pflughaupt (Upper Iowa)
+       Ranked #425, TS% 60.3, Usage% 14.6, PPG 7.2
+  !  [LOW_VOLUME] Elisha Puckett (Delta St.)
+       Ranked #464, TS% 66.1, Usage% 14.4, PPG 10.1
+  !  [LOW_VOLUME] Carter Mallernee (Thomas More)
+       Ranked #490, TS% 87.4, Usage% 8.5, PPG 6.4
+  !  [YOUTH_RISER] Jalien Bush (Shorter)
+       D2 So ranked #3, TVS 87.2 (A), PPG 18.3
+  !  [YOUTH_RISER] Alex Stell (Ill. Springfield)
+       D2 So ranked #9, TVS 82.9 (A-), PPG 17.0
+  !  [YOUTH_RISER] Karim Elgizawy (Alas. Anchorage)
+       D2 So ranked #10, TVS 82.8 (A-), PPG 16.4
+  !  [YOUTH_RISER] Darius Coleman (Molloy)
+       D2 Fr ranked #11, TVS 82.7 (A-), PPG 20.0
+  !  [YOUTH_RISER] Spencer Swenson (Minn.-Crookston)
+       D2 So ranked #14, TVS 82.2 (A-), PPG 20.0
+  !  [YOUTH_RISER] Zane Conlon (Seton Hill)
+       D2 Fr ranked #17, TVS 81.7 (A-), PPG 13.2
+  ... and 32 more flags
+[Mon 12/21/2026 12:08:44.127585] Exit code: 0
+[Mon 12/21/2026 12:08:44.128619] Step 5: Running D2 data quality checks...
+== D2 Data Quality Monitor -- 2026-12-21 ==
+  [PASS] cbbanalytics.com reachable - status 200
+  [PASS] D2 combined CSV exists - 1 CSV files found
+  [PASS] D2 CSV freshness - d2_combined_stats_2026-12-14.csv (7 days old)
+  [PASS] D2 CSV row count - 2556 data rows
+  [PASS] D2 weekly report exists - 3 report files found
+  [PASS] D2 report freshness - Weekly_D2_Stats_2026-12-21.xlsx (0 days old)
+
+  Result: ALL CHECKS PASSED
+[Mon 12/21/2026 12:08:45.485854] Exit code: 0
+[Mon 12/21/2026 12:08:45.485854] Step 6: Sending D2 weekly email...
+== Weekly D2 Email Digest -- 2026-12-21 ==
+  Email sent to: mcutri24@gmail.com, perry@njbeastsbasketball.com
+  CC: bergelieb@gmail.com
+
+  Result: SENT
+[Mon 12/21/2026 12:08:51.248927] Exit code: 0
+[Mon 12/21/2026 12:08:51.249926] === D2 PIPELINE COMPLETE ===

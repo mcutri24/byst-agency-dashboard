@@ -1,0 +1,390 @@
+{
+  "audit_date": "2026-12-21",
+  "game_week": "2026-12-15 to 2026-12-21",
+  "weekly_report": "Weekly_D2_Stats_2026-12-21.xlsx",
+  "prospects_count": 500,
+  "flags": [
+    {
+      "type": "LOW_VOLUME",
+      "priority": "MEDIUM",
+      "player": "Carson Daniel",
+      "team": "Catawba",
+      "detail": "Ranked #71, TS% 74.3, Usage% 14.7, PPG 12.9",
+      "recommendation": "Very efficient but underutilized -- could break out with a bigger role at next level"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "MEDIUM",
+      "player": "Briggs Ranstrom",
+      "team": "Northwest Nazarene",
+      "detail": "Ranked #263, TS% 58.5, Usage% 13.9, PPG 10.1",
+      "recommendation": "Very efficient but underutilized -- could break out with a bigger role at next level"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "MEDIUM",
+      "player": "Jalen Pichardo",
+      "team": "East Stroudsburg",
+      "detail": "Ranked #271, TS% 71.3, Usage% 14.2, PPG 9.5",
+      "recommendation": "Very efficient but underutilized -- could break out with a bigger role at next level"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "MEDIUM",
+      "player": "Nolan Barkley",
+      "team": "St. Edward's",
+      "detail": "Ranked #290, TS% 63.4, Usage% 14.9, PPG 8.0",
+      "recommendation": "Very efficient but underutilized -- could break out with a bigger role at next level"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "MEDIUM",
+      "player": "Amari Floyd",
+      "team": "Fort Valley St.",
+      "detail": "Ranked #350, TS% 58.9, Usage% 14.8, PPG 8.9",
+      "recommendation": "Very efficient but underutilized -- could break out with a bigger role at next level"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "MEDIUM",
+      "player": "Mason Manning",
+      "team": "Flagler",
+      "detail": "Ranked #402, TS% 65.5, Usage% 11.3, PPG 7.3",
+      "recommendation": "Very efficient but underutilized -- could break out with a bigger role at next level"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "MEDIUM",
+      "player": "Ty Pflughaupt",
+      "team": "Upper Iowa",
+      "detail": "Ranked #425, TS% 60.3, Usage% 14.6, PPG 7.2",
+      "recommendation": "Very efficient but underutilized -- could break out with a bigger role at next level"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "MEDIUM",
+      "player": "Elisha Puckett",
+      "team": "Delta St.",
+      "detail": "Ranked #464, TS% 66.1, Usage% 14.4, PPG 10.1",
+      "recommendation": "Very efficient but underutilized -- could break out with a bigger role at next level"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "MEDIUM",
+      "player": "Carter Mallernee",
+      "team": "Thomas More",
+      "detail": "Ranked #490, TS% 87.4, Usage% 8.5, PPG 6.4",
+      "recommendation": "Very efficient but underutilized -- could break out with a bigger role at next level"
+    },
+    {
+      "type": "YOUTH_RISER",
+      "priority": "MEDIUM",
+      "player": "Jalien Bush",
+      "team": "Shorter",
+      "detail": "D2 So ranked #3, TVS 87.2 (A), PPG 18.3",
+      "recommendation": "Young D2 talent with high upside -- strong transfer candidate"
+    },
+    {
+      "type": "YOUTH_RISER",
+      "priority": "MEDIUM",
+      "player": "Alex Stell",
+      "team": "Ill. Springfield",
+      "detail": "D2 So ranked #9, TVS 82.9 (A-), PPG 17.0",
+      "recommendation": "Young D2 talent with high upside -- strong transfer candidate"
+    },
+    {
+      "type": "YOUTH_RISER",
+      "priority": "MEDIUM",
+      "player": "Karim Elgizawy",
+      "team": "Alas. Anchorage",
+      "detail": "D2 So ranked #10, TVS 82.8 (A-), PPG 16.4",
+      "recommendation": "Young D2 talent with high upside -- strong transfer candidate"
+    },
+    {
+      "type": "YOUTH_RISER",
+      "priority": "MEDIUM",
+      "player": "Darius Coleman",
+      "team": "Molloy",
+      "detail": "D2 Fr ranked #11, TVS 82.7 (A-), PPG 20.0",
+      "recommendation": "Young D2 talent with high upside -- strong transfer candidate"
+    },
+    {
+      "type": "YOUTH_RISER",
+      "priority": "MEDIUM",
+      "player": "Spencer Swenson",
+      "team": "Minn.-Crookston",
+      "detail": "D2 So ranked #14, TVS 82.2 (A-), PPG 20.0",
+      "recommendation": "Young D2 talent with high upside -- strong transfer candidate"
+    },
+    {
+      "type": "YOUTH_RISER",
+      "priority": "MEDIUM",
+      "player": "Zane Conlon",
+      "team": "Seton Hill",
+      "detail": "D2 Fr ranked #17, TVS 81.7 (A-), PPG 13.2",
+      "recommendation": "Young D2 talent with high upside -- strong transfer candidate"
+    },
+    {
+      "type": "YOUTH_RISER",
+      "priority": "MEDIUM",
+      "player": "Terrence Burri",
+      "team": "Ky. Wesleyan",
+      "detail": "D2 Fr ranked #16, TVS 81.7 (A-), PPG 17.0",
+      "recommendation": "Young D2 talent with high upside -- strong transfer candidate"
+    },
+    {
+      "type": "YOUTH_RISER",
+      "priority": "MEDIUM",
+      "player": "Jonah Lawrence",
+      "team": "USC Aiken",
+      "detail": "D2 So ranked #18, TVS 81.5 (A-), PPG 17.8",
+      "recommendation": "Young D2 talent with high upside -- strong transfer candidate"
+    },
+    {
+      "type": "YOUTH_RISER",
+      "priority": "MEDIUM",
+      "player": "JJ Carter",
+      "team": "Southern Conn. St.",
+      "detail": "D2 Fr ranked #19, TVS 81.5 (A-), PPG 14.4",
+      "recommendation": "Young D2 talent with high upside -- strong transfer candidate"
+    },
+    {
+      "type": "YOUTH_RISER",
+      "priority": "MEDIUM",
+      "player": "Doryan Onwuchekwa",
+      "team": "Livingstone",
+      "detail": "D2 So ranked #22, TVS 81.0 (A-), PPG 13.3",
+      "recommendation": "Young D2 talent with high upside -- strong transfer candidate"
+    },
+    {
+      "type": "YOUTH_RISER",
+      "priority": "MEDIUM",
+      "player": "Miles Boland",
+      "team": "Mo.-St. Louis",
+      "detail": "D2 So ranked #23, TVS 80.8 (A-), PPG 19.3",
+      "recommendation": "Young D2 talent with high upside -- strong transfer candidate"
+    },
+    {
+      "type": "YOUTH_RISER",
+      "priority": "MEDIUM",
+      "player": "Christian Ananaba",
+      "team": "Mount Olive",
+      "detail": "D2 So ranked #24, TVS 80.7 (A-), PPG 18.4",
+      "recommendation": "Young D2 talent with high upside -- strong transfer candidate"
+    },
+    {
+      "type": "YOUTH_RISER",
+      "priority": "MEDIUM",
+      "player": "KeShaun Thomas",
+      "team": "Drury",
+      "detail": "D2 So ranked #25, TVS 80.2 (A-), PPG 22.6",
+      "recommendation": "Young D2 talent with high upside -- strong transfer candidate"
+    },
+    {
+      "type": "YOUTH_RISER",
+      "priority": "MEDIUM",
+      "player": "Logan Gibson",
+      "team": "West Tex. A&M",
+      "detail": "D2 Fr ranked #27, TVS 80.0 (A-), PPG 12.8",
+      "recommendation": "Young D2 talent with high upside -- strong transfer candidate"
+    },
+    {
+      "type": "YOUTH_RISER",
+      "priority": "MEDIUM",
+      "player": "Markell Hollis",
+      "team": "Chowan",
+      "detail": "D2 So ranked #29, TVS 79.9 (B+), PPG 18.9",
+      "recommendation": "Young D2 talent with high upside -- strong transfer candidate"
+    },
+    {
+      "type": "YOUTH_RISER",
+      "priority": "MEDIUM",
+      "player": "Zycheus Dobbs",
+      "team": "Fairmont St.",
+      "detail": "D2 So ranked #34, TVS 79.3 (B+), PPG 14.4",
+      "recommendation": "Young D2 talent with high upside -- strong transfer candidate"
+    },
+    {
+      "type": "YOUTH_RISER",
+      "priority": "MEDIUM",
+      "player": "Charlie McBeath",
+      "team": "Augusta",
+      "detail": "D2 So ranked #36, TVS 79.0 (B+), PPG 20.8",
+      "recommendation": "Young D2 talent with high upside -- strong transfer candidate"
+    },
+    {
+      "type": "YOUTH_RISER",
+      "priority": "MEDIUM",
+      "player": "Kody Frey",
+      "team": "Concord",
+      "detail": "D2 Fr ranked #37, TVS 78.9 (B+), PPG 18.3",
+      "recommendation": "Young D2 talent with high upside -- strong transfer candidate"
+    },
+    {
+      "type": "YOUTH_RISER",
+      "priority": "MEDIUM",
+      "player": "Matt Gardler",
+      "team": "Holy Family",
+      "detail": "D2 So ranked #39, TVS 78.7 (B+), PPG 12.8",
+      "recommendation": "Young D2 talent with high upside -- strong transfer candidate"
+    },
+    {
+      "type": "YOUTH_RISER",
+      "priority": "MEDIUM",
+      "player": "Reggie Webster",
+      "team": "Harding",
+      "detail": "D2 So ranked #41, TVS 78.5 (B+), PPG 15.7",
+      "recommendation": "Young D2 talent with high upside -- strong transfer candidate"
+    },
+    {
+      "type": "YOUTH_RISER",
+      "priority": "MEDIUM",
+      "player": "Booker Scheierman",
+      "team": "Northwest Mo. St.",
+      "detail": "D2 So ranked #42, TVS 78.5 (B+), PPG 14.6",
+      "recommendation": "Young D2 talent with high upside -- strong transfer candidate"
+    },
+    {
+      "type": "YOUTH_RISER",
+      "priority": "MEDIUM",
+      "player": "Jaxon Conley",
+      "team": "Ouachita Baptist",
+      "detail": "D2 So ranked #46, TVS 78.1 (B+), PPG 14.2",
+      "recommendation": "Young D2 talent with high upside -- strong transfer candidate"
+    },
+    {
+      "type": "YOUTH_RISER",
+      "priority": "MEDIUM",
+      "player": "Rowan Carmichael",
+      "team": "Edinboro",
+      "detail": "D2 So ranked #47, TVS 78.0 (B+), PPG 22.3",
+      "recommendation": "Young D2 talent with high upside -- strong transfer candidate"
+    },
+    {
+      "type": "YOUTH_RISER",
+      "priority": "MEDIUM",
+      "player": "Jesse Napgezek",
+      "team": "Michigan Tech",
+      "detail": "D2 So ranked #49, TVS 77.9 (B+), PPG 18.4",
+      "recommendation": "Young D2 talent with high upside -- strong transfer candidate"
+    },
+    {
+      "type": "YOUTH_RISER",
+      "priority": "MEDIUM",
+      "player": "Adrian Brito",
+      "team": "East Stroudsburg",
+      "detail": "D2 So ranked #50, TVS 77.8 (B+), PPG 17.1",
+      "recommendation": "Young D2 talent with high upside -- strong transfer candidate"
+    },
+    {
+      "type": "YOUTH_RISER",
+      "priority": "MEDIUM",
+      "player": "Trevor Payne",
+      "team": "Seton Hill",
+      "detail": "D2 Fr ranked #52, TVS 77.7 (B+), PPG 12.0",
+      "recommendation": "Young D2 talent with high upside -- strong transfer candidate"
+    },
+    {
+      "type": "YOUTH_RISER",
+      "priority": "MEDIUM",
+      "player": "Brady Mayo",
+      "team": "Slippery Rock",
+      "detail": "D2 So ranked #53, TVS 77.6 (B+), PPG 17.1",
+      "recommendation": "Young D2 talent with high upside -- strong transfer candidate"
+    },
+    {
+      "type": "YOUTH_RISER",
+      "priority": "MEDIUM",
+      "player": "Alex Massung",
+      "team": "Saint Anselm",
+      "detail": "D2 So ranked #54, TVS 77.6 (B+), PPG 19.4",
+      "recommendation": "Young D2 talent with high upside -- strong transfer candidate"
+    },
+    {
+      "type": "YOUTH_RISER",
+      "priority": "MEDIUM",
+      "player": "Isaiah Smith",
+      "team": "Southern Wesleyan",
+      "detail": "D2 So ranked #59, TVS 77.5 (B+), PPG 17.1",
+      "recommendation": "Young D2 talent with high upside -- strong transfer candidate"
+    },
+    {
+      "type": "YOUTH_RISER",
+      "priority": "MEDIUM",
+      "player": "Jase Holland",
+      "team": "Millersville",
+      "detail": "D2 So ranked #66, TVS 77.1 (B+), PPG 13.7",
+      "recommendation": "Young D2 talent with high upside -- strong transfer candidate"
+    },
+    {
+      "type": "YOUTH_RISER",
+      "priority": "MEDIUM",
+      "player": "Myles Smith",
+      "team": "Belmont Abbey",
+      "detail": "D2 So ranked #68, TVS 76.9 (B+), PPG 17.9",
+      "recommendation": "Young D2 talent with high upside -- strong transfer candidate"
+    },
+    {
+      "type": "YOUTH_RISER",
+      "priority": "MEDIUM",
+      "player": "Luka Vudragovic",
+      "team": "Saint Anselm",
+      "detail": "D2 So ranked #69, TVS 76.7 (B+), PPG 16.3",
+      "recommendation": "Young D2 talent with high upside -- strong transfer candidate"
+    },
+    {
+      "type": "YOUTH_RISER",
+      "priority": "MEDIUM",
+      "player": "Gunner Morinini",
+      "team": "UCCS",
+      "detail": "D2 Fr ranked #74, TVS 76.5 (B+), PPG 20.9",
+      "recommendation": "Young D2 talent with high upside -- strong transfer candidate"
+    },
+    {
+      "type": "YOUTH_RISER",
+      "priority": "MEDIUM",
+      "player": "James Bodily",
+      "team": "Alas. Fairbanks",
+      "detail": "D2 So ranked #76, TVS 76.4 (B+), PPG 19.6",
+      "recommendation": "Young D2 talent with high upside -- strong transfer candidate"
+    },
+    {
+      "type": "YOUTH_RISER",
+      "priority": "MEDIUM",
+      "player": "Lincoln Rogers",
+      "team": "MSU Moorhead",
+      "detail": "D2 Fr ranked #78, TVS 76.3 (B+), PPG 13.9",
+      "recommendation": "Young D2 talent with high upside -- strong transfer candidate"
+    },
+    {
+      "type": "YOUTH_RISER",
+      "priority": "MEDIUM",
+      "player": "DeAndre Lott",
+      "team": "Lubbock Christian",
+      "detail": "D2 Fr ranked #93, TVS 75.3 (B+), PPG 15.0",
+      "recommendation": "Young D2 talent with high upside -- strong transfer candidate"
+    },
+    {
+      "type": "YOUTH_RISER",
+      "priority": "MEDIUM",
+      "player": "Melo Mojeed",
+      "team": "Queens (NY)",
+      "detail": "D2 Fr ranked #97, TVS 75.1 (B+), PPG 17.2",
+      "recommendation": "Young D2 talent with high upside -- strong transfer candidate"
+    },
+    {
+      "type": "USAGE",
+      "priority": "LOW",
+      "player": "Shemarion Hardy",
+      "team": "Albany St. (GA)",
+      "detail": "Ranked #382, Usage% 30.1, TS% 44.1, PPG 13.5",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    }
+  ],
+  "summary": {
+    "total_flags": 47,
+    "high_priority": 0,
+    "medium_priority": 46,
+    "low_priority": 1
+  }
+}

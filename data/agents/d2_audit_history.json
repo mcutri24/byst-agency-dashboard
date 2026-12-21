@@ -9,6 +9,16 @@
         "medium_priority": 46,
         "low_priority": 1
       }
+    },
+    {
+      "audit_date": "2026-12-21",
+      "prospects_count": 500,
+      "summary": {
+        "total_flags": 47,
+        "high_priority": 0,
+        "medium_priority": 46,
+        "low_priority": 1
+      }
     }
   ]
 }
