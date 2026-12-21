@@ -1,0 +1,117 @@
+[Mon 12/21/2026  9:35:52.00] === DAILY PIPELINE START === 
+[Mon 12/21/2026  9:35:52.00] Step 1: Generating daily report... 
+============================================================
+  DAILY TOP PERFORMERS — Games of 2026-12-20
+============================================================
+
+Loading data...
+  Team map: 365 teams
+  Roster loaded: 4533 players
+  Loading weekly prospects from: Weekly_DI_Stats_2026-12-21.xlsx
+  Weekly prospects loaded: 544 players
+  Target teams (Low Mid + Low DI): 219
+
+Fetching ESPN scoreboard for 2026-12-20...
+  Final games found: 37
+  Games involving Low Mid/Low DI teams: 30
+
+Fetching box scores for 30 games...
+  [1/30] FDU @ Nebraska (57-99)
+  [2/30] Marist @ Tennessee (33-62)
+  [3/30] Central Penn @ Mount St Marys (37-122)
+  [4/30] Siena @ Colgate (82-102)
+  [5/30] Army @ Rutgers (54-85)
+  [6/30] New Haven @ Boston College (46-82)
+  [7/30] Boston U @ UMass Lowell (84-61)
+  [8/30] Manhattan @ New Hampshire (64-55)
+  [9/30] Delaware @ Bryant (94-99)
+  [10/30] Lehigh @ FIU (71-93)
+  [11/30] Niagara @ Duquesne (79-76)
+  [12/30] Idaho St @ N Dakota St (68-89)
+  [13/30] Bethany (WV) @ Youngstown St (71-104)
+  [14/30] Vermont @ Robert Morris (74-43)
+  [15/30] Sacred Heart @ Dartmouth (63-89)
+  [16/30] Alcorn St @ Minnesota (59-113)
+  [17/30] C Connecticut @ Fordham (57-75)
+  [18/30] Gardner-Webb @ Georgia (50-71)
+  [19/30] UT Southern @ MTSU (49-97)
+  [20/30] Southern @ California (57-101)
+  [21/30] Jackson St @ Saint Louis (63-79)
+  [22/30] Regis U @ N Colorado (44-92)
+  [23/30] Bethune @ North Texas (66-62)
+  [24/30] N Kentucky @ Harvard (66-58)
+  [25/30] Portland St @ Oregon (76-86)
+  [26/30] Utah Tech @ Fullerton (74-96)
+  [27/30] North Dakota @ Montana St (55-82)
+  [28/30] Kent State @ Omaha (63-56)
+  [29/30] Howard @ UTEP (67-80)
+  [30/30] UC Irvine @ Hawai'i (72-70)
+
+  Total player performances parsed: 706
+
+Filtering to Fr/So/Jr in target conferences...
+  Fr/So/Jr performances: 106
+
+============================================================
+  TOP 25 PERFORMERS — 2026-12-20
+============================================================
+   1. Andre Pasha            Bryant               37pts  6reb  3ast (vs Delaware, W) Score: 62.4
+   2. Kingston McKoy         Colgate              18pts 10reb  6ast (vs Siena, W) Score: 47.9
+   3. Onyx Nnani             Bryant               12pts 12reb  6ast (vs Delaware, W) Score: 43.4
+   4. Julien Smith           Mount St. Mary's     15pts  4reb 10ast (vs Central Penn, W) Score: 38.3
+   5. Ruey Ruey              Niagara              15pts  8reb  3ast (vs Duquesne, W) Score: 37.5
+   6. Linus Holmstrom        Youngstown St.       18pts  4reb  6ast (vs Bethany (WV), W) Score: 37.2
+   7. Jason Singleton        Harvard              17pts  8reb  2ast (vs Northern Kentucky, L) Score: 37.0
+   8. Yakhya Diop            Mount St. Mary's     14pts 11reb  1ast (vs Central Penn, W) Score: 36.7
+   9. Kevin McCarthy         Army                 19pts  4reb  0ast (vs Rutgers, L) Score: 36.2
+  10. Pace Prosser           Siena                20pts  1reb  5ast (vs Colgate, L) Score: 35.8
+  ... and 15 more
+
+Building Excel: Daily_Top_Performers_2026-12-20.xlsx
+  25 top performers
+  Saved: C:\Users\mcutr\Claude Code Project\CBB-Agency-Analytics\data\reports\Daily_Top_Performers_2026-12-20.xlsx
+[Mon 12/21/2026  9:36:17.04] Exit code: 0 
+[Mon 12/21/2026  9:36:17.05] Step 2: Validating report... 
+== Daily Report Validation ==
+  [PASS] Report file exists
+  File: Daily_Top_Performers_2026-12-20.xlsx
+  [PASS] Column count - expected 26, got 26
+  [PASS] Header names - got ['Rank', 'Score', 'Player', 'Pos', 'Ht', 'Class']...
+  [PASS] Row count - 25 data rows
+  [PASS] No duplicate players
+  [PASS] All tiers valid
+  [FAIL] All classes valid - invalid: ['Jr']
+  [PASS] Scores in range - range [28.0, 62.4]
+
+  Result: VALIDATION FAILED
+[Mon 12/21/2026  9:36:18.76] Exit code: 1 
+[Mon 12/21/2026  9:36:18.77] Step 3: Running prospect auditor (daily)... 
+== Prospect Auditor (daily) -- 2026-12-20 ==
+  Reading: Daily_Top_Performers_2026-12-20.xlsx
+  Accumulated: 23 new, 120 total players tracked
+  Saved: daily_accumulator.json
+[Mon 12/21/2026  9:36:20.45] Exit code: 0 
+[Mon 12/21/2026  9:36:20.46] Step 4: Data quality check... 
+== Data Quality Monitor -- 2026-12-20 ==
+  [PASS] ESPN API reachable - status 200
+  [PASS] Game count - 5 games found
+  [PASS] Team map freshness - 22 days old
+  [PASS] KenPom roster file - kenpom_roster_2027.csv (6 days old)
+
+  Result: ALL CHECKS PASSED
+[Mon 12/21/2026  9:36:21.36] Exit code: 0 
+[Mon 12/21/2026  9:36:21.38] Step 5: Sending daily email... 
+== Daily Email Digest -- 2026-12-20 ==
+  Email sent to: mcutri24@gmail.com, perry@njbeastsbasketball.com
+  CC: bergelieb@gmail.com
+
+  Result: SENT
+[Mon 12/21/2026  9:36:24.57] Exit code: 0 
+[Mon 12/21/2026  9:36:24.58] === DAILY PIPELINE COMPLETE === 
+Syncing data to dashboard repo...
+  Copying reports...
+32 File(s) copied
+  Copying agent state...
+10 File(s) copied
+6 File(s) copied
+  Copying logs...
