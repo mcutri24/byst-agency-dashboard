@@ -1,0 +1,399 @@
+{
+  "audit_date": "2026-12-21",
+  "game_week": "2026-12-15 to 2026-12-21",
+  "weekly_report": "Weekly_DI_Stats_2026-12-21.xlsx",
+  "prospects_count": 544,
+  "daily_players_tracked": 120,
+  "flags": [
+    {
+      "type": "RISING",
+      "priority": "HIGH",
+      "player": "Abdou Yadd",
+      "team": "Sacred Heart",
+      "detail": "TVS 56.3 -> 64.7 (+8.4), rank #311 -> #109",
+      "recommendation": "Breakout candidate -- prioritize for outreach"
+    },
+    {
+      "type": "RISING",
+      "priority": "HIGH",
+      "player": "Shane Kirker",
+      "team": "Mercyhurst",
+      "detail": "TVS 49.8 -> 61.5 (+11.7), rank #441 -> #152",
+      "recommendation": "Breakout candidate -- prioritize for outreach"
+    },
+    {
+      "type": "RISING",
+      "priority": "HIGH",
+      "player": "Elijah Parker",
+      "team": "Central Connecticut",
+      "detail": "TVS 46.2 -> 55.7 (+9.5), rank #516 -> #220",
+      "recommendation": "Breakout candidate -- prioritize for outreach"
+    },
+    {
+      "type": "RISING",
+      "priority": "HIGH",
+      "player": "O'Marion Harvey",
+      "team": "Monmouth",
+      "detail": "TVS 42.7 -> 55.1 (+12.4), rank #576 -> #227",
+      "recommendation": "Breakout candidate -- prioritize for outreach"
+    },
+    {
+      "type": "RISING",
+      "priority": "HIGH",
+      "player": "Robbie Long",
+      "team": "Loyola MD",
+      "detail": "TVS 46.1 -> 54.2 (+8.1), rank #517 -> #238",
+      "recommendation": "Breakout candidate -- prioritize for outreach"
+    },
+    {
+      "type": "RISING",
+      "priority": "HIGH",
+      "player": "Tomas Valentiny",
+      "team": "Stony Brook",
+      "detail": "TVS 34.4 -> 44.9 (+10.5), rank #687 -> #359",
+      "recommendation": "Breakout candidate -- prioritize for outreach"
+    },
+    {
+      "type": "RISING",
+      "priority": "HIGH",
+      "player": "Elhadji Diallo",
+      "team": "UMass Lowell",
+      "detail": "TVS 33.6 -> 43.5 (+9.9), rank #696 -> #372",
+      "recommendation": "Breakout candidate -- prioritize for outreach"
+    },
+    {
+      "type": "RISING",
+      "priority": "HIGH",
+      "player": "Denis Badalau",
+      "team": "Towson",
+      "detail": "TVS 32.3 -> 43.2 (+10.9), rank #709 -> #374",
+      "recommendation": "Breakout candidate -- prioritize for outreach"
+    },
+    {
+      "type": "RISING",
+      "priority": "HIGH",
+      "player": "Kaelen Destin",
+      "team": "Youngstown St.",
+      "detail": "TVS 25.1 -> 33.9 (+8.8), rank #784 -> #467",
+      "recommendation": "Breakout candidate -- prioritize for outreach"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "MEDIUM",
+      "player": "Lucas Lueth",
+      "team": "Penn",
+      "detail": "Ranked #101, eFG% 56.2, Usage% 11.5, PPG 7.0",
+      "recommendation": "Very efficient but underutilized -- could break out with a bigger role"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "MEDIUM",
+      "player": "Samuel Obenjo",
+      "team": "Robert Morris",
+      "detail": "Ranked #113, eFG% 68.3, Usage% 14.0, PPG 5.8",
+      "recommendation": "Very efficient but underutilized -- could break out with a bigger role"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "MEDIUM",
+      "player": "Shane Kirker",
+      "team": "Mercyhurst",
+      "detail": "Ranked #152, eFG% 67.5, Usage% 14.7, PPG 6.3",
+      "recommendation": "Very efficient but underutilized -- could break out with a bigger role"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "MEDIUM",
+      "player": "Sentinel Moore",
+      "team": "Campbell",
+      "detail": "Ranked #168, eFG% 67.4, Usage% 12.8, PPG 5.4",
+      "recommendation": "Very efficient but underutilized -- could break out with a bigger role"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "MEDIUM",
+      "player": "Ethan Elliott",
+      "team": "Northern Kentucky",
+      "detail": "Ranked #188, eFG% 57.4, Usage% 10.7, PPG 5.6",
+      "recommendation": "Very efficient but underutilized -- could break out with a bigger role"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "MEDIUM",
+      "player": "Vasileios Pourlidas",
+      "team": "North Carolina A&T",
+      "detail": "Ranked #216, eFG% 55.4, Usage% 14.8, PPG 6.0",
+      "recommendation": "Very efficient but underutilized -- could break out with a bigger role"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "MEDIUM",
+      "player": "Roi Behar",
+      "team": "Bryant",
+      "detail": "Ranked #223, eFG% 58.2, Usage% 12.0, PPG 7.1",
+      "recommendation": "Very efficient but underutilized -- could break out with a bigger role"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "MEDIUM",
+      "player": "Trevor Polite",
+      "team": "Northern Illinois",
+      "detail": "Ranked #232, eFG% 78.1, Usage% 9.1, PPG 5.2",
+      "recommendation": "Very efficient but underutilized -- could break out with a bigger role"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "MEDIUM",
+      "player": "Gideon Ekukwai",
+      "team": "Delaware St.",
+      "detail": "Ranked #262, eFG% 70.3, Usage% 12.6, PPG 5.1",
+      "recommendation": "Very efficient but underutilized -- could break out with a bigger role"
+    },
+    {
+      "type": "LOW_VOLUME",
+      "priority": "MEDIUM",
+      "player": "Donovan Rakotonanahary",
+      "team": "Northern Kentucky",
+      "detail": "Ranked #305, eFG% 63.0, Usage% 12.5, PPG 5.2",
+      "recommendation": "Very efficient but underutilized -- could break out with a bigger role"
+    },
+    {
+      "type": "BREAKOUT",
+      "priority": "MEDIUM",
+      "player": "Jaquan Womack",
+      "team": "Towson",
+      "detail": "Game Impact 40.1 vs Season Impact 25.2 (1.6x) -- 23pts/8reb/1ast vs Howard",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
+    },
+    {
+      "type": "BREAKOUT",
+      "priority": "MEDIUM",
+      "player": "Abdou Yadd",
+      "team": "Sacred Heart",
+      "detail": "Game Impact 35.0 vs Season Impact 18.7 (1.9x) -- 27pts/5reb/0ast vs Queens",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
+    },
+    {
+      "type": "BREAKOUT",
+      "priority": "MEDIUM",
+      "player": "Xavier Abreu",
+      "team": "Charleston",
+      "detail": "Game Impact 26.4 vs Season Impact 15.9 (1.7x) -- 12pts/2reb/4ast vs Belmont",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
+    },
+    {
+      "type": "BREAKOUT",
+      "priority": "MEDIUM",
+      "player": "Denis Badalau",
+      "team": "Towson",
+      "detail": "Game Impact 20.4 vs Season Impact 9.9 (2.1x) -- 14pts/2reb/0ast vs Howard",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
+    },
+    {
+      "type": "BREAKOUT",
+      "priority": "MEDIUM",
+      "player": "Ashton Walker",
+      "team": "Monmouth",
+      "detail": "Game Impact 33.1 vs Season Impact 18.5 (1.8x) -- 11pts/8reb/3ast vs Siena",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
+    },
+    {
+      "type": "BREAKOUT",
+      "priority": "MEDIUM",
+      "player": "Noah Lewis",
+      "team": "Wright St.",
+      "detail": "Game Impact 37.9 vs Season Impact 22.4 (1.7x) -- 20pts/12reb/1ast vs Stetson",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
+    },
+    {
+      "type": "BREAKOUT",
+      "priority": "MEDIUM",
+      "player": "Zion Ibekwe",
+      "team": "Hampton",
+      "detail": "Game Impact 36.3 vs Season Impact 11.1 (3.3x) -- 22pts/4reb/1ast vs Mid Atl Chrstn",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
+    },
+    {
+      "type": "BREAKOUT",
+      "priority": "MEDIUM",
+      "player": "Ognjen Stankovic",
+      "team": "Manhattan",
+      "detail": "Game Impact 39.4 vs Season Impact 25.8 (1.5x) -- 24pts/7reb/2ast vs Wagner",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
+    },
+    {
+      "type": "BREAKOUT",
+      "priority": "MEDIUM",
+      "player": "Manasseh Stackhouse",
+      "team": "IU Indy",
+      "detail": "Game Impact 35.0 vs Season Impact 22.0 (1.6x) -- 14pts/10reb/2ast vs Judson",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
+    },
+    {
+      "type": "BREAKOUT",
+      "priority": "MEDIUM",
+      "player": "Quron Elliott",
+      "team": "Manhattan",
+      "detail": "Game Impact 34.3 vs Season Impact 19.7 (1.7x) -- 9pts/4reb/11ast vs Wagner",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
+    },
+    {
+      "type": "BREAKOUT",
+      "priority": "MEDIUM",
+      "player": "Drew Harris",
+      "team": "Howard",
+      "detail": "Game Impact 29.1 vs Season Impact 18.7 (1.6x) -- 9pts/8reb/3ast vs North Carolina A&T",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
+    },
+    {
+      "type": "BREAKOUT",
+      "priority": "MEDIUM",
+      "player": "Trey Drexler",
+      "team": "IU Indy",
+      "detail": "Game Impact 23.9 vs Season Impact 10.1 (2.4x) -- 12pts/2reb/5ast vs Judson",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
+    },
+    {
+      "type": "BREAKOUT",
+      "priority": "MEDIUM",
+      "player": "Andre Pasha",
+      "team": "Bryant",
+      "detail": "Game Impact 54.7 vs Season Impact 28.1 (1.9x) -- 37pts/6reb/3ast vs Delaware",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
+    },
+    {
+      "type": "BREAKOUT",
+      "priority": "MEDIUM",
+      "player": "Kingston McKoy",
+      "team": "Colgate",
+      "detail": "Game Impact 47.0 vs Season Impact 20.6 (2.3x) -- 18pts/10reb/6ast vs Siena",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
+    },
+    {
+      "type": "BREAKOUT",
+      "priority": "MEDIUM",
+      "player": "Onyx Nnani",
+      "team": "Bryant",
+      "detail": "Game Impact 43.4 vs Season Impact 19.4 (2.2x) -- 12pts/12reb/6ast vs Delaware",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
+    },
+    {
+      "type": "BREAKOUT",
+      "priority": "MEDIUM",
+      "player": "Julien Smith",
+      "team": "Mount St. Mary's",
+      "detail": "Game Impact 36.8 vs Season Impact 7.8 (4.7x) -- 15pts/4reb/10ast vs Central Penn",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
+    },
+    {
+      "type": "BREAKOUT",
+      "priority": "MEDIUM",
+      "player": "Ruey Ruey",
+      "team": "Niagara",
+      "detail": "Game Impact 33.1 vs Season Impact 21.7 (1.5x) -- 15pts/8reb/3ast vs Duquesne",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
+    },
+    {
+      "type": "BREAKOUT",
+      "priority": "MEDIUM",
+      "player": "Linus Holmstrom",
+      "team": "Youngstown St.",
+      "detail": "Game Impact 31.8 vs Season Impact 20.4 (1.6x) -- 18pts/4reb/6ast vs Bethany (WV)",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
+    },
+    {
+      "type": "BREAKOUT",
+      "priority": "MEDIUM",
+      "player": "Jason Singleton",
+      "team": "Harvard",
+      "detail": "Game Impact 33.6 vs Season Impact 19.9 (1.7x) -- 17pts/8reb/2ast vs Northern Kentucky",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
+    },
+    {
+      "type": "BREAKOUT",
+      "priority": "MEDIUM",
+      "player": "Yakhya Diop",
+      "team": "Mount St. Mary's",
+      "detail": "Game Impact 36.7 vs Season Impact 17.9 (2.1x) -- 14pts/11reb/1ast vs Central Penn",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
+    },
+    {
+      "type": "BREAKOUT",
+      "priority": "MEDIUM",
+      "player": "Edouard Benoit",
+      "team": "Lehigh",
+      "detail": "Game Impact 33.1 vs Season Impact 18.3 (1.8x) -- 20pts/8reb/1ast vs FIU",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
+    },
+    {
+      "type": "BREAKOUT",
+      "priority": "MEDIUM",
+      "player": "Blake Forrest",
+      "team": "Colgate",
+      "detail": "Game Impact 32.2 vs Season Impact 13.3 (2.4x) -- 19pts/1reb/4ast vs Siena",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
+    },
+    {
+      "type": "BREAKOUT",
+      "priority": "MEDIUM",
+      "player": "Ty Tabales",
+      "team": "Bryant",
+      "detail": "Game Impact 32.3 vs Season Impact 12.2 (2.6x) -- 11pts/4reb/7ast vs Delaware",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
+    },
+    {
+      "type": "BREAKOUT",
+      "priority": "MEDIUM",
+      "player": "Elijah Parker",
+      "team": "Central Connecticut",
+      "detail": "Game Impact 25.8 vs Season Impact 16.0 (1.6x) -- 10pts/9reb/2ast vs Fordham",
+      "recommendation": "Standout single game well above season average -- monitor for consistency"
+    },
+    {
+      "type": "EFFICIENCY_FLAG",
+      "priority": "LOW",
+      "player": "Sir Mohammed",
+      "team": "Penn",
+      "detail": "Ranked #48, PPG 13.8, eFG% 39.4",
+      "recommendation": "High volume but low efficiency -- may not translate to higher level"
+    },
+    {
+      "type": "EFFICIENCY_FLAG",
+      "priority": "LOW",
+      "player": "Mike Price",
+      "team": "Chicago St.",
+      "detail": "Ranked #164, PPG 14.9, eFG% 39.2",
+      "recommendation": "High volume but low efficiency -- may not translate to higher level"
+    },
+    {
+      "type": "USAGE",
+      "priority": "LOW",
+      "player": "Sir Mohammed",
+      "team": "Penn",
+      "detail": "Ranked #48, Usage% 30.5, eFG% 39.4, PPG 13.8",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "LOW",
+      "player": "Bryce Eaton",
+      "team": "Saint Peter's",
+      "detail": "Ranked #160, Usage% 26.7, eFG% 39.5, PPG 12.0",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    },
+    {
+      "type": "USAGE",
+      "priority": "LOW",
+      "player": "Mike Price",
+      "team": "Chicago St.",
+      "detail": "Ranked #164, Usage% 36.6, eFG% 39.2, PPG 14.9",
+      "recommendation": "High usage but inefficient -- production may be volume-driven"
+    }
+  ],
+  "summary": {
+    "total_flags": 48,
+    "high_priority": 9,
+    "medium_priority": 34,
+    "low_priority": 5
+  }
+}
