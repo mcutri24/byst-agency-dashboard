@@ -1,5 +1,531 @@
 {
   "season": "2026-27",
-  "last_updated": null,
-  "players": {}
+  "last_updated": "2026-12-22",
+  "players": {
+    "Jason Singleton|Harvard": {
+      "appearances": 1,
+      "scores": [
+        49.6
+      ],
+      "avg_score": 49.6,
+      "game_impacts": [
+        41.0
+      ],
+      "best_game": {
+        "date": "2026-12-22",
+        "score": 49.6,
+        "line": "21pts/5reb/4ast vs Saint Mary's",
+        "game_impact": 41.0
+      },
+      "last_seen": "2026-12-22",
+      "dates": [
+        "2026-12-22"
+      ],
+      "trend": "new"
+    },
+    "Braden Pierce|Charleston": {
+      "appearances": 1,
+      "scores": [
+        48.4
+      ],
+      "avg_score": 48.4,
+      "game_impacts": [
+        40.0
+      ],
+      "best_game": {
+        "date": "2026-12-22",
+        "score": 48.4,
+        "line": "17pts/10reb/2ast vs South Florida",
+        "game_impact": 40.0
+      },
+      "last_seen": "2026-12-22",
+      "dates": [
+        "2026-12-22"
+      ],
+      "trend": "new"
+    },
+    "Ben Bradford|Charleston": {
+      "appearances": 1,
+      "scores": [
+        44.2
+      ],
+      "avg_score": 44.2,
+      "game_impacts": [
+        36.8
+      ],
+      "best_game": {
+        "date": "2026-12-22",
+        "score": 44.2,
+        "line": "27pts/4reb/2ast vs South Florida",
+        "game_impact": 36.8
+      },
+      "last_seen": "2026-12-22",
+      "dates": [
+        "2026-12-22"
+      ],
+      "trend": "new"
+    },
+    "Ponce James|North Carolina A&T": {
+      "appearances": 1,
+      "scores": [
+        42.5
+      ],
+      "avg_score": 42.5,
+      "game_impacts": [
+        35.3
+      ],
+      "best_game": {
+        "date": "2026-12-22",
+        "score": 42.5,
+        "line": "23pts/4reb/5ast vs Charlotte",
+        "game_impact": 35.3
+      },
+      "last_seen": "2026-12-22",
+      "dates": [
+        "2026-12-22"
+      ],
+      "trend": "new"
+    },
+    "ZZ Clark|William & Mary": {
+      "appearances": 1,
+      "scores": [
+        40.6
+      ],
+      "avg_score": 40.6,
+      "game_impacts": [
+        37.2
+      ],
+      "best_game": {
+        "date": "2026-12-22",
+        "score": 40.6,
+        "line": "25pts/6reb/2ast vs Coastal Carolina",
+        "game_impact": 37.2
+      },
+      "last_seen": "2026-12-22",
+      "dates": [
+        "2026-12-22"
+      ],
+      "trend": "new"
+    },
+    "Timmy Bollin|Brown": {
+      "appearances": 1,
+      "scores": [
+        40.2
+      ],
+      "avg_score": 40.2,
+      "game_impacts": [
+        36.5
+      ],
+      "best_game": {
+        "date": "2026-12-22",
+        "score": 40.2,
+        "line": "22pts/5reb/3ast vs Stony Brook",
+        "game_impact": 36.5
+      },
+      "last_seen": "2026-12-22",
+      "dates": [
+        "2026-12-22"
+      ],
+      "trend": "new"
+    },
+    "Duane Thompson|Bryant": {
+      "appearances": 1,
+      "scores": [
+        39.2
+      ],
+      "avg_score": 39.2,
+      "game_impacts": [
+        33.4
+      ],
+      "best_game": {
+        "date": "2026-12-22",
+        "score": 39.2,
+        "line": "20pts/7reb/2ast vs George Mason",
+        "game_impact": 33.4
+      },
+      "last_seen": "2026-12-22",
+      "dates": [
+        "2026-12-22"
+      ],
+      "trend": "new"
+    },
+    "Hank Alvey|Lehigh": {
+      "appearances": 1,
+      "scores": [
+        38.9
+      ],
+      "avg_score": 38.9,
+      "game_impacts": [
+        29.1
+      ],
+      "best_game": {
+        "date": "2026-12-22",
+        "score": 38.9,
+        "line": "16pts/3reb/1ast vs Auburn",
+        "game_impact": 29.1
+      },
+      "last_seen": "2026-12-22",
+      "dates": [
+        "2026-12-22"
+      ],
+      "trend": "new"
+    },
+    "Bryce Eaton|Saint Peter's": {
+      "appearances": 1,
+      "scores": [
+        38.7
+      ],
+      "avg_score": 38.7,
+      "game_impacts": [
+        33.9
+      ],
+      "best_game": {
+        "date": "2026-12-22",
+        "score": 38.7,
+        "line": "25pts/2reb/3ast vs Kean",
+        "game_impact": 33.9
+      },
+      "last_seen": "2026-12-22",
+      "dates": [
+        "2026-12-22"
+      ],
+      "trend": "new"
+    },
+    "Jaylen Robinson|Sacred Heart": {
+      "appearances": 1,
+      "scores": [
+        37.4
+      ],
+      "avg_score": 37.4,
+      "game_impacts": [
+        26.7
+      ],
+      "best_game": {
+        "date": "2026-12-22",
+        "score": 37.4,
+        "line": "16pts/6reb/1ast vs Kentucky",
+        "game_impact": 26.7
+      },
+      "last_seen": "2026-12-22",
+      "dates": [
+        "2026-12-22"
+      ],
+      "trend": "new"
+    },
+    "Jeremiah Jenkins|Brown": {
+      "appearances": 1,
+      "scores": [
+        36.8
+      ],
+      "avg_score": 36.8,
+      "game_impacts": [
+        33.5
+      ],
+      "best_game": {
+        "date": "2026-12-22",
+        "score": 36.8,
+        "line": "17pts/5reb/3ast vs Stony Brook",
+        "game_impact": 33.5
+      },
+      "last_seen": "2026-12-22",
+      "dates": [
+        "2026-12-22"
+      ],
+      "trend": "new"
+    },
+    "Jordan Skyers|Norfolk St.": {
+      "appearances": 1,
+      "scores": [
+        36.3
+      ],
+      "avg_score": 36.3,
+      "game_impacts": [
+        35.8
+      ],
+      "best_game": {
+        "date": "2026-12-22",
+        "score": 36.3,
+        "line": "19pts/4reb/4ast vs Drexel",
+        "game_impact": 35.8
+      },
+      "last_seen": "2026-12-22",
+      "dates": [
+        "2026-12-22"
+      ],
+      "trend": "new"
+    },
+    "David Jevtic|Fairleigh Dickinson": {
+      "appearances": 1,
+      "scores": [
+        36.2
+      ],
+      "avg_score": 36.2,
+      "game_impacts": [
+        26.6
+      ],
+      "best_game": {
+        "date": "2026-12-22",
+        "score": 36.2,
+        "line": "16pts/3reb/2ast vs Indiana",
+        "game_impact": 26.6
+      },
+      "last_seen": "2026-12-22",
+      "dates": [
+        "2026-12-22"
+      ],
+      "trend": "new"
+    },
+    "Manasseh Stackhouse|IU Indy": {
+      "appearances": 1,
+      "scores": [
+        34.3
+      ],
+      "avg_score": 34.3,
+      "game_impacts": [
+        34.6
+      ],
+      "best_game": {
+        "date": "2026-12-22",
+        "score": 34.3,
+        "line": "15pts/8reb/4ast vs Charleston Southern",
+        "game_impact": 34.6
+      },
+      "last_seen": "2026-12-22",
+      "dates": [
+        "2026-12-22"
+      ],
+      "trend": "new"
+    },
+    "Dywane Chess|Marist": {
+      "appearances": 1,
+      "scores": [
+        33.9
+      ],
+      "avg_score": 33.9,
+      "game_impacts": [
+        25.6
+      ],
+      "best_game": {
+        "date": "2026-12-22",
+        "score": 33.9,
+        "line": "17pts/3reb/2ast vs Cincinnati",
+        "game_impact": 25.6
+      },
+      "last_seen": "2026-12-22",
+      "dates": [
+        "2026-12-22"
+      ],
+      "trend": "new"
+    },
+    "Panagiotis Pagonis|Drexel": {
+      "appearances": 1,
+      "scores": [
+        32.7
+      ],
+      "avg_score": 32.7,
+      "game_impacts": [
+        33.9
+      ],
+      "best_game": {
+        "date": "2026-12-22",
+        "score": 32.7,
+        "line": "12pts/7reb/5ast vs Norfolk St.",
+        "game_impact": 33.9
+      },
+      "last_seen": "2026-12-22",
+      "dates": [
+        "2026-12-22"
+      ],
+      "trend": "new"
+    },
+    "Isaiah Buckley|North Carolina Central": {
+      "appearances": 1,
+      "scores": [
+        31.8
+      ],
+      "avg_score": 31.8,
+      "game_impacts": [
+        25.4
+      ],
+      "best_game": {
+        "date": "2026-12-22",
+        "score": 31.8,
+        "line": "13pts/2reb/4ast vs South Carolina",
+        "game_impact": 25.4
+      },
+      "last_seen": "2026-12-22",
+      "dates": [
+        "2026-12-22"
+      ],
+      "trend": "new"
+    },
+    "Gavin Ward|William & Mary": {
+      "appearances": 1,
+      "scores": [
+        31.1
+      ],
+      "avg_score": 31.1,
+      "game_impacts": [
+        30.6
+      ],
+      "best_game": {
+        "date": "2026-12-22",
+        "score": 31.1,
+        "line": "10pts/3reb/2ast vs Coastal Carolina",
+        "game_impact": 30.6
+      },
+      "last_seen": "2026-12-22",
+      "dates": [
+        "2026-12-22"
+      ],
+      "trend": "new"
+    },
+    "Kameron Tinsley|IU Indy": {
+      "appearances": 1,
+      "scores": [
+        30.8
+      ],
+      "avg_score": 30.8,
+      "game_impacts": [
+        30.4
+      ],
+      "best_game": {
+        "date": "2026-12-22",
+        "score": 30.8,
+        "line": "16pts/7reb/0ast vs Charleston Southern",
+        "game_impact": 30.4
+      },
+      "last_seen": "2026-12-22",
+      "dates": [
+        "2026-12-22"
+      ],
+      "trend": "new"
+    },
+    "Brendan Johnson|Coppin St.": {
+      "appearances": 1,
+      "scores": [
+        30.6
+      ],
+      "avg_score": 30.6,
+      "game_impacts": [
+        30.6
+      ],
+      "best_game": {
+        "date": "2026-12-22",
+        "score": 30.6,
+        "line": "13pts/8reb/4ast vs James Madison",
+        "game_impact": 30.6
+      },
+      "last_seen": "2026-12-22",
+      "dates": [
+        "2026-12-22"
+      ],
+      "trend": "new"
+    },
+    "Martin Kalu|Charleston": {
+      "appearances": 1,
+      "scores": [
+        30.4
+      ],
+      "avg_score": 30.4,
+      "game_impacts": [
+        25.6
+      ],
+      "best_game": {
+        "date": "2026-12-22",
+        "score": 30.4,
+        "line": "16pts/3reb/4ast vs South Florida",
+        "game_impact": 25.6
+      },
+      "last_seen": "2026-12-22",
+      "dates": [
+        "2026-12-22"
+      ],
+      "trend": "new"
+    },
+    "Josh Ahayere|Colgate": {
+      "appearances": 1,
+      "scores": [
+        30.1
+      ],
+      "avg_score": 30.1,
+      "game_impacts": [
+        24.1
+      ],
+      "best_game": {
+        "date": "2026-12-22",
+        "score": 30.1,
+        "line": "14pts/3reb/3ast vs Clemson",
+        "game_impact": 24.1
+      },
+      "last_seen": "2026-12-22",
+      "dates": [
+        "2026-12-22"
+      ],
+      "trend": "new"
+    },
+    "Declan Wucherpfennig|Fairfield": {
+      "appearances": 1,
+      "scores": [
+        29.9
+      ],
+      "avg_score": 29.9,
+      "game_impacts": [
+        31.0
+      ],
+      "best_game": {
+        "date": "2026-12-22",
+        "score": 29.9,
+        "line": "15pts/10reb/0ast vs New Hampshire",
+        "game_impact": 31.0
+      },
+      "last_seen": "2026-12-22",
+      "dates": [
+        "2026-12-22"
+      ],
+      "trend": "new"
+    },
+    "Bahsil Laster|Norfolk St.": {
+      "appearances": 1,
+      "scores": [
+        29.9
+      ],
+      "avg_score": 29.9,
+      "game_impacts": [
+        28.4
+      ],
+      "best_game": {
+        "date": "2026-12-22",
+        "score": 29.9,
+        "line": "21pts/2reb/2ast vs Drexel",
+        "game_impact": 28.4
+      },
+      "last_seen": "2026-12-22",
+      "dates": [
+        "2026-12-22"
+      ],
+      "trend": "new"
+    },
+    "Abdou Yadd|Sacred Heart": {
+      "appearances": 1,
+      "scores": [
+        29.6
+      ],
+      "avg_score": 29.6,
+      "game_impacts": [
+        22.2
+      ],
+      "best_game": {
+        "date": "2026-12-22",
+        "score": 29.6,
+        "line": "15pts/6reb/0ast vs Kentucky",
+        "game_impact": 22.2
+      },
+      "last_seen": "2026-12-22",
+      "dates": [
+        "2026-12-22"
+      ],
+      "trend": "new"
+    }
+  }
 }

@@ -1,0 +1,162 @@
+[Wed 12/23/2026 10:17:41.53] === DAILY PIPELINE START === 
+[Wed 12/23/2026 10:17:41.76] Step 1: Generating daily report... 
+============================================================
+  DAILY TOP PERFORMERS — Games of 2026-12-22
+============================================================
+
+Loading data...
+  Team map: 365 teams
+  Roster loaded: 4576 players
+  Loading weekly prospects from: Weekly_DI_Stats_2026-12-21.xlsx
+  Weekly prospects loaded: 544 players
+  Target teams (Low Mid + Low DI): 219
+
+Fetching ESPN scoreboard for 2026-12-22...
+  Final games found: 87
+  Games involving Low Mid/Low DI teams: 75
+
+Fetching box scores for 75 games...
+  [1/75] Louisiana @ LSU (66-83)
+  [2/75] Oakland @ Michigan St (57-100)
+  [3/75] UC Riverside @ UCLA (50-82)
+  [4/75] FDU @ Indiana (61-92)
+  [5/75] W Michigan @ USC (62-82)
+  [6/75] Southern Miss @ Ole Miss (56-85)
+  [7/75] Sacred Heart @ Kentucky (66-91)
+  [8/75] St Mary's @ SE Missouri (65-87)
+  [9/75] Western KY @ Tulane (93-88)
+  [10/75] Coastal @ William & Mary (80-88)
+  [11/75] Charleston So @ IU Indy (78-98)
+  [12/75] Kean @ Saint Peter's (59-94)
+  [13/75] Apprentice @ Old Dominion (66-78)
+  [14/75] Coastal GA @ Georgia St (62-94)
+  [15/75] Fairfield @ New Hampshire (70-66)
+  [16/75] Towson @ UCF (48-83)
+  [17/75] Alabama A&M @ NC State (42-88)
+  [18/75] UT Martin @ Davidson (79-98)
+  [19/75] Texas Southern @ Rice (83-79)
+  [20/75] Colgate @ Clemson (61-72)
+  [21/75] Cornerstone @ Bowling Green (54-102)
+  [22/75] East West @ E Illinois (42-112)
+  [23/75] Northwest U @ Montana St (50-115)
+  [24/75] Coppin St @ James Madison (57-70)
+  [25/75] Jackson St @ Louisiana Tech (52-65)
+  [26/75] Grace (CA) @ Fullerton (44-108)
+  [27/75] North Dakota @ Colorado (58-106)
+  [28/75] MD Eastern @ Liberty (50-97)
+  [29/75] NC Central @ South Carolina (62-98)
+  [30/75] Bakersfield @ San Diego (72-76)
+  [31/75] Miss Valley St @ Ohio State (55-74)
+  [32/75] Stony Brook @ Brown (71-78)
+  [33/75] Presbyterian @ Wake Forest (76-94)
+  [34/75] Binghamton @ Syracuse (44-92)
+  [35/75] Portland @ Long Beach St (83-75)
+  [36/75] Norfolk St @ Drexel (73-77)
+  [37/75] NC A&T @ Charlotte (70-89)
+  [38/75] Long Island @ San Diego St (49-86)
+  [39/75] Northeastern @ California (57-73)
+  [40/75] American @ Penn (57-73)
+  [41/75] W Carolina @ Wofford (84-72)
+  [42/75] Buffalo @ Rhode Island (59-67)
+  [43/75] Bethune @ Florida St (73-76)
+  [44/75] Santa Barbara @ Fresno St (56-68)
+  [45/75] Temple @ Princeton (78-67)
+  [46/75] Marist @ Cincinnati (55-73)
+  [47/75] Elon @ Radford (73-77)
+  [48/75] Longwood @ Georgia Tech (74-84)
+  [49/75] Morgan St @ VCU (71-100)
+  [50/75] Bryant @ George Mason (63-77)
+  [51/75] South Florida @ Charleston (86-81)
+  [52/75] Samford @ Chattanooga (78-74)
+  [53/75] Furman @ ETSU (84-86)
+  [54/75] Wright St @ Miami OH (61-70)
+  [55/75] C Michigan @ Arkansas (57-88)
+  [56/75] Stonehill @ Boston College (55-57)
+  [57/75] Mercer @ Tennessee Tech (86-95)
+  [58/75] UC San Diego @ San José St (67-83)
+  [59/75] Cent Baptist @ Oral Roberts (57-105)
+  [60/75] Purdue FW @ Wisconsin (40-71)
+  [61/75] St Thomas @ Stanford (59-72)
+  [62/75] Chicago St @ Missouri (48-71)
+  [63/75] Hou Christian @ TCU (79-99)
+  [64/75] Little Rock @ Memphis (67-102)
+  [65/75] UMBC @ Grand Canyon (54-94)
+  [66/75] Canisius @ DePaul (44-81)
+  [67/75] Crowley Ridge @ Arkansas St (50-101)
+  [68/75] Lehigh @ Auburn (59-90)
+  [69/75] Southern Utah @ Utah (58-68)
+  [70/75] Harvard @ Saint Mary's (72-87)
+  [71/75] Washington St @ E Washington (65-59)
+  [72/75] N Dakota St @ CSU Northridge (74-90)
+  [73/75] Cal Poly @ UNLV (89-92)
+  [74/75] Pacific @ Sacramento St (83-75)
+  [75/75] Alabama St @ Hawai'i (67-79)
+
+  Total player performances parsed: 1649
+
+Filtering to Fr/So/Jr in target conferences...
+  Fr/So/Jr performances: 133
+
+============================================================
+  TOP 25 PERFORMERS — 2026-12-22
+============================================================
+   1. Jason Singleton        Harvard              21pts  5reb  4ast (vs Saint Mary's, L) Score: 49.6
+   2. Braden Pierce          Charleston           17pts 10reb  2ast (vs South Florida, L) Score: 48.4
+   3. Ben Bradford           Charleston           27pts  4reb  2ast (vs South Florida, L) Score: 44.2
+   4. Ponce James            North Carolina A&T   23pts  4reb  5ast (vs Charlotte, L) Score: 42.5
+   5. ZZ Clark               William & Mary       25pts  6reb  2ast (vs Coastal Carolina, W) Score: 40.6
+   6. Timmy Bollin           Brown                22pts  5reb  3ast (vs Stony Brook, W) Score: 40.2
+   7. Duane Thompson         Bryant               20pts  7reb  2ast (vs George Mason, L) Score: 39.2
+   8. Hank Alvey             Lehigh               16pts  3reb  1ast (vs Auburn, L) Score: 38.9
+   9. Bryce Eaton            Saint Peter's        25pts  2reb  3ast (vs Kean, W) Score: 38.7
+  10. Jaylen Robinson        Sacred Heart         16pts  6reb  1ast (vs Kentucky, L) Score: 37.4
+  ... and 15 more
+
+Building Excel: Daily_Top_Performers_2026-12-22.xlsx
+  25 top performers
+  Saved: C:\Users\mcutr\Claude Code Project\CBB-Agency-Analytics\data\reports\Daily_Top_Performers_2026-12-22.xlsx
+[Wed 12/23/2026 10:18:51.04] Exit code: 0 
+[Wed 12/23/2026 10:18:51.06] Step 2: Validating report... 
+== Daily Report Validation ==
+  [PASS] Report file exists
+  File: Daily_Top_Performers_2026-12-22.xlsx
+  [PASS] Column count - expected 26, got 26
+  [PASS] Header names - got ['Rank', 'Score', 'Player', 'Pos', 'Ht', 'Class']...
+  [PASS] Row count - 25 data rows
+  [PASS] No duplicate players
+  [PASS] All tiers valid
+  [PASS] All classes valid
+  [PASS] Scores in range - range [29.6, 49.6]
+
+  Result: ALL CHECKS PASSED
+[Wed 12/23/2026 10:18:58.86] Exit code: 0 
+[Wed 12/23/2026 10:18:58.88] Step 3: Running prospect auditor (daily)... 
+== Prospect Auditor (daily) -- 2026-12-22 ==
+  Reading: Daily_Top_Performers_2026-12-22.xlsx
+  Accumulated: 25 new, 25 total players tracked
+  Saved: daily_accumulator.json
+[Wed 12/23/2026 10:19:03.56] Exit code: 0 
+[Wed 12/23/2026 10:19:03.58] Step 4: Data quality check... 
+== Data Quality Monitor -- 2026-12-22 ==
+  [PASS] ESPN API reachable - status 200
+  [PASS] Game count - 8 games found
+  [PASS] Team map freshness - 24 days old
+  [PASS] KenPom roster file - kenpom_roster_2027.csv (1 days old)
+
+  Result: ALL CHECKS PASSED
+[Wed 12/23/2026 10:19:06.29] Exit code: 0 
+[Wed 12/23/2026 10:19:06.31] Step 5: Sending daily email... 
+== Daily Email Digest -- 2026-12-22 ==
+  Email sent to: mcutri24@gmail.com, perry@njbeastsbasketball.com
+  CC: bergelieb@gmail.com
+
+  Result: SENT
+[Wed 12/23/2026 10:19:12.70] Exit code: 0 
+[Wed 12/23/2026 10:19:12.72] === DAILY PIPELINE COMPLETE === 
+Syncing data to dashboard repo...
+  Copying reports...
+33 File(s) copied
+  Copying agent state...
+12 File(s) copied
+7 File(s) copied
+  Copying logs...
