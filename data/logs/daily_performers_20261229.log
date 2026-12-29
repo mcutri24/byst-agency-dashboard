@@ -1,0 +1,117 @@
+[Tue 12/29/2026  9:35:40.98] === DAILY PIPELINE START === 
+[Tue 12/29/2026  9:35:41.05] Step 1: Generating daily report... 
+============================================================
+  DAILY TOP PERFORMERS — Games of 2026-12-28
+============================================================
+
+Loading data...
+  Team map: 365 teams
+  Roster loaded: 4576 players
+  Loading weekly prospects from: Weekly_DI_Stats_2026-12-21.xlsx
+  Weekly prospects loaded: 544 players
+  Target teams (Low Mid + Low DI): 219
+
+Fetching ESPN scoreboard for 2026-12-28...
+  Final games found: 35
+  Games involving Low Mid/Low DI teams: 30
+
+Fetching box scores for 30 games...
+  [1/30] Incarnate Word @ Arizona (61-91)
+  [2/30] Miss Valley St @ Texas Tech (55-93)
+  [3/30] Jackson St @ Ole Miss (49-94)
+  [4/30] Gardner-Webb @ Kentucky (60-73)
+  [5/30] Cairn @ Drexel (48-121)
+  [6/30] Mahattanville @ FDU (46-89)
+  [7/30] Truett McCnnll @ NC Central (65-98)
+  [8/30] Florida Tech @ FGCU (55-78)
+  [9/30] Ft Lauderdale @ Jacksonville (60-102)
+  [10/30] Biblical Stud @ Grambling (70-77)
+  [11/30] Southern NO @ Southern (67-89)
+  [12/30] Morris @ Winthrop (84-104)
+  [13/30] Columbia (SC) @ UNC Wilmington (54-101)
+  [14/30] Lynchburg @ Longwood (49-109)
+  [15/30] Charleston So @ Old Dominion (83-84)
+  [16/30] Johns Hopkins @ Towson (68-72)
+  [17/30] Mobile @ South Alabama (51-100)
+  [18/30] Notre Dame MD @ James Madison (47-111)
+  [19/30] Columbia Int'l @ Presbyterian (53-84)
+  [20/30] Pfeiffer @ High Point (58-121)
+  [21/30] Bethel (TN) @ Western KY (68-91)
+  [22/30] Stetson @ C Arkansas (77-79)
+  [23/30] Campbell @ Mississippi St (67-89)
+  [24/30] B'tine Mesa @ N Arizona (56-80)
+  [25/30] Brescia @ S Indiana (62-95)
+  [26/30] West Florida @ Tarleton St (70-77)
+  [27/30] UT Southern @ Austin Peay (59-92)
+  [28/30] UL Monroe @ Oklahoma (60-69)
+  [29/30] NW Indian @ Idaho St (65-116)
+  [30/30] Cornell @ Washington (64-85)
+
+  Total player performances parsed: 722
+
+Filtering to Fr/So/Jr in target conferences...
+  Fr/So/Jr performances: 40
+
+============================================================
+  TOP 25 PERFORMERS — 2026-12-28
+============================================================
+   1. BJ Brown Jr.           Drexel               21pts  8reb  5ast (vs Cairn, W) Score: 47.4
+   2. Sentinel Moore         Campbell             17pts  9reb  2ast (vs Mississippi St., L) Score: 46.6
+   3. Rickey Paulding III    Drexel               13pts 13reb  4ast (vs Cairn, W) Score: 45.2
+   4. Spencer Elliott        UNC Wilmington       20pts 10reb  0ast (vs Columbia (SC), W) Score: 37.4
+   5. Rashawn Inglemon       Campbell             16pts  3reb  4ast (vs Mississippi St., L) Score: 37.0
+   6. Alex Atkinson          Towson               19pts 13reb  0ast (vs Johns Hopkins, W) Score: 36.6
+   7. Devin Wright           Fairleigh Dickinson  21pts  3reb  0ast (vs Mahattanville, W) Score: 36.3
+   8. Treyvon Maddox         UNC Wilmington       11pts  8reb  4ast (vs Columbia (SC), W) Score: 31.6
+   9. Dillon Tingler         Drexel               15pts  7reb  2ast (vs Cairn, W) Score: 30.9
+  10. Ralph Akuta            Drexel               11pts  9reb  3ast (vs Cairn, W) Score: 30.3
+  ... and 15 more
+
+Building Excel: Daily_Top_Performers_2026-12-28.xlsx
+  25 top performers
+  Saved: C:\Users\mcutr\Claude Code Project\CBB-Agency-Analytics\data\reports\Daily_Top_Performers_2026-12-28.xlsx
+[Tue 12/29/2026  9:36:16.94] Exit code: 0 
+[Tue 12/29/2026  9:36:16.96] Step 2: Validating report... 
+== Daily Report Validation ==
+  [PASS] Report file exists
+  File: Daily_Top_Performers_2026-12-28.xlsx
+  [PASS] Column count - expected 26, got 26
+  [PASS] Header names - got ['Rank', 'Score', 'Player', 'Pos', 'Ht', 'Class']...
+  [PASS] Row count - 25 data rows
+  [PASS] No duplicate players
+  [PASS] All tiers valid
+  [PASS] All classes valid
+  [PASS] Scores in range - range [19.6, 47.4]
+
+  Result: ALL CHECKS PASSED
+[Tue 12/29/2026  9:36:19.17] Exit code: 0 
+[Tue 12/29/2026  9:36:19.19] Step 3: Running prospect auditor (daily)... 
+== Prospect Auditor (daily) -- 2026-12-28 ==
+  Reading: Daily_Top_Performers_2026-12-28.xlsx
+  Accumulated: 23 new, 48 total players tracked
+  Saved: daily_accumulator.json
+[Tue 12/29/2026  9:36:21.09] Exit code: 0 
+[Tue 12/29/2026  9:36:21.11] Step 4: Data quality check... 
+== Data Quality Monitor -- 2026-12-28 ==
+  [PASS] ESPN API reachable - status 200
+  [PASS] Game count - 5 games found
+  [PASS] Team map freshness - 30 days old
+  [PASS] KenPom roster file - kenpom_roster_2027.csv (7 days old)
+
+  Result: ALL CHECKS PASSED
+[Tue 12/29/2026  9:36:22.47] Exit code: 0 
+[Tue 12/29/2026  9:36:22.49] Step 5: Sending daily email... 
+== Daily Email Digest -- 2026-12-28 ==
+  Email sent to: mcutri24@gmail.com, perry@njbeastsbasketball.com
+  CC: bergelieb@gmail.com
+
+  Result: SENT
+[Tue 12/29/2026  9:36:26.61] Exit code: 0 
+[Tue 12/29/2026  9:36:26.62] === DAILY PIPELINE COMPLETE === 
+Syncing data to dashboard repo...
+  Copying reports...
+35 File(s) copied
+  Copying agent state...
+12 File(s) copied
+7 File(s) copied
+  Copying logs...

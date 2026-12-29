@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-28",
   "players": {
     "Jason Singleton|Harvard": {
       "appearances": 1,
@@ -318,13 +318,15 @@
       "trend": "new"
     },
     "Panagiotis Pagonis|Drexel": {
-      "appearances": 1,
+      "appearances": 2,
       "scores": [
-        32.7
+        32.7,
+        20.7
       ],
-      "avg_score": 32.7,
+      "avg_score": 26.7,
       "game_impacts": [
-        33.9
+        33.9,
+        20.2
       ],
       "best_game": {
         "date": "2026-12-22",
@@ -332,20 +334,23 @@
         "line": "12pts/7reb/5ast vs Norfolk St.",
         "game_impact": 33.9
       },
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-28",
       "dates": [
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-28"
       ],
       "trend": "new"
     },
     "Isaiah Buckley|North Carolina Central": {
-      "appearances": 1,
+      "appearances": 2,
       "scores": [
-        31.8
+        31.8,
+        26.8
       ],
-      "avg_score": 31.8,
+      "avg_score": 29.3,
       "game_impacts": [
-        25.4
+        25.4,
+        26.8
       ],
       "best_game": {
         "date": "2026-12-22",
@@ -353,9 +358,10 @@
         "line": "13pts/2reb/4ast vs South Carolina",
         "game_impact": 25.4
       },
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-28",
       "dates": [
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-28"
       ],
       "trend": "new"
     },
@@ -524,6 +530,489 @@
       "last_seen": "2026-12-22",
       "dates": [
         "2026-12-22"
+      ],
+      "trend": "new"
+    },
+    "BJ Brown Jr.|Drexel": {
+      "appearances": 1,
+      "scores": [
+        47.4
+      ],
+      "avg_score": 47.4,
+      "game_impacts": [
+        42.1
+      ],
+      "best_game": {
+        "date": "2026-12-28",
+        "score": 47.4,
+        "line": "21pts/8reb/5ast vs Cairn",
+        "game_impact": 42.1
+      },
+      "last_seen": "2026-12-28",
+      "dates": [
+        "2026-12-28"
+      ],
+      "trend": "new"
+    },
+    "Sentinel Moore|Campbell": {
+      "appearances": 1,
+      "scores": [
+        46.6
+      ],
+      "avg_score": 46.6,
+      "game_impacts": [
+        36.8
+      ],
+      "best_game": {
+        "date": "2026-12-28",
+        "score": 46.6,
+        "line": "17pts/9reb/2ast vs Mississippi St.",
+        "game_impact": 36.8
+      },
+      "last_seen": "2026-12-28",
+      "dates": [
+        "2026-12-28"
+      ],
+      "trend": "new"
+    },
+    "Rickey Paulding III|Drexel": {
+      "appearances": 1,
+      "scores": [
+        45.2
+      ],
+      "avg_score": 45.2,
+      "game_impacts": [
+        40.6
+      ],
+      "best_game": {
+        "date": "2026-12-28",
+        "score": 45.2,
+        "line": "13pts/13reb/4ast vs Cairn",
+        "game_impact": 40.6
+      },
+      "last_seen": "2026-12-28",
+      "dates": [
+        "2026-12-28"
+      ],
+      "trend": "new"
+    },
+    "Spencer Elliott|UNC Wilmington": {
+      "appearances": 1,
+      "scores": [
+        37.4
+      ],
+      "avg_score": 37.4,
+      "game_impacts": [
+        34.0
+      ],
+      "best_game": {
+        "date": "2026-12-28",
+        "score": 37.4,
+        "line": "20pts/10reb/0ast vs Columbia (SC)",
+        "game_impact": 34.0
+      },
+      "last_seen": "2026-12-28",
+      "dates": [
+        "2026-12-28"
+      ],
+      "trend": "new"
+    },
+    "Rashawn Inglemon|Campbell": {
+      "appearances": 1,
+      "scores": [
+        37.0
+      ],
+      "avg_score": 37.0,
+      "game_impacts": [
+        27.6
+      ],
+      "best_game": {
+        "date": "2026-12-28",
+        "score": 37.0,
+        "line": "16pts/3reb/4ast vs Mississippi St.",
+        "game_impact": 27.6
+      },
+      "last_seen": "2026-12-28",
+      "dates": [
+        "2026-12-28"
+      ],
+      "trend": "new"
+    },
+    "Alex Atkinson|Towson": {
+      "appearances": 1,
+      "scores": [
+        36.6
+      ],
+      "avg_score": 36.6,
+      "game_impacts": [
+        36.6
+      ],
+      "best_game": {
+        "date": "2026-12-28",
+        "score": 36.6,
+        "line": "19pts/13reb/0ast vs Johns Hopkins",
+        "game_impact": 36.6
+      },
+      "last_seen": "2026-12-28",
+      "dates": [
+        "2026-12-28"
+      ],
+      "trend": "new"
+    },
+    "Devin Wright|Fairleigh Dickinson": {
+      "appearances": 1,
+      "scores": [
+        36.3
+      ],
+      "avg_score": 36.3,
+      "game_impacts": [
+        32.6
+      ],
+      "best_game": {
+        "date": "2026-12-28",
+        "score": 36.3,
+        "line": "21pts/3reb/0ast vs Mahattanville",
+        "game_impact": 32.6
+      },
+      "last_seen": "2026-12-28",
+      "dates": [
+        "2026-12-28"
+      ],
+      "trend": "new"
+    },
+    "Treyvon Maddox|UNC Wilmington": {
+      "appearances": 1,
+      "scores": [
+        31.6
+      ],
+      "avg_score": 31.6,
+      "game_impacts": [
+        30.6
+      ],
+      "best_game": {
+        "date": "2026-12-28",
+        "score": 31.6,
+        "line": "11pts/8reb/4ast vs Columbia (SC)",
+        "game_impact": 30.6
+      },
+      "last_seen": "2026-12-28",
+      "dates": [
+        "2026-12-28"
+      ],
+      "trend": "new"
+    },
+    "Dillon Tingler|Drexel": {
+      "appearances": 1,
+      "scores": [
+        30.9
+      ],
+      "avg_score": 30.9,
+      "game_impacts": [
+        30.4
+      ],
+      "best_game": {
+        "date": "2026-12-28",
+        "score": 30.9,
+        "line": "15pts/7reb/2ast vs Cairn",
+        "game_impact": 30.4
+      },
+      "last_seen": "2026-12-28",
+      "dates": [
+        "2026-12-28"
+      ],
+      "trend": "new"
+    },
+    "Ralph Akuta|Drexel": {
+      "appearances": 1,
+      "scores": [
+        30.3
+      ],
+      "avg_score": 30.3,
+      "game_impacts": [
+        30.3
+      ],
+      "best_game": {
+        "date": "2026-12-28",
+        "score": 30.3,
+        "line": "11pts/9reb/3ast vs Cairn",
+        "game_impact": 30.3
+      },
+      "last_seen": "2026-12-28",
+      "dates": [
+        "2026-12-28"
+      ],
+      "trend": "new"
+    },
+    "Austin Ratliff|Fairleigh Dickinson": {
+      "appearances": 1,
+      "scores": [
+        29.8
+      ],
+      "avg_score": 29.8,
+      "game_impacts": [
+        29.8
+      ],
+      "best_game": {
+        "date": "2026-12-28",
+        "score": 29.8,
+        "line": "10pts/4reb/2ast vs Mahattanville",
+        "game_impact": 29.8
+      },
+      "last_seen": "2026-12-28",
+      "dates": [
+        "2026-12-28"
+      ],
+      "trend": "new"
+    },
+    "Latief Lorenzano-White|Drexel": {
+      "appearances": 1,
+      "scores": [
+        26.1
+      ],
+      "avg_score": 26.1,
+      "game_impacts": [
+        24.1
+      ],
+      "best_game": {
+        "date": "2026-12-28",
+        "score": 26.1,
+        "line": "14pts/3reb/3ast vs Cairn",
+        "game_impact": 24.1
+      },
+      "last_seen": "2026-12-28",
+      "dates": [
+        "2026-12-28"
+      ],
+      "trend": "new"
+    },
+    "Quinn Gibson|Cornell": {
+      "appearances": 1,
+      "scores": [
+        25.9
+      ],
+      "avg_score": 25.9,
+      "game_impacts": [
+        20.7
+      ],
+      "best_game": {
+        "date": "2026-12-28",
+        "score": 25.9,
+        "line": "10pts/6reb/1ast vs Washington",
+        "game_impact": 20.7
+      },
+      "last_seen": "2026-12-28",
+      "dates": [
+        "2026-12-28"
+      ],
+      "trend": "new"
+    },
+    "Clem Edomwonyin|Drexel": {
+      "appearances": 1,
+      "scores": [
+        25.2
+      ],
+      "avg_score": 25.2,
+      "game_impacts": [
+        25.2
+      ],
+      "best_game": {
+        "date": "2026-12-28",
+        "score": 25.2,
+        "line": "12pts/6reb/0ast vs Cairn",
+        "game_impact": 25.2
+      },
+      "last_seen": "2026-12-28",
+      "dates": [
+        "2026-12-28"
+      ],
+      "trend": "new"
+    },
+    "Jaquan Womack|Towson": {
+      "appearances": 1,
+      "scores": [
+        24.5
+      ],
+      "avg_score": 24.5,
+      "game_impacts": [
+        24.0
+      ],
+      "best_game": {
+        "date": "2026-12-28",
+        "score": 24.5,
+        "line": "5pts/5reb/2ast vs Johns Hopkins",
+        "game_impact": 24.0
+      },
+      "last_seen": "2026-12-28",
+      "dates": [
+        "2026-12-28"
+      ],
+      "trend": "new"
+    },
+    "Vophcy Prophete|Fairleigh Dickinson": {
+      "appearances": 1,
+      "scores": [
+        23.5
+      ],
+      "avg_score": 23.5,
+      "game_impacts": [
+        23.0
+      ],
+      "best_game": {
+        "date": "2026-12-28",
+        "score": 23.5,
+        "line": "10pts/5reb/2ast vs Mahattanville",
+        "game_impact": 23.0
+      },
+      "last_seen": "2026-12-28",
+      "dates": [
+        "2026-12-28"
+      ],
+      "trend": "new"
+    },
+    "Adrian Petkovic|Drexel": {
+      "appearances": 1,
+      "scores": [
+        22.9
+      ],
+      "avg_score": 22.9,
+      "game_impacts": [
+        21.9
+      ],
+      "best_game": {
+        "date": "2026-12-28",
+        "score": 22.9,
+        "line": "10pts/2reb/5ast vs Cairn",
+        "game_impact": 21.9
+      },
+      "last_seen": "2026-12-28",
+      "dates": [
+        "2026-12-28"
+      ],
+      "trend": "new"
+    },
+    "Pavle Stosic|Fairleigh Dickinson": {
+      "appearances": 1,
+      "scores": [
+        21.6
+      ],
+      "avg_score": 21.6,
+      "game_impacts": [
+        21.1
+      ],
+      "best_game": {
+        "date": "2026-12-28",
+        "score": 21.6,
+        "line": "6pts/8reb/1ast vs Mahattanville",
+        "game_impact": 21.1
+      },
+      "last_seen": "2026-12-28",
+      "dates": [
+        "2026-12-28"
+      ],
+      "trend": "new"
+    },
+    "Viktor Alao|North Carolina Central": {
+      "appearances": 1,
+      "scores": [
+        20.7
+      ],
+      "avg_score": 20.7,
+      "game_impacts": [
+        18.7
+      ],
+      "best_game": {
+        "date": "2026-12-28",
+        "score": 20.7,
+        "line": "14pts/1reb/1ast vs Truett McCnnll",
+        "game_impact": 18.7
+      },
+      "last_seen": "2026-12-28",
+      "dates": [
+        "2026-12-28"
+      ],
+      "trend": "new"
+    },
+    "Duor Duor|North Carolina Central": {
+      "appearances": 1,
+      "scores": [
+        20.4
+      ],
+      "avg_score": 20.4,
+      "game_impacts": [
+        19.9
+      ],
+      "best_game": {
+        "date": "2026-12-28",
+        "score": 20.4,
+        "line": "5pts/2reb/3ast vs Truett McCnnll",
+        "game_impact": 19.9
+      },
+      "last_seen": "2026-12-28",
+      "dates": [
+        "2026-12-28"
+      ],
+      "trend": "new"
+    },
+    "Makel Smith|UNC Wilmington": {
+      "appearances": 1,
+      "scores": [
+        20.1
+      ],
+      "avg_score": 20.1,
+      "game_impacts": [
+        19.1
+      ],
+      "best_game": {
+        "date": "2026-12-28",
+        "score": 20.1,
+        "line": "11pts/3reb/3ast vs Columbia (SC)",
+        "game_impact": 19.1
+      },
+      "last_seen": "2026-12-28",
+      "dates": [
+        "2026-12-28"
+      ],
+      "trend": "new"
+    },
+    "Jon Barton|Towson": {
+      "appearances": 1,
+      "scores": [
+        19.9
+      ],
+      "avg_score": 19.9,
+      "game_impacts": [
+        19.9
+      ],
+      "best_game": {
+        "date": "2026-12-28",
+        "score": 19.9,
+        "line": "7pts/2reb/3ast vs Johns Hopkins",
+        "game_impact": 19.9
+      },
+      "last_seen": "2026-12-28",
+      "dates": [
+        "2026-12-28"
+      ],
+      "trend": "new"
+    },
+    "Travis Torain|Fairleigh Dickinson": {
+      "appearances": 1,
+      "scores": [
+        19.6
+      ],
+      "avg_score": 19.6,
+      "game_impacts": [
+        18.1
+      ],
+      "best_game": {
+        "date": "2026-12-28",
+        "score": 19.6,
+        "line": "9pts/3reb/1ast vs Mahattanville",
+        "game_impact": 18.1
+      },
+      "last_seen": "2026-12-28",
+      "dates": [
+        "2026-12-28"
       ],
       "trend": "new"
     }
