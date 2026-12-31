@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-30",
   "players": {
     "Jason Singleton|Harvard": {
       "appearances": 1,
@@ -1013,6 +1013,531 @@
       "last_seen": "2026-12-28",
       "dates": [
         "2026-12-28"
+      ],
+      "trend": "new"
+    },
+    "Dom Aekins|Youngstown St.": {
+      "appearances": 1,
+      "scores": [
+        49.2
+      ],
+      "avg_score": 49.2,
+      "game_impacts": [
+        44.2
+      ],
+      "best_game": {
+        "date": "2026-12-30",
+        "score": 49.2,
+        "line": "24pts/6reb/6ast vs Northern Illinois",
+        "game_impact": 44.2
+      },
+      "last_seen": "2026-12-30",
+      "dates": [
+        "2026-12-30"
+      ],
+      "trend": "new"
+    },
+    "Madden Collins|American": {
+      "appearances": 1,
+      "scores": [
+        44.1
+      ],
+      "avg_score": 44.1,
+      "game_impacts": [
+        45.9
+      ],
+      "best_game": {
+        "date": "2026-12-30",
+        "score": 44.1,
+        "line": "21pts/12reb/3ast vs Lehigh",
+        "game_impact": 45.9
+      },
+      "last_seen": "2026-12-30",
+      "dates": [
+        "2026-12-30"
+      ],
+      "trend": "new"
+    },
+    "Tristen Wilson|Holy Cross": {
+      "appearances": 1,
+      "scores": [
+        39.7
+      ],
+      "avg_score": 39.7,
+      "game_impacts": [
+        41.3
+      ],
+      "best_game": {
+        "date": "2026-12-30",
+        "score": 39.7,
+        "line": "12pts/14reb/7ast vs Army",
+        "game_impact": 41.3
+      },
+      "last_seen": "2026-12-30",
+      "dates": [
+        "2026-12-30"
+      ],
+      "trend": "new"
+    },
+    "Brayden Gross|Northern Illinois": {
+      "appearances": 1,
+      "scores": [
+        39.6
+      ],
+      "avg_score": 39.6,
+      "game_impacts": [
+        34.0
+      ],
+      "best_game": {
+        "date": "2026-12-30",
+        "score": 39.6,
+        "line": "23pts/5reb/2ast vs Youngstown St.",
+        "game_impact": 34.0
+      },
+      "last_seen": "2026-12-30",
+      "dates": [
+        "2026-12-30"
+      ],
+      "trend": "new"
+    },
+    "Tyler Spratt|Detroit Mercy": {
+      "appearances": 1,
+      "scores": [
+        38.6
+      ],
+      "avg_score": 38.6,
+      "game_impacts": [
+        36.6
+      ],
+      "best_game": {
+        "date": "2026-12-30",
+        "score": 38.6,
+        "line": "22pts/3reb/2ast vs Milwaukee",
+        "game_impact": 36.6
+      },
+      "last_seen": "2026-12-30",
+      "dates": [
+        "2026-12-30"
+      ],
+      "trend": "new"
+    },
+    "Teshaun Steele|New Haven": {
+      "appearances": 1,
+      "scores": [
+        35.9
+      ],
+      "avg_score": 35.9,
+      "game_impacts": [
+        27.2
+      ],
+      "best_game": {
+        "date": "2026-12-30",
+        "score": 35.9,
+        "line": "14pts/6reb/4ast vs Nebraska",
+        "game_impact": 27.2
+      },
+      "last_seen": "2026-12-30",
+      "dates": [
+        "2026-12-30"
+      ],
+      "trend": "new"
+    },
+    "Jalik Dunkley|Robert Morris": {
+      "appearances": 1,
+      "scores": [
+        34.6
+      ],
+      "avg_score": 34.6,
+      "game_impacts": [
+        34.6
+      ],
+      "best_game": {
+        "date": "2026-12-30",
+        "score": 34.6,
+        "line": "16pts/8reb/2ast vs Purdue Fort Wayne",
+        "game_impact": 34.6
+      },
+      "last_seen": "2026-12-30",
+      "dates": [
+        "2026-12-30"
+      ],
+      "trend": "new"
+    },
+    "Lance Stone|Detroit Mercy": {
+      "appearances": 1,
+      "scores": [
+        34.1
+      ],
+      "avg_score": 34.1,
+      "game_impacts": [
+        32.6
+      ],
+      "best_game": {
+        "date": "2026-12-30",
+        "score": 34.1,
+        "line": "23pts/3reb/4ast vs Milwaukee",
+        "game_impact": 32.6
+      },
+      "last_seen": "2026-12-30",
+      "dates": [
+        "2026-12-30"
+      ],
+      "trend": "new"
+    },
+    "Noah Lewis|Wright St.": {
+      "appearances": 1,
+      "scores": [
+        33.8
+      ],
+      "avg_score": 33.8,
+      "game_impacts": [
+        30.7
+      ],
+      "best_game": {
+        "date": "2026-12-30",
+        "score": 33.8,
+        "line": "17pts/6reb/3ast vs Cleveland St.",
+        "game_impact": 30.7
+      },
+      "last_seen": "2026-12-30",
+      "dates": [
+        "2026-12-30"
+      ],
+      "trend": "new"
+    },
+    "Leo Ricketts|Loyola MD": {
+      "appearances": 1,
+      "scores": [
+        33.6
+      ],
+      "avg_score": 33.6,
+      "game_impacts": [
+        32.9
+      ],
+      "best_game": {
+        "date": "2026-12-30",
+        "score": 33.6,
+        "line": "25pts/2reb/1ast vs Boston University",
+        "game_impact": 32.9
+      },
+      "last_seen": "2026-12-30",
+      "dates": [
+        "2026-12-30"
+      ],
+      "trend": "new"
+    },
+    "Drew Timmons|Navy": {
+      "appearances": 1,
+      "scores": [
+        32.7
+      ],
+      "avg_score": 32.7,
+      "game_impacts": [
+        32.8
+      ],
+      "best_game": {
+        "date": "2026-12-30",
+        "score": 32.7,
+        "line": "17pts/9reb/2ast vs Lafayette",
+        "game_impact": 32.8
+      },
+      "last_seen": "2026-12-30",
+      "dates": [
+        "2026-12-30"
+      ],
+      "trend": "new"
+    },
+    "Kellen Pickett|Wright St.": {
+      "appearances": 1,
+      "scores": [
+        31.7
+      ],
+      "avg_score": 31.7,
+      "game_impacts": [
+        31.2
+      ],
+      "best_game": {
+        "date": "2026-12-30",
+        "score": 31.7,
+        "line": "14pts/6reb/4ast vs Cleveland St.",
+        "game_impact": 31.2
+      },
+      "last_seen": "2026-12-30",
+      "dates": [
+        "2026-12-30"
+      ],
+      "trend": "new"
+    },
+    "David Burnett|Navy": {
+      "appearances": 1,
+      "scores": [
+        31.0
+      ],
+      "avg_score": 31.0,
+      "game_impacts": [
+        32.1
+      ],
+      "best_game": {
+        "date": "2026-12-30",
+        "score": 31.0,
+        "line": "15pts/8reb/1ast vs Lafayette",
+        "game_impact": 32.1
+      },
+      "last_seen": "2026-12-30",
+      "dates": [
+        "2026-12-30"
+      ],
+      "trend": "new"
+    },
+    "Cooper Kesler|Lafayette": {
+      "appearances": 1,
+      "scores": [
+        30.3
+      ],
+      "avg_score": 30.3,
+      "game_impacts": [
+        30.9
+      ],
+      "best_game": {
+        "date": "2026-12-30",
+        "score": 30.3,
+        "line": "16pts/7reb/3ast vs Navy",
+        "game_impact": 30.9
+      },
+      "last_seen": "2026-12-30",
+      "dates": [
+        "2026-12-30"
+      ],
+      "trend": "new"
+    },
+    "Julen Iturbe|American": {
+      "appearances": 1,
+      "scores": [
+        29.7
+      ],
+      "avg_score": 29.7,
+      "game_impacts": [
+        30.8
+      ],
+      "best_game": {
+        "date": "2026-12-30",
+        "score": 29.7,
+        "line": "13pts/9reb/2ast vs Lehigh",
+        "game_impact": 30.8
+      },
+      "last_seen": "2026-12-30",
+      "dates": [
+        "2026-12-30"
+      ],
+      "trend": "new"
+    },
+    "Curtis Stinson Jr.|Cleveland St.": {
+      "appearances": 1,
+      "scores": [
+        29.7
+      ],
+      "avg_score": 29.7,
+      "game_impacts": [
+        27.0
+      ],
+      "best_game": {
+        "date": "2026-12-30",
+        "score": 29.7,
+        "line": "16pts/5reb/2ast vs Wright St.",
+        "game_impact": 27.0
+      },
+      "last_seen": "2026-12-30",
+      "dates": [
+        "2026-12-30"
+      ],
+      "trend": "new"
+    },
+    "Chris Tshibola|Lehigh": {
+      "appearances": 1,
+      "scores": [
+        29.6
+      ],
+      "avg_score": 29.6,
+      "game_impacts": [
+        27.3
+      ],
+      "best_game": {
+        "date": "2026-12-30",
+        "score": 29.6,
+        "line": "21pts/4reb/1ast vs American",
+        "game_impact": 27.3
+      },
+      "last_seen": "2026-12-30",
+      "dates": [
+        "2026-12-30"
+      ],
+      "trend": "new"
+    },
+    "Michelangelo Oberti|Boston University": {
+      "appearances": 1,
+      "scores": [
+        29.2
+      ],
+      "avg_score": 29.2,
+      "game_impacts": [
+        29.3
+      ],
+      "best_game": {
+        "date": "2026-12-30",
+        "score": 29.2,
+        "line": "17pts/9reb/1ast vs Loyola MD",
+        "game_impact": 29.3
+      },
+      "last_seen": "2026-12-30",
+      "dates": [
+        "2026-12-30"
+      ],
+      "trend": "new"
+    },
+    "B.J. Davis-Ray|Northern Kentucky": {
+      "appearances": 1,
+      "scores": [
+        29.1
+      ],
+      "avg_score": 29.1,
+      "game_impacts": [
+        27.6
+      ],
+      "best_game": {
+        "date": "2026-12-30",
+        "score": 29.1,
+        "line": "15pts/3reb/2ast vs IU Indy",
+        "game_impact": 27.6
+      },
+      "last_seen": "2026-12-30",
+      "dates": [
+        "2026-12-30"
+      ],
+      "trend": "new"
+    },
+    "Shareef Jackson|Lafayette": {
+      "appearances": 1,
+      "scores": [
+        28.8
+      ],
+      "avg_score": 28.8,
+      "game_impacts": [
+        28.9
+      ],
+      "best_game": {
+        "date": "2026-12-30",
+        "score": 28.8,
+        "line": "22pts/2reb/3ast vs Navy",
+        "game_impact": 28.9
+      },
+      "last_seen": "2026-12-30",
+      "dates": [
+        "2026-12-30"
+      ],
+      "trend": "new"
+    },
+    "Jacen Holloway|Army": {
+      "appearances": 1,
+      "scores": [
+        27.8
+      ],
+      "avg_score": 27.8,
+      "game_impacts": [
+        26.9
+      ],
+      "best_game": {
+        "date": "2026-12-30",
+        "score": 27.8,
+        "line": "20pts/2reb/3ast vs Holy Cross",
+        "game_impact": 26.9
+      },
+      "last_seen": "2026-12-30",
+      "dates": [
+        "2026-12-30"
+      ],
+      "trend": "new"
+    },
+    "Warren Marshall IV|Oakland": {
+      "appearances": 1,
+      "scores": [
+        27.8
+      ],
+      "avg_score": 27.8,
+      "game_impacts": [
+        24.3
+      ],
+      "best_game": {
+        "date": "2026-12-30",
+        "score": 27.8,
+        "line": "16pts/4reb/1ast vs Green Bay",
+        "game_impact": 24.3
+      },
+      "last_seen": "2026-12-30",
+      "dates": [
+        "2026-12-30"
+      ],
+      "trend": "new"
+    },
+    "Andrea Holden|Wright St.": {
+      "appearances": 1,
+      "scores": [
+        27.7
+      ],
+      "avg_score": 27.7,
+      "game_impacts": [
+        27.2
+      ],
+      "best_game": {
+        "date": "2026-12-30",
+        "score": 27.7,
+        "line": "11pts/6reb/2ast vs Cleveland St.",
+        "game_impact": 27.2
+      },
+      "last_seen": "2026-12-30",
+      "dates": [
+        "2026-12-30"
+      ],
+      "trend": "new"
+    },
+    "Amare Hereford|Milwaukee": {
+      "appearances": 1,
+      "scores": [
+        26.1
+      ],
+      "avg_score": 26.1,
+      "game_impacts": [
+        25.6
+      ],
+      "best_game": {
+        "date": "2026-12-30",
+        "score": 26.1,
+        "line": "12pts/3reb/4ast vs Detroit Mercy",
+        "game_impact": 25.6
+      },
+      "last_seen": "2026-12-30",
+      "dates": [
+        "2026-12-30"
+      ],
+      "trend": "new"
+    },
+    "Zoumana Traore|New Haven": {
+      "appearances": 1,
+      "scores": [
+        26.0
+      ],
+      "avg_score": 26.0,
+      "game_impacts": [
+        18.8
+      ],
+      "best_game": {
+        "date": "2026-12-30",
+        "score": 26.0,
+        "line": "12pts/4reb/0ast vs Nebraska",
+        "game_impact": 18.8
+      },
+      "last_seen": "2026-12-30",
+      "dates": [
+        "2026-12-30"
       ],
       "trend": "new"
     }
